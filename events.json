@@ -5161,6 +5161,139 @@
   "nota_data": "O levante começou em 24/05/1893; a perseguição e a expedição de Igreja Nova (na festa de São Pedro) vieram depois, sem data exata nas fontes."
  },
  {
+  "id": "grao-para-expedicao-schreiber-1894",
+  "titulo": "Intérprete da Empresa Colonizadora da colônia Grão-Pará comanda expedição que mata ou fere Laklãnõ-Xokleng e captura duas crianças",
+  "data_inicio": "1894-10",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "data_estimada": true,
+  "nota_data": "O primeiro trecho do relatório é datado de 25/10/1894; o da expedição vem em seguida, sem data própria.",
+  "local": {
+   "municipio": "Orleans",
+   "uf": "SC",
+   "regiao": "Colônia Grão-Pará, cabeceiras do rio Braço Esquerdo",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Laklãnõ-Xokleng"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 6,
+   "max": 7,
+   "unidade": "atingidos",
+   "observacao": "\"Evaluo a 6 ou 7 mortos ou feridos, e duas crianças aprisionadas\" (Oskar Schreiber ao presidente da Empresa, transcrito por Dall'Alba, 1986, p. 33, citado por Szlachta e Guimarães). A fonte não separa mortos de feridos. As duas crianças capturadas não entram na contagem."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem responsabilização. Os autores registram que a Empresa Colonizadora pagava bugreiros e, em outro caso, escondeu-os da Justiça até o processo ser encerrado.",
+  "resumo": "Em outubro de 1894, na colônia Grão-Pará, no sul de Santa Catarina, o intérprete da Empresa Colonizadora, Oskar Schreiber, mandou munição \"por conta da Empresa\" a quinze colonos que entraram no mato para perseguir os Laklãnõ-Xokleng. Depois ele mesmo dirigiu uma expedição de onze homens, que, após quatro dias de busca, atacou um acampamento indígena: segundo seu relatório ao presidente da Empresa, 6 ou 7 foram mortos ou feridos e duas crianças foram capturadas. Os arcos e flechas levados foram enviados de presente ao presidente da Empresa. O relatório justifica o ataque com danos e mortes atribuídos aos indígenas.",
+  "fontes": [
+   {
+    "url": "https://ojs.ufgd.edu.br/historiaemreflexao/article/download/16934/9988/63081",
+    "veiculo": "Tatiane Soethe Szlachta e Geovan M. Guimarães, \"Colonização e genocídio: o caso dos indígenas Laklãnõ/Xokleng na colônia Grão-Pará\", História em Reflexão, v. 18, n. 35, pp. 54-55 (citando Dall'Alba, 1986) — PDF, cópia em data/fontes/",
+    "tipo": "artigo",
+    "data": "2024"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "kadiweu-malheiros-forcas-federais-1897",
+  "titulo": "Coronel Malheiros assedia as terras Kadiwéu e o governo envia forças federais contra o povo",
+  "data_inicio": "1897",
+  "data_fim": "1898",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MS",
+   "regiao": "Fazenda Barranco Branco, vizinha das terras Kadiwéu",
+   "terra_indigena": "Kadiwéu"
+  },
+  "povos": [
+   "Kadiwéu"
+  ],
+  "tipo": "territorio",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "atingidos",
+    "observacao": "Forças federais enviadas contra os Kadiwéu em 1897 e 1898; a fonte não registra mortos nem feridos."
+   }
+  ],
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Terras Kadiwéu vizinhas da fazenda Barranco Branco. A fonte não registra vítimas nem área."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem responsabilização. Malheiros morreu em 1908.",
+  "resumo": "Na Primeira República, os territórios Kadiwéu foram constantemente assediados. Entre os opressores, o historiador José Manuel Flores destaca Antônio Joaquim Malheiros, coronel da Guarda Nacional e latifundiário chamado de \"atropelador de índios\", dono da fazenda Barranco Branco, vizinha das terras Kadiwéu. Já em 1885, como Diretor dos Índios Cadiuéos, ele fora denunciado por usar o trabalho indígena em suas fazendas sob coação e violência física. Nos conflitos com as fazendas de Malheiros, em 1897 e 1898 o governo enviou forças federais contra os Kadiwéu. A reserva foi demarcada em 1900 e reconhecida em 1903.",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/journal/5998/599863768010/html/",
+    "veiculo": "José Manuel Flores, Anuário Antropológico, vol. 43, n. 1, pp. 285-314 (citando O Republicano, Cuiabá, 08/12/1898)",
+    "tipo": "artigo",
+    "data": "2018"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "kaapor-aldeias-aniquiladas-1900",
+  "titulo": "Colonizadores atacam e aniquilam aldeias Ka'apor no Maranhão",
+  "data_inicio": "1900",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "data_estimada": true,
+  "nota_data": "A fonte diz \"por volta de 1900\".",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "Entre o rio Gurupi e os lagos de Viana",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Ka'apor"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Por volta de 1900, colonizadores atacaram e aniquilaram aldeias Ka'apor, que haviam migrado do Pará para o Maranhão pelo rio Gurupi, segundo William Balée (ISA). No mesmo período, um agente do telégrafo organizou invasões às aldeias entre os lagos de Viana e o Gurupi.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Ka'apor",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Ka'apor (William Balée)",
+    "tipo": "artigo",
+    "data": "1998-09"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "kaingang-paulista-noroeste",
   "titulo": "Genocídio dos Kaingang paulistas na abertura da Estrada de Ferro Noroeste",
   "data_inicio": "1900",
@@ -5179,7 +5312,7 @@
   "vitimas": {
    "min": 500,
    "max": 4000,
-   "observacao": "ESTIMATIVA: de cerca de 1.200 Kaingang paulistas antes de 1910, restavam ~700 em 1912 e ~200 em 1916; cerca de 500 mortes por violência antes da \"pacificação\" (card) e outras ~500 por epidemias depois dela (ver violência indireta). Outras fontes falam em quase 4 mil mortos em uma década, sobre uma população inicial maior."
+   "observacao": "ESTIMATIVA: de cerca de 1.200 Kaingang paulistas antes de 1910, restavam ~700 em 1912 e ~200 em 1916; cerca de 500 mortes por violência antes da \"pacificação\" (card) e outras ~500 por epidemias depois dela (ver violência indireta). Outras fontes falam em quase 4 mil mortos em uma década, sobre uma população inicial maior. Alamino e Miranda (2025), citando Darcy Ribeiro (1996), situam a ação dos \"bugreiros\" contra os Kaingang paulistas \"nos anos de 1908, 1909 e 1910, financiados principalmente pela Estrada de Ferro Noroeste do Brasil\"."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
@@ -5212,6 +5345,12 @@
     "veiculo": "ISA — Povos Indígenas no Brasil",
     "tipo": "relatorio",
     "data": null
+   },
+   {
+    "url": "https://www.scielo.br/j/rdp/a/g7G46Fb5zTXLSHVzBHwZ3RL/?lang=pt",
+    "veiculo": "Alamino e Miranda, \"Três décadas de extermínio: o massacre de Haximu e o genocídio no direito brasileiro\", Revista Direito e Práxis",
+    "tipo": "artigo",
+    "data": "2025"
    }
   ],
   "status": "aprovado",
@@ -5283,6 +5422,91 @@
   "lideranca": null
  },
  {
+  "id": "apiaka-coletores-sao-florencio-1902",
+  "titulo": "Coletores de impostos de Mato Grosso dizimam aldeia Apiaká na cachoeira São Florêncio",
+  "data_inicio": "1902",
+  "data_fim": "1912",
+  "precisao_data": "ano",
+  "data_estimada": true,
+  "nota_data": "O massacre não é datado: ocorreu entre a instalação da coletoria (1902) e o encontro dos sobreviventes pela Comissão Rondon (1912).",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Barra de São Manoel e cachoeira São Florêncio, baixo Juruena",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Apiaká"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número: \"uma aldeia inteira\" (Rondon, 1915, citado pelo ISA). Em 1912 havia 32 sobreviventes refugiados na coletoria, número de sobreviventes e não de mortos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Depois que a Coletoria de Impostos de Mato Grosso se instalou em Barra de São Manoel, em 1902, os quatro primeiros coletores moveram guerra contra os Apiaká e chegaram a dizimar uma aldeia inteira na cachoeira São Florêncio, no baixo Juruena (Rondon, 1915, citado pelo ISA). Em 1912, a Comissão Rondon encontrou 32 Apiaká refugiados na coletoria, sobreviventes dos massacres.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Apiaká",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Apiaká (Giovana Tempesta)",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "raymundo-memado-alcobaca-1902",
+  "titulo": "Trabalhador Raymundo Memado mata a tiros dez indígenas perto do burgo agrícola de Itacoyana, em Alcobaça (PA)",
+  "data_inicio": "1902-06",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "data_estimada": true,
+  "nota_data": "A nota de 2/7/1902 diz que o ataque foi \"a cerca de doze dias\" da chegada de Lopes Leitão a Belém, que não tem data; daí junho de 1902.",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Alcobaça; burgo agrícola de Itacoyana, pouco abaixo da vila de São João",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 10,
+   "max": 10,
+   "unidade": "pessoas",
+   "observacao": "\"Um trabalhador, de nome Raymundo Memado matou a tiros dez indios\" (O Commercio de São Paulo, 2/7/1902). O jornal chama os indígenas de \"carijós, cayapós e chorins\", nomes que não permitem identificar o povo."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização. O antigo diretor do burgo pediu socorro à polícia para os moradores, não para os indígenas.",
+  "resumo": "Em junho de 1902, perto do burgo agrícola de Itacoyana, pouco abaixo da vila de São João, o trabalhador Raymundo Memado matou a tiros dez indígenas, segundo nota do jornal O Commercio de São Paulo. O caso chegou à imprensa pelo antigo diretor do burgo, Lopes Leitão, que veio de Alcobaça a Belém pedir socorro ao chefe de polícia. Na versão dele, cerca de 40 indígenas teriam atacado os moradores com armas compradas de um negociante; o jornal atribuiu as mortes ao fato de os indígenas não conhecerem armas de fogo.",
+  "fontes": [
+   {
+    "url": "https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=227900&pagfis=11164",
+    "veiculo": "O Commercio de São Paulo, nota na p. 1 (Hemeroteca Digital da BN)",
+    "tipo": "noticia",
+    "data": "1902-07-02",
+    "verificado_navegador": "2026-12-01"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "jamamadi-inauini-seringueiros",
   "titulo": "Seringueiros peruanos escravizam 60 Jamamadi no rio Inauini",
   "data_inicio": "1904",
@@ -5332,6 +5556,109 @@
   ],
   "nota_data": "O ISA dá o relato de Euclides da Cunha, que visitou a região em 1904 e 1905; a captura é anterior à visita.",
   "data_estimada": true
+ },
+ {
+  "id": "xokleng-massacre-1904",
+  "titulo": "Massacre mata entre 230 e 244 Laklãnõ-Xokleng numa aldeia de Santa Catarina",
+  "data_inicio": "1904",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "SC",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Laklãnõ-Xokleng"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 230,
+   "max": 244,
+   "unidade": "pessoas",
+   "observacao": "As fontes divergem: \"230 índios, na maioria mulheres e crianças\" segundo o caderno da Semana dos Povos Indígenas de 2005 (Comin, com informações de professores e alunos Xokleng); 244 segundo a IPS e Brasílio Pripra, liderança Xokleng, à BBC (2021), citado pelo ICL."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1904, uma aldeia Laklãnõ-Xokleng foi massacrada em Santa Catarina: os atacantes abriram fogo e depois acabaram com as vítimas a faca, sem poupar as crianças. O relato saiu na época no jornal Novidades, de Blumenau, e foi reproduzido pelo antropólogo Silvio Coelho dos Santos. As fontes lidas não nomeiam os atacantes. O massacre marca até hoje a memória do povo.",
+  "fontes": [
+   {
+    "url": "https://www.ipsnews.net/?p=180877",
+    "veiculo": "Inter Press Service (Mario Osava)",
+    "tipo": "noticia",
+    "data": "2023-06-09"
+   },
+   {
+    "url": "https://iclnoticias.com.br/?p=16647",
+    "veiculo": "ICL Notícias",
+    "tipo": "noticia",
+    "data": "2024-04-29"
+   },
+   {
+    "url": "https://acervo.socioambiental.org/sites/default/files/documents/XGD00028.pdf",
+    "veiculo": "Comin, caderno da Semana dos Povos Indígenas 2005 sobre os Laklãnõ-Xokleng, p. 3 (acervo ISA)",
+    "tipo": "indigenista",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "bugreiros-batida-xokleng-1905",
+  "titulo": "Bugreiros financiados por colonos atacam um grupo Laklãnõ-Xokleng a oeste do Vale do Itajaí e levam mulheres e crianças cativas",
+  "data_inicio": "1905",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "data_estimada": true,
+  "nota_data": "Arend data a \"batida\" de 1905; o relato de Korikrã situa o último assalto \"pela última lua cheia do ano passado\", sem dizer o ano.",
+  "local": {
+   "municipio": null,
+   "uf": "SC",
+   "regiao": "Matas a oeste do Vale do Itajaí; cativos levados a Blumenau e Desterro",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Laklãnõ-Xokleng"
+  ],
+  "tipo": "morte",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "atingidos",
+    "observacao": "Mulheres e crianças capturadas e levadas a Blumenau, entre elas Korikrã, entregues a famílias como \"filhos de criação\"; sem número (mínimo do plural)."
+   }
+  ],
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número para os ataques, descritos como \"o extermínio completo desta tribo\", que tinha \"algumas dezenas de pessoas\" (relato da menina Korikrã ao médico Hugo Gensch, 1908, citado por Arend). O mínimo de 2 são os cativos do primeiro assalto levados a Desterro, \"dos quais morreram todos, menos o menino Ndílima\"."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem responsabilização. Os bugreiros eram financiados por colonos, segundo a fonte.",
+  "resumo": "Em 1905, caçadores de índios financiados por colonos de origem alemã e italiana entraram nas matas a oeste do Vale do Itajaí e fizeram mais uma de suas \"batidas\" contra os Laklãnõ-Xokleng, segundo a historiadora Silvia Arend. Os bugreiros primeiro atacaram um grupo menor, cujos cativos foram levados a Desterro, onde morreram todos menos um menino. Depois cercaram o grupo principal ao nascer do sol e, num último assalto, encurralaram os indígenas para que ninguém fugisse. A menina Korikrã viu a mãe ser degolada. Ela e outras mulheres e crianças foram levadas a pé, com maus-tratos, até Blumenau, batizadas e entregues como \"filhos de criação\" a famílias da cidade.",
+  "fontes": [
+   {
+    "url": "https://anpuh.org.br/uploads/anais-simposios/pdf/2019-01/1548177542_76dd2d92641676c120433ef6e08c5333.pdf",
+    "veiculo": "Silvia Maria Fávero Arend (UDESC), \"De Korikrã a Maria Gensch. A filiação adotiva como um projeto civilizador (Blumenau – 1905-1914)\", anais do XXII Simpósio Nacional da ANPUH, p. 1 (citando Hugo Gensch, 1908) — PDF, cópia em data/fontes/",
+    "tipo": "artigo",
+    "data": "2003"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "jauaperi-expedicao-punitiva-1905",
@@ -5461,6 +5788,57 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "kaxarari-correrias-caucheiros",
+  "titulo": "Caucheiros peruanos e seringalistas atacam malocas Kaxarari para tomar suas terras",
+  "data_inicio": "1910",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "data_estimada": true,
+  "nota_data": "O ISA diz que os Kaxarari viviam no Curequeté em 1910 e que \"desta época até o início da década de 1980\" foram atacados; as correrias dos caucheiros não têm ano. 1910 é o marcador do início.",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Igarapé Curequeté, afluente do Ituxi; Macurenem e Aquiry",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Kaxarari"
+  ],
+  "tipo": "morte",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 1,
+    "max": 1,
+    "unidade": "terras",
+    "observacao": "Ataques para tomar as terras de seringa e castanha (ISA)."
+   }
+  ],
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número de mortos. Em 1910 a população era \"estimada em cerca de 2 mil índios\"; até o início da década de 1980, \"devido aos violentos ataques de caucheiros peruanos e seringalistas brasileiros e às epidemias\", ficou reduzida a menos de 200 pessoas (ISA). A queda soma violência e doença e não é contagem de mortes."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A partir dos anos 1910, caucheiros peruanos e depois seringueiros brasileiros invadiram as malocas Kaxarari do Curequeté, Macurenem, Ituxi e Aquiry. Os depoimentos reunidos pelo ISA contam que os atacantes \"matava os homens tudim pra tomar a nossa terra, as mulher e as criança\", a tiro, terçado e porrete.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Kaxarari",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Kaxarari",
+    "tipo": "artigo",
+    "data": "2009-10"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "xikrin-kokorekre-expedicao-punitiva-1910",
@@ -5697,6 +6075,126 @@
   "origem": "manual"
  },
  {
+  "id": "hoerhann-posto-xokleng",
+  "titulo": "Chefe do posto do SPI Eduardo Hoerhann agride e mata Laklãnõ-Xokleng e impõe trabalho forçado",
+  "data_inicio": "1914",
+  "data_fim": "1954",
+  "precisao_data": "decada",
+  "data_estimada": true,
+  "nota_data": "O contato foi em 1914 e Hoerhann chefiou o posto \"até os anos 50\" (ISA); o fim (1954) é o ano da prisão. As fontes não datam as agressões.",
+  "local": {
+   "municipio": null,
+   "uf": "SC",
+   "regiao": "Alto vale do Itajaí, posto do SPI (depois Posto Indígena Duque de Caxias)",
+   "terra_indigena": "Ibirama Laklãnõ"
+  },
+  "povos": [
+   "Laklãnõ-Xokleng"
+  ],
+  "tipo": "morte",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO: \"trabalhos análogos à escravidão\" (Correio Braziliense), além de agressões, sem número."
+   }
+  ],
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número de mortos. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Em 1954, o crime que matou o Kaingang Lilí Priprá, perto da casa de Hoerhann, depois de ele denunciar irregularidades no posto, \"apontava para Eduardo Hoerhann\", que foi afastado do SPI e \"inocentado anos depois\" (Bartel, citando Sílvio Coelho dos Santos). O Correio Braziliense diz que ele foi preso. Sem responsabilização pelas demais violências.",
+  "resumo": "Depois do contato de 1914 no alto vale do Itajaí, o funcionário do SPI Eduardo de Lima e Silva Hoerhann, chefe do posto até os anos 1950, \"passou a agredir e matar os indígenas\" e a submetê-los a \"trabalhos análogos à escravidão\", segundo o Correio Braziliense, que cita o ancião Caxias Popó ao Cimi: os líderes que apertaram a mão do branco receberam a promessa de ficar livres dos \"bugreiros\", \"no começo era assim; depois, não\". Em 1954, Hoerhann foi preso, acusado de matar um Kaingang. O ISA registra que ele trouxe Cafuzos para o posto como mão de obra \"quase escrava\". O historiador Carlos Eduardo Bartel, citando Wiik (2010), registra que Hoerhann manteve \"os Xokleng à força dentro da TII\", com cercas e forças armadas, \"com vários episódios de violência e truculência de sua parte\".",
+  "fontes": [
+   {
+    "url": "https://www.correiobraziliense.com.br/brasil/2023/09/amp/5127576-xokleng-quem-e-o-povo-alvo-de-violencias-e-contato-forcado-ha-109-anos.html",
+    "veiculo": "Correio Braziliense, \"Xokleng: quem é o povo alvo de violências e contato forçado há 109 anos\" (Aline Gouveia)",
+    "tipo": "noticia",
+    "data": "2023-09-22"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Xokleng",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Xokleng",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://anpuh.org.br/uploads/anais-simposios/pdf/2024-07/1722423600_210627f50ff4e5ad05a6e71062d25589.pdf",
+    "veiculo": "Carlos Eduardo Bartel (IFC), \"O sertanista Eduardo de Lima e Silva Hoerhann e o SPI em Santa Catarina\", anais da ANPUH, p. 9 — PDF, cópia em data/fontes/",
+    "tipo": "artigo",
+    "data": "2024"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "ngrokothi-chacina-porto-uniao-1914",
+  "titulo": "Chacina dos Ngrokòthi-tõ-prèy (Laklãnõ-Xokleng) perto de Porto União; quase todos os sobreviventes morrem de doenças do contato",
+  "data_inicio": "1914",
+  "data_fim": "1918",
+  "precisao_data": "ano",
+  "data_estimada": true,
+  "nota_data": "A Câmara/Cimi data a chacina de 1914. O ISA não fala da chacina: registra um contato do SPI por volta de 1911 e o novo contato de 1918, quando foram contados 50 indígenas. O card vai de 1914 a 1918.",
+  "local": {
+   "municipio": "Porto União",
+   "uf": "SC",
+   "regiao": "Oeste de Santa Catarina; rio dos Pardos (Calmon e Matos Costa)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Laklãnõ-Xokleng"
+  ],
+  "tipo": "morte",
+  "outras_violencias": [
+   {
+    "tipo": "indireta",
+    "min": null,
+    "max": null,
+    "unidade": "pessoas",
+    "observacao": "Dos cerca de 50 contados em 1918 por João Serrano, do SPI, \"quase todos morreram por doenças respiratórias advindas com o contato\" (ISA). Sem número exato."
+   }
+  ],
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número para a chacina (\"uma enorme chacina\", Câmara/Cimi). Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O grupo Ngrokòthi-tõ-prèy dos Laklãnõ-Xokleng vivia no oeste de Santa Catarina, perto de Porto União. Em 1914, os que rejeitaram as condições impostas por colonizadores e pelo Estado foram executados numa enorme chacina, segundo texto da Câmara dos Deputados com informações do Cimi e do ISA. Os cerca de 50 que restaram, contatados pelo SPI em 1918 no rio dos Pardos, morreram quase todos de doenças respiratórias.",
+  "fontes": [
+   {
+    "url": "https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/cdhm/noticias/quem-sao-os-xokleng-os-indigenas-que-podem-mudar-a-trajetoria-juridica-das-demarcacoes",
+    "veiculo": "Câmara dos Deputados, Comissão de Direitos Humanos e Minorias, \"Quem são os Xokleng\" (com informações do Cimi e do ISA)",
+    "tipo": "oficial",
+    "data": "2020-04-14"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Xokleng",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Xokleng",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "xokleng-epidemias-pos-contato-1914",
   "titulo": "Epidemias matam dois terços dos Xokleng depois do contato pelo SPI",
   "data_inicio": "1914",
@@ -5784,6 +6282,61 @@
   "origem": "manual"
  },
  {
+  "id": "potiguara-noite-palha-queimada-1918",
+  "titulo": "Capangas da Companhia de Tecidos Rio Tinto queimam casas Potiguara na \"noite da palha queimada\"",
+  "data_inicio": "1918",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Rio Tinto",
+   "uf": "PB",
+   "regiao": "Aldeia Monte-Mor",
+   "terra_indigena": "Potiguara de Monte-Mor"
+  },
+  "povos": [
+   "Potiguara"
+  ],
+  "tipo": "morte",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 150,
+    "max": 150,
+    "unidade": "estruturas",
+    "observacao": "\"Tinham 150 casas de palha\" queimadas, segundo o cacique Aníbal Cordeiro Campos (Brasil de Fato)."
+   }
+  ],
+  "vitimas": {
+   "min": 4,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. O cacique Aníbal Cordeiro Campos conta que \"muitos morreram\" e que os pais e os irmãos de sua avó \"morreram queimados\"; o mínimo de 4 é o menor número que \"os pais dela, os irmãos dela\" admite (2 + 2), não uma estimativa. As mortes vêm da memória oral da comunidade."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem responsabilização nas fontes consultadas. A TI Potiguara de Monte-Mor foi homologada em dezembro de 2024.",
+  "resumo": "Em 1918, a família Lundgren, dona das Casas Pernambucanas, começou a construir a fábrica da Companhia de Tecidos Rio Tinto em terras potiguara de Monte-Mor. Numa noite, capangas com tochas incendiaram as casas de palha dos indígenas para afastá-los do canteiro — episódio lembrado como \"a noite da palha queimada\", segundo pesquisa do geógrafo Cássio Marques. O cacique Aníbal Cordeiro Campos, da aldeia Jaraguá, diz que havia 150 casas e que \"muitos morreram e muitos correram\".",
+  "fontes": [
+   {
+    "url": "https://www.brasildefato.com.br/2024/12/17/apos-seculo-de-luta-contra-usinas-e-familia-sueca-povo-potiguara-celebra-ti-homologada-e-quer-retirada-de-posseiros",
+    "veiculo": "Brasil de Fato (Gabriela Moncau)",
+    "tipo": "noticia",
+    "data": "2024-12-17"
+   },
+   {
+    "url": "https://auniao.pb.gov.br/noticias/almanaque/um-feudo-fabril",
+    "veiculo": "A União, \"Um feudo fabril\" (Ademilson José)",
+    "tipo": "midia_local",
+    "data": "2026-04-13"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "correrias-papavo-1919",
   "titulo": "Seringalista usa Huni Kuin no massacre dos Papavó e marca trabalhadores com suas iniciais",
   "data_inicio": "1919",
@@ -5834,6 +6387,95 @@
   ]
  },
  {
+  "id": "purubora-posto-tres-de-maio-1919",
+  "titulo": "Encarregado do posto Três de Maio, criado por Rondon, impõe trabalho na seringa e casamentos forçados às mulheres Puruborá",
+  "data_inicio": "1919",
+  "data_fim": "1949",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RO",
+   "regiao": "Posto Três de Maio, rio Manuel Correia",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Puruborá"
+  ],
+  "tipo": "agressao_fisica",
+  "outras_violencias": [
+   {
+    "tipo": "indireta",
+    "min": 450,
+    "max": 450,
+    "unidade": "reducao_populacional",
+    "observacao": "ESTIMATIVA dos velhos Puruborá (ISA): o posto abrigaria cerca de 600 pessoas, \"reduzidas a apenas 150 em função das epidemias\" logo depois dos contatos. Memória oral, sem contagem de mortes."
+   }
+  ],
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO: trabalho forçado na seringa e na castanha e casamentos forçados de \"praticamente todas as mulheres Puruborá\" entre 1919 e 1949 (ISA), sem número de pessoas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1919, Rondon fundou o Posto Três de Maio e o deixou com José Félix Alves do Nascimento, com \"amplos poderes\". Segundo as narrativas Puruborá reunidas pelo ISA, José Félix agiu como patrão de seringal: obrigou os indígenas a cortar seringa e coletar castanha em troca de mercadorias e dava mulheres indígenas em casamento aos seringueiros mais produtivos. Até a morte dele, em 1949, praticamente todas as mulheres Puruborá foram casadas à força, e o uso da língua foi proibido nas famílias formadas. Epidemias de gripe, sarampo, catapora e caxumba atingiram o posto logo depois dos contatos.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Puruborá",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Puruborá (Menezes, Galucio e Vander Velden)",
+    "tipo": "artigo",
+    "data": "2015-09"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "wari-rapto-madeira-mamore-1919",
+  "titulo": "Trabalhadores da Madeira-Mamoré raptam Wari' para exibi-los na cidade",
+  "data_inicio": "1919",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RO",
+   "regiao": "Ferrovia Madeira-Mamoré",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Wari'"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "\"Vários índios\", sem número (mínimo do plural)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1919, trabalhadores da ferrovia Madeira-Mamoré raptaram vários Wari' e os levaram para ser exibidos na cidade, no primeiro choque documentado entre os Wari' e os trabalhadores da ferrovia, segundo Vilaça e Conklin (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Wari'",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Wari' (Aparecida Vilaça e Beth Conklin)",
+    "tipo": "artigo",
+    "data": "1998"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "maxakali-fagundes-bahia-1920",
   "titulo": "\"Amansador\" Fagundes leva os Maxakali para a Bahia, onde sofrem epidemias",
   "data_inicio": "1920",
@@ -5881,6 +6523,52 @@
   "origem": "manual",
   "data_estimada": true,
   "nota_data": "Data estimada pela cessão das terras ao SPI, em 1920, \"nessa ocasião\" segundo o ISA."
+ },
+ {
+  "id": "pitanga-capela-kaingang-1923",
+  "titulo": "Colonos atiram contra Kaingang reunidos na capela de Santana, na Vila da Pitanga",
+  "data_inicio": "1923-04-05",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Pitanga",
+   "uf": "PR",
+   "regiao": "Vila da Serra da Pitanga (Serrinha), capela de Santana",
+   "terra_indigena": "Ivaí"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 20,
+   "max": 85,
+   "unidade": "pessoas",
+   "observacao": "\"Não se sabe ao certo a quantidade exata de mortos. Mas dezenas de kaingangs perderam a vida naquela noite\" (Brasil de Fato, com base no livro Abril Violento, de Manoel Borba de Camargo). O mínimo de 20 é o menor número que \"dezenas\" admite, não uma estimativa do total. O artigo da UEL (Gonçalves, Fraga e Cavatorta, 2015, p. 81) diz que o conflito \"culminou a morte de três colonos e de oitenta e cinco indígenas\"; a faixa vai do mínimo de \"dezenas\" aos 85 do artigo."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Os atacantes, segundo o livro citado pelo Brasil de Fato, foram os colonos Fernando Malko, Ataíde Ferreira, Gil Vaz de Camargo e Emílio Lantzmann (morto depois do ataque). Sem informação sobre responsabilização nas fontes consultadas.",
+  "resumo": "O decreto estadual n. 294, de 1913, tirou dos Kaingang terras no Paraná para a colonização. Em abril de 1923, depois que os Kaingang ocuparam a Vila da Serra da Pitanga, colonos armados esperaram a noite de 5 de abril e atiraram contra os indígenas reunidos na capela de Santana; muitos corpos foram encontrados dentro da igreja. Dezenas de Kaingang morreram, segundo o Brasil de Fato, e 85, segundo um artigo da UEL; um padre também foi morto. Pesquisadores da UEL tratam o episódio como \"a chacina contra os índios Kaingang em 1923\".",
+  "fontes": [
+   {
+    "url": "https://www.brasildefato.com.br/2024/06/07/aldeia-serrinha-o-retorno-dos-kaingangs-ao-palco-da-chacina-de-1923/",
+    "veiculo": "Brasil de Fato, \"Aldeia Serrinha: o retorno dos Kaingangs ao palco da chacina de 1923\"",
+    "tipo": "noticia",
+    "data": "2024-06-07"
+   },
+   {
+    "url": "https://ojs.uel.br/revistas/uel/index.php/ssrevista/article/download/23736/17723/107880",
+    "veiculo": "Gonçalves, Fraga e Cavatorta, Serviço Social em Revista, v. 18, n. 1 (UEL), p. 81 — PDF, cópia em data/fontes/",
+    "tipo": "artigo",
+    "data": "2015"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "xokleng-sul-bugreiros-1925",
@@ -6107,6 +6795,46 @@
   "data_estimada": true
  },
  {
+  "id": "cinta-larga-iame-seringueiros-1928",
+  "titulo": "Seringueiros a mando do seringalista Alejandro Lopes massacram aldeia Cinta Larga no rio Aripuanã",
+  "data_inicio": "1928",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Rio Aripuanã",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Cinta Larga"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número (massacre de uma aldeia). Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O caso foi denunciado ao inspetor do SPI Bento Martins de Lemos, que abriu inquérito \"com poucos resultados\" (ISA, citando SPI, Inspetoria do Amazonas e Acre, 1929).",
+  "resumo": "Em 1928, um grupo de seringueiros chefiados por Julio Torres, sob as ordens do peruano Alejandro Lopes, seringalista que dominava o rio Aripuanã, massacrou uma aldeia de indígenas então chamados \"Iamé\", identificados pelo ISA como Cinta Larga.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Cinta_larga",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Cinta Larga (com base em João Dal Poz)",
+    "tipo": "artigo",
+    "data": "2003-10"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "korubo-peruanos-1928",
   "titulo": "Peruanos matam cerca de 40 Korubo no Vale do Javari",
   "data_inicio": "1928",
@@ -6214,7 +6942,7 @@
   "vitimas": {
    "min": null,
    "max": null,
-   "observacao": "Sem número de mortos nas expedições. Na \"pacificação\", os Gavião perderam 70% da população, segundo o ISA, que se contradiz sobre a data (década de 1970 na abertura do verbete; cerca de 1950 na seção sobre população)."
+   "observacao": "Sem número de mortos nas expedições. Na \"pacificação\", os Gavião perderam 70% da população, segundo o ISA, que se contradiz sobre a data (década de 1970 na abertura do verbete; cerca de 1950 na seção sobre população). Depois do contato de 1968 com o grupo refugiado perto da PA-70, a Funai negociou sua transferência para Mãe Maria e, \"mediante uma soma em dinheiro destinada aos gastos com a remoção do grupo, a área foi entregue a uma empresa de grilagem regional\"; em Mãe Maria, os Gavião foram submetidos ao trabalho na castanha sob a tutela da Funai até retomarem a gestão dos castanhais no fim dos anos 1970 (ISA)."
   },
   "outras_violencias": [
    {
@@ -6812,6 +7540,57 @@
   "data_estimada": true
  },
  {
+  "id": "kuparak-colonos-massacre-krenak",
+  "titulo": "Colonos incendeiam aldeia krenak no Kuparak e matam mulheres e crianças",
+  "data_inicio": "1945",
+  "data_fim": "1959",
+  "precisao_data": "decada",
+  "data_estimada": true,
+  "nota_data": "Ailton Krenak situa o massacre \"no final dos anos 1940 e 1950\", sem ano exato; o intervalo 1945–1959 cobre essa indicação.",
+  "local": {
+   "municipio": null,
+   "uf": "MG",
+   "regiao": "Lado do Kuparak, perto do Posto Indígena Guido Marlière (Resplendor e Conselheiro Pena), vale do rio Doce",
+   "terra_indigena": "Krenak"
+  },
+  "povos": [
+   "Krenak"
+  ],
+  "tipo": "morte",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 1,
+    "max": 1,
+    "unidade": "aldeias",
+    "observacao": "Aldeia incendiada pelos colonos."
+   }
+  ],
+  "vitimas": {
+   "min": 4,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. Ailton Krenak diz que os colonos \"fuzilaram crianças e as mulheres e mataram muitos a facão\"; o mínimo de 4 é o menor número que \"crianças e as mulheres\" admite (ao menos 2 de cada), não uma estimativa do total. Nenhuma estimativa acadêmica encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Expulsos do Posto Indígena Guido Marlière por criadores de gado, parte dos Krenak foi para o lado do Kuparak. Ali, segundo o relato de Ailton Krenak à revista Estudos Avançados (2009), colonos incendiaram a aldeia, fuzilaram crianças e mulheres e mataram muitos a facão, no fim dos anos 1940 e nos anos 1950.",
+  "fontes": [
+   {
+    "url": "https://periodicos.usp.br/eav/article/download/10447/12175/13280",
+    "veiculo": "Estudos Avançados 23 (65), 2009, \"Genocídio e resgate dos 'Botocudo'\", entrevista de Ailton Krenak a Marco Antônio Tavares Coelho, p. 193",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "cnv-1946-1988",
   "titulo": "CNV: ao menos 8.350 indígenas mortos por ação ou omissão do Estado",
   "data_inicio": "1946",
@@ -6828,9 +7607,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 6603,
+   "min": 6599,
    "max": null,
-   "observacao": "Total do relatório: 8.350. 1747 vítima(s) de 38 caso(s) de 1946–1988 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Estimativa mínima da Comissão Nacional da Verdade (2014) para apenas 10 povos analisados; o total real é considerado muito maior. Inclui eventos que aparecem como cards separados. Composição da estimativa (nota 2, p. 254): cerca de 1.180 Tapayuna, 118 Parakanã, 72 Araweté, mais de 14 Arara, 176 Panará, 2.650 Waimiri-Atroari, 3.500 Cinta Larga, 192 Xetá, no mínimo 354 Yanomami e 85 Xavante de Marãiwatsédé. A CNV diz não ousar apresentar estimativas para os Guarani e Kaiowá mortos no MS e no PR (nota 3)."
+   "observacao": "Total do relatório: 8.350. 1751 vítima(s) de 41 caso(s) de 1946–1988 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Estimativa mínima da Comissão Nacional da Verdade (2014) para apenas 10 povos analisados; o total real é considerado muito maior. Inclui eventos que aparecem como cards separados. Composição da estimativa (nota 2, p. 254): cerca de 1.180 Tapayuna, 118 Parakanã, 72 Araweté, mais de 14 Arara, 176 Panará, 2.650 Waimiri-Atroari, 3.500 Cinta Larga, 192 Xetá, no mínimo 354 Yanomami e 85 Xavante de Marãiwatsédé. A CNV diz não ousar apresentar estimativas para os Guarani e Kaiowá mortos no MS e no PR (nota 3)."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "oficial",
@@ -8340,6 +9119,55 @@
   "data_estimada": false
  },
  {
+  "id": "zoro-acampamento-seringueiros-1963",
+  "titulo": "Seringueiros atacam acampamento zoró e raptam a única sobrevivente, uma menina",
+  "data_inicio": "1963",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Entre os rios Roosevelt e Branco (noroeste de Mato Grosso)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Zoró (Pangyjej)"
+  ],
+  "tipo": "morte",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 1,
+    "max": 1,
+    "unidade": "atingidos",
+    "observacao": "Menina raptada pelos seringueiros; o nome não é publicado."
+   }
+  ],
+  "vitimas": {
+   "min": 1,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. O ISA diz apenas que \"de um acampamento zoró atacado em 1963 sobreviveu apenas uma menina\"; o mínimo de 1 é o menor número que a frase admite, não uma estimativa. O mesmo verbete diz que incursões de seringueiros, caucheiros e garimpeiros \"tenham dizimado completamente algumas de suas aldeias\", sem data nem número."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1963, seringueiros atacaram um acampamento zoró no território entre os rios Roosevelt e Branco. Só uma menina sobreviveu, e foi raptada pelos atacantes, segundo o ISA.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Zoró",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Zoró (João Dal Poz), seção \"Histórico da pacificação\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "oro-win-massacre-1963",
   "titulo": "Massacre dos Oro Win no seringal São Luís",
   "data_inicio": "1963-08",
@@ -8555,6 +9383,46 @@
   "origem": "manual"
  },
  {
+  "id": "awa-guaja-br316-1965",
+  "titulo": "Grupo Awá Guajá levado a posto indigenista na abertura da rodovia São Luís–Belém morre meses depois",
+  "data_inicio": "1965",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "Rodovia São Luís–Belém (BR-316); Posto Indígena Gonçalves Dias",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Awá Guajá"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 6,
+   "max": 7,
+   "unidade": "pessoas",
+   "observacao": "\"Cerca de seis a sete indígenas\" de um grupo de 12 foram levados ao Posto Indígena Gonçalves Dias \"e todos morreram alguns meses depois\" (ISA, citando Gomes, 1985)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1965, durante a abertura da rodovia São Luís–Belém, trabalhadores da estrada avistaram um grupo de 12 Awá Guajá e acionaram o órgão indigenista, que levou seis ou sete deles para o Posto Indígena Gonçalves Dias. Todos morreram alguns meses depois, segundo o ISA. O ISA chama o órgão de Funai, mas em 1965 o órgão indigenista ainda era o SPI (a Funai foi criada em 1967).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Awa_Guajá",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Awa Guajá",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "bororo-tereza-cristina-1965",
   "titulo": "SPI e governo de Mato Grosso \"legalizam\" invasão de 35 mil hectares de terra bororo",
   "data_inicio": "1965",
@@ -8587,6 +9455,57 @@
     "veiculo": "José Augusto Santos Moraes (UFGD), \"Violência e corrupção no SPI: a situação dos indígenas no sul do Mato Grosso, uma abordagem a partir do Relatório Figueiredo (1960-1967)\", anais da ANPUH",
     "tipo": "artigo",
     "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "diogenes-pataxo-caramuru-krenak-1969",
+  "titulo": "Policiais metralham e queimam a casa da família de Diógenes Pataxó; ele e o pai são presos e levados ao Reformatório Krenak",
+  "data_inicio": "1965",
+  "data_fim": "1969",
+  "precisao_data": "decada",
+  "data_estimada": true,
+  "nota_data": "A fonte situa o ataque à casa \"em meados da década de 1960\" e a ida ao Krenak em 1969; o card vai de 1965 a 1969.",
+  "local": {
+   "municipio": "Pau Brasil",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "Caramuru-Paraguassu"
+  },
+  "povos": [
+   "Pataxó Hã-Hã-Hãe"
+  ],
+  "tipo": "agressao_fisica",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 1,
+    "max": 1,
+    "unidade": "estruturas",
+    "observacao": "Casa da família incendiada pelos policiais."
+   }
+  ],
+  "vitimas": {
+   "min": 2,
+   "max": 2,
+   "unidade": "presos",
+   "observacao": "Diógenes Ferreira dos Santos, então criança, e o pai (sem nome na fonte), presos seis dias na delegacia de Pau Brasil e levados ao Reformatório Krenak. A fonte não descreve violência física na prisão."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em meados da década de 1960, dois policiais acionados por um fazendeiro que se dizia dono do lugar chegaram à Reserva Caramuru, crivaram de balas a área em frente à casa da família de Diógenes Ferreira dos Santos e a incendiaram. Quando a família voltou ao Caramuru, novos policiais levaram Diógenes e o pai para a delegacia de Pau Brasil, onde ficaram presos seis dias, a mando do capitão Manoel dos Santos Pinheiro, chefe da Ajudância Minas–Bahia da Funai, até serem levados ao Reformatório Krenak, em 1969.",
+  "fontes": [
+   {
+    "url": "https://apublica.org/2013/06/ditadura-criou-cadeias-para-indios-trabalhos-forcados-torturas/",
+    "veiculo": "Agência Pública, \"Ditadura criou cadeias para índios com trabalhos forçados e torturas\" (André Campos)",
+    "tipo": "noticia",
+    "data": "2013-06-24"
    }
   ],
   "imagem": null,
@@ -8660,7 +9579,7 @@
   "vitimas": {
    "min": 80,
    "max": 85,
-   "observacao": "263 pessoas foram removidas em aviões da FAB para São Marcos, a cerca de 500 km, onde havia epidemia de sarampo; mais de 80 morreram em três semanas. Escavações encontraram uma vala comum. A CNV registra 83 mortos pela epidemia de sarampo em São Marcos (p. 218) e 85 na nota 2 (p. 254). \"Além das mortes por sarampo, quatro crianças xavante sumiram na missão.\""
+   "observacao": "263 pessoas foram removidas em aviões da FAB para São Marcos, a cerca de 500 km, onde havia epidemia de sarampo; mais de 80 morreram em três semanas. Escavações encontraram uma vala comum. A CNV registra 83 mortos pela epidemia de sarampo em São Marcos (p. 218) e 85 na nota 2 (p. 254). \"Além das mortes por sarampo, quatro crianças xavante sumiram na missão.\" José de Souza Martins (2012) dá outra versão: em 1961 o dono da fazenda pediu aviões da FAB para remover os Xavante, e \"nessa migração forçada, verdadeiro sequestro, 63 morreram de gripe\". Não está claro se ele descreve outro episódio ou o de 1966."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -8694,6 +9613,12 @@
     "veiculo": "Comissão Nacional da Verdade, Relatório, vol. II, texto 5, pp. 218 e 254 (2014; cópia em marxists.org)",
     "tipo": "oficial",
     "data": "2014-12"
+   },
+   {
+    "url": "https://ihu.unisinos.br/noticias/516497",
+    "veiculo": "José de Souza Martins, \"Por ínvios caminhos\" (O Estado de S. Paulo, 16/12/2012; reproduzido pelo IHU)",
+    "tipo": "artigo",
+    "data": "2012-12-16"
    }
   ],
   "status": "aprovado",
@@ -8707,6 +9632,48 @@
     "unidade": "deslocados"
    }
   ]
+ },
+ {
+  "id": "antonio-pankararu-krenak",
+  "titulo": "Guardas amarram e levam Antônio Pankararu, que reaparece preso no Reformatório Krenak",
+  "data_inicio": "1967",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "data_estimada": true,
+  "nota_data": "A fonte diz \"num dia no final dos anos 60\"; o ano 1967 é só o marcador da década.",
+  "local": {
+   "municipio": null,
+   "uf": "PE",
+   "regiao": null,
+   "terra_indigena": "Pankararu"
+  },
+  "povos": [
+   "Pankararu"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "presos",
+   "observacao": "Antônio Pankararu. A fonte não descreve violência na prisão, além de ter sido amarrado pelos guardas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "No fim dos anos 1960, a aldeia de Antônio Pankararu, em Pernambuco, se opunha à construção de uma hidrelétrica no São Francisco. Ele foi amarrado por guardas e sumiu; a família passou anos procurando por ele até encontrá-lo entre os indígenas presos no Reformatório Krenak, segundo o relato da neta, Cleonice Pankararu, ao Brasil de Fato.",
+  "fontes": [
+   {
+    "url": "https://www.brasildefato.com.br/2020/02/01/ditadura-militar-a-terrivel-violencia-contra-os-indios-em-mg/",
+    "veiculo": "Brasil de Fato MG, \"Ditadura militar: a terrível violência contra os índios em MG\" (Rafaella Dotta)",
+    "tipo": "noticia",
+    "data": "2020-02-01"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "aracruz-tupiniquim",
@@ -8749,6 +9716,55 @@
   "lideranca": null,
   "nota_data": "O ISA diz \"fim dos anos 60\" para a chegada da empresa; o fim é o registro de Ruschi (1971).",
   "data_estimada": true
+ },
+ {
+  "id": "ikpeng-transferencia-xingu-1967",
+  "titulo": "Invasões não indígenas e doenças forçam a transferência dos Ikpeng para dentro do Parque do Xingu",
+  "data_inicio": "1967",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Rio Jatobá; Posto Leonardo Villas-Bôas",
+   "terra_indigena": "Parque Indígena do Xingu"
+  },
+  "povos": [
+   "Ikpeng"
+  ],
+  "tipo": "territorio",
+  "outras_violencias": [
+   {
+    "tipo": "indireta",
+    "min": 5,
+    "max": 5,
+    "unidade": "pessoas",
+    "observacao": "\"Os 56 indivíduos que chegaram vivos ao posto Leonardo Villas-Bôas rapidamente foram reduzidos a 50, resultado de uma morte acidental e cinco por doenças\" (ISA)."
+   }
+  ],
+  "vitimas": {
+   "min": 56,
+   "max": 56,
+   "unidade": "deslocados",
+   "observacao": "\"Os 56 indivíduos que chegaram vivos ao posto Leonardo Villas-Bôas\" (ISA, relato do etnólogo que conviveu com os Ikpeng). O ISA diz que os Ikpeng \"aceitam a transferência\" porque \"os grupos não-indígenas que invadem a região ameaçam cada vez mais a sua existência\"; o projeto registra a mudança como deslocamento forçado, feita sob ameaça e sem alternativa."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Grupos não indígenas que invadiam a região do rio Jatobá, no Alto Xingu, ameaçavam cada vez mais a existência dos Ikpeng e lhes traziam novas doenças, segundo o ISA. Em 1967, os Ikpeng foram transferidos para outro território, dentro dos limites do Parque Indígena do Xingu. Dos 56 que chegaram vivos ao posto Leonardo Villas-Bôas, cinco morreram de doenças pouco depois. Até hoje os Ikpeng lutam para reconquistar o território do rio Jatobá, que ficou fora do Parque.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Ikpeng",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Ikpeng",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "relatorio-figueiredo",
@@ -8821,6 +9837,46 @@
     "observacao": "O relatório documenta roubo e arrendamento ilegal de terras indígenas em todo o país; número de terras não consolidado nas fontes consultadas."
    }
   ]
+ },
+ {
+  "id": "tremembe-teixeira-capim-acu-1967",
+  "titulo": "Família Tremembé Teixeira é expulsa do Capim-açu e tem as casas derrubadas",
+  "data_inicio": "1967",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Itarema",
+   "uf": "CE",
+   "regiao": "Capim-açu, Córrego do João Pereira",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tremembé"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "estruturas",
+   "observacao": "Casas derrubadas, sem número (mínimo do plural). O número de pessoas da família não é dado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A família Teixeira, que vivia no Capim-açu desde 1954 sem pagar renda nem trabalhar para o fazendeiro, sofreu ações que chegaram à Justiça nos anos 1960. Em 1967 foi expulsa, perdeu as benfeitorias e teve as casas derrubadas, o que gerou uma diáspora familiar. No começo dos anos 1970 tentou voltar e foi expulsa outra vez, segundo o ISA.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Tremembé",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Tremembé (Carlos Guilherme do Valle)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "waimiri-atroari-br174",
@@ -8963,6 +10019,63 @@
   "lideranca": null
  },
  {
+  "id": "mebengokre-br080-xingu-1971",
+  "titulo": "Traçado da BR-080 leva os Villas Bôas a pressionar a mudança dos Mebêngôkre, e decreto de 1971 corta do Parque do Xingu a terra ao norte da estrada",
+  "data_inicio": "1969",
+  "data_fim": "1971-07-13",
+  "precisao_data": "ano",
+  "data_estimada": true,
+  "nota_data": "A mudança de parte do grupo foi \"por volta de 1969\", segundo a perícia; o fim é a data do decreto que excluiu a área do Parque.",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Rio Jarina e cachoeira Von Martius, margem do Xingu na BR-080",
+   "terra_indigena": "Capoto/Jarina"
+  },
+  "povos": [
+   "Kayapó (Mebêngôkre)"
+  ],
+  "tipo": "territorio",
+  "outras_violencias": [
+   {
+    "tipo": "indireta",
+    "min": 10,
+    "max": 10,
+    "unidade": "pessoas",
+    "observacao": "\"Subsequentemente, umas dez pessoas morreram de sarampo em Jarina, sem receber qualquer atendimento médico da FUNAI\" (Lea, 1994, p. 51, citando Raoni)."
+   }
+  ],
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Região ao norte da BR-080, \"amputada do Parque do Xingu\" pelo Decreto n. 68.909, de 13/7/1971 (Lea, 1994). A perícia não dá a área nem o número de pessoas que mudaram; diz que \"aproximadamente a metade\" dos Mebêngôkre recusou a mudança e foi para o rio Jarina."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "A área ao norte da estrada nunca foi desocupada pelos Mebêngôkre; depois foi criada a Área Indígena Jarina, segundo a perícia. Sem responsabilização pelas mortes.",
+  "resumo": "Ao saber que a BR-080 passaria perto da cachoeira Von Martius, os irmãos Villas Bôas tentaram convencer os Mebêngôkre (Kayapó) a se mudar para o sul do traçado, usando Raoni como intermediário; por volta de 1969, parte do povo foi para a aldeia Pykanhikânhkáry, e os líderes Kromari e Kremoro recusaram e levaram cerca de metade para o rio Jarina. O Decreto n. 68.909, de 1971, tirou do Parque do Xingu a região ao norte da estrada. A antropóloga Vanessa Lea, em perícia para a Justiça Federal, chama a tentativa de \"transferência forçada\", que fracassou porque os Mebêngôkre nunca deixaram a área. Depois disso, cerca de dez pessoas morreram de sarampo em Jarina, sem atendimento médico da Funai.",
+  "fontes": [
+   {
+    "url": "https://acervo.socioambiental.org/sites/default/files/documents/0PD00041.pdf",
+    "veiculo": "Vanessa Rosemary Lea, Perícia histórico-antropológica da AI Capoto, vol. 1 (Justiça Federal, MT), introdução e p. 51 do laudo — PDF do acervo ISA, cópia em data/fontes/",
+    "tipo": "relatorio",
+    "data": "1994-11"
+   },
+   {
+    "url": "https://periodicos.ufmg.br/index.php/tabebuia/article/view/6394/3979",
+    "veiculo": "Relato em primeira pessoa sobre a divisão das aldeias por causa da BR-080, revista Tabebuia (UFMG) — PDF, cópia em data/fontes/",
+    "tipo": "indigenista",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "nambikwara-guapore-1969",
   "titulo": "Nambikwara do vale do Guaporé: certidões negativas, sarampo e transferências forçadas",
   "data_inicio": "1969",
@@ -9093,7 +10206,7 @@
    "min": 94,
    "max": 121,
    "unidade": "presos",
-   "observacao": "Ao menos 94 indígenas de 15 povos presos no Reformatório até dez/1972; 121 pessoas de 17 povos somando a Fazenda Guarani. Há relatos de tortura, trabalho forçado, confinamento e assassinatos. A CNV cita a lista compilada por José Gabriel Silveira Correa com 121 indígenas presos entre 1969 e 1979, identificados pelo nome: 22 Karajá, 17 Terena, 13 Maxakali, 11 Pataxó, 9 Krenak, 8 Kadiwéu, 8 Xerente, 6 Kaiowá, 4 Bororo, 3 Krahô, 3 Guarani e outros (p. 244). As fontes divergem quanto ao período (até 1972 segundo outras fontes; 1969–1979 na lista citada pela CNV)."
+   "observacao": "Ao menos 94 indígenas de 15 povos presos no Reformatório até dez/1972; 121 pessoas de 17 povos somando a Fazenda Guarani. Há relatos de tortura, trabalho forçado, confinamento e assassinatos. A CNV cita a lista compilada por José Gabriel Silveira Correa com 121 indígenas presos entre 1969 e 1979, identificados pelo nome: 22 Karajá, 17 Terena, 13 Maxakali, 11 Pataxó, 9 Krenak, 8 Kadiwéu, 8 Xerente, 6 Kaiowá, 4 Bororo, 3 Krahô, 3 Guarani e outros (p. 244). As fontes divergem quanto ao período (até 1972 segundo outras fontes; 1969–1979 na lista citada pela CNV). A pedagoga Geralda Chaves Soares, que viveu oito anos com os Maxakali, lembra de um Maxakali preso no Reformatório obrigado a tomar leite fervendo e água gelada, que voltou sem conseguir se alimentar e morreu (Brasil de Fato, 2020)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
@@ -9136,6 +10249,12 @@
     "veiculo": "Ministério Público Federal, 6ª CCR, requerimento de anistia política do povo Krenak (2015)",
     "tipo": "oficial",
     "data": "2015"
+   },
+   {
+    "url": "https://www.brasildefato.com.br/2020/02/01/ditadura-militar-a-terrivel-violencia-contra-os-indios-em-mg/",
+    "veiculo": "Brasil de Fato MG, \"Ditadura militar: a terrível violência contra os índios em MG\" (Rafaella Dotta)",
+    "tipo": "noticia",
+    "data": "2020-02-01"
    }
   ],
   "imagem": null,
@@ -9157,6 +10276,46 @@
     "unidade": "terras"
    }
   ]
+ },
+ {
+  "id": "dede-baena-desaparecido-krenak-1969",
+  "titulo": "Dedé Baenã é levado ao Reformatório Krenak a pedido da Funai e desaparece",
+  "data_inicio": "1969-08",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Resplendor",
+   "uf": "MG",
+   "regiao": "Do sul da Bahia para o Reformatório Krenak",
+   "terra_indigena": "Krenak"
+  },
+  "povos": [
+   "Baenã"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "Dedé Baenã, desaparecido depois de entrar no reformatório."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Ofícios da Funai dizem que, em agosto de 1969, Dedé Baenã, do sul da Bahia, foi levado ao Reformatório Krenak a pedido de um funcionário do órgão, que o qualificava como \"índio problema\". Segundo a historiadora Maria Hilda Paraíso (UFBA), ele foi preso depois de protestar contra a suspensão da assistência anunciada pelo capitão Pinheiro. Nunca mais foi visto; indígenas da região dizem que ele teria sido executado por um militar que vigiava os presos.",
+  "fontes": [
+   {
+    "url": "https://apublica.org/2013/06/ditadura-criou-cadeias-para-indios-trabalhos-forcados-torturas/",
+    "veiculo": "Agência Pública, \"Ditadura criou cadeias para índios com trabalhos forçados e torturas\" (André Campos)",
+    "tipo": "noticia",
+    "data": "2013-06-24"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "guarda-rural-indigena-grin",
@@ -9277,6 +10436,63 @@
     "observacao": "Em 1970, cerca de 700 Parakanã foram transferidos de seu território para a aldeia Pucuruí e a reserva Parakanã (CNV, p. 229)."
    }
   ]
+ },
+ {
+  "id": "piripkura-massacre",
+  "titulo": "Homens brancos massacram a família de Rita Piripkura",
+  "data_inicio": "1970",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "data_estimada": true,
+  "nota_data": "As fontes divergem: o massacre teria ocorrido \"provavelmente na década de 1970\" (openDemocracy); a Mongabay o situa pouco antes do primeiro contato, nos anos 1980, segundo Elias Bigio, ex-coordenador da Funai.",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": null,
+   "terra_indigena": "Piripkura"
+  },
+  "povos": [
+   "Piripkura"
+  ],
+  "tipo": "morte",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 1,
+    "max": 1,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO: Rita foi levada a uma fazenda para \"realizar trabalho análogo à escravidão\" (Fabrício Amorim, citado pela openDemocracy), sem data."
+   }
+  ],
+  "vitimas": {
+   "min": 9,
+   "max": 9,
+   "unidade": "pessoas",
+   "observacao": "\"Rita perdeu nove parentes\" (openDemocracy, com base em vídeo da Survival International). Restaram dois Piripkura de que se tem registro, Baita e Tamandua."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Segundo o relato de Rita Piripkura, homens brancos atacaram seu grupo na Amazônia mato-grossense; ela perdeu nove parentes. Rita foi depois levada a uma fazenda para fazer \"trabalho análogo à escravidão\", segundo Fabrício Amorim (Opi). Hoje só se tem registro de dois Piripkura na floresta, Baita e Tamandua.",
+  "fontes": [
+   {
+    "url": "https://www.opendemocracy.net/pt/destino-ultimos-piripkuras-maos-funai-tomada-pelo-bolsonarismo/",
+    "veiculo": "openDemocracy (Manuella Libardi)",
+    "tipo": "noticia",
+    "data": "2021-09-02"
+   },
+   {
+    "url": "https://news.mongabay.com/2020/11/surrounded-by-intruders-the-last-of-brazils-piripkura-hold-out-in-the-amazon/",
+    "veiculo": "Mongabay (Maurício Angelo)",
+    "tipo": "noticia",
+    "data": "2020-11-13"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "tapayuna-transferencia-1970",
@@ -9546,6 +10762,52 @@
   ]
  },
  {
+  "id": "guato-ilha-insua-exercito-1972",
+  "titulo": "Exército toma a ilha dos Guató no Pantanal e a arrenda a pecuaristas",
+  "data_inicio": "1972",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Corumbá",
+   "uf": "MS",
+   "regiao": "Ilha Ínsua, Pantanal",
+   "terra_indigena": "Guató"
+  },
+  "povos": [
+   "Guató"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "Sem número de pessoas. As fontes divergem quanto à data: a Agência Brasil, relatando a audiência da CNV, diz que a ilha foi \"tomada pelo Exército em 1972 e arrendada para pecuaristas\"; o ISA situa a expulsão mais intensa dos Guató entre 1940 e 1950, pelo gado dos fazendeiros, e diz que algumas famílias ficaram na ilha Ínsua por causa da instalação de uma base militar."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Segundo depoimento do indígena Zaqueu em audiência da CNV, a ilha onde os Guató viviam foi tomada pelo Exército em 1972 e arrendada a pecuaristas; o gado expulsou as famílias, que se espalharam por municípios próximos de Corumbá. O ISA registra que desde os anos 1940 o gado dos fazendeiros invadia as roças guató na ilha Ínsua.",
+  "fontes": [
+   {
+    "url": "https://www.jornalopcao.com.br/ultimas-noticias/remocao-de-terras-indigenas-durante-ditadura-e-lembrada-em-audiencia-da-cnv-2742/",
+    "veiculo": "Jornal Opção (Agência Brasil), \"Remoção de terras indígenas durante ditadura é lembrada em audiência da CNV\"",
+    "tipo": "noticia",
+    "data": "2014-04-27"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Guató",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Guató",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "ava-canoeiro-captura-1973",
   "titulo": "Frente de Atração da Funai captura Avá-Canoeiro a tiros",
   "data_inicio": "1973",
@@ -9719,6 +10981,67 @@
   ]
  },
  {
+  "id": "wajapi-perimetral-norte-1973",
+  "titulo": "Funai faz o \"contato\" com os Wajãpi para abrir a Perimetral Norte, que avança 30 km na terra indígena",
+  "data_inicio": "1973",
+  "data_fim": "1976",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AP",
+   "regiao": "Rio Amapari",
+   "terra_indigena": "Wajãpi"
+  },
+  "povos": [
+   "Wajãpi"
+  ],
+  "tipo": "indireta",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 1,
+    "max": 1,
+    "unidade": "terras",
+    "observacao": "A estrada penetrou mais de 30 km na área indígena (ISA)."
+   }
+  ],
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número de mortos. O ISA registra que os Wajãpi \"contavam, no Brasil, com 151 indivíduos\" nessa época (população, não mortos); a Mídia Ninja (versão em inglês) diz que a equipe da Funai encontrou um povo devastado pelo sarampo, reduzido a 150 pessoas. Nenhuma estimativa acadêmica de mortos encontrada nas fontes consultadas. A CNV inclui os Wajãpi entre os povos que sofreram \"mortandades\" (p. 239)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1973, uma equipe de atração da Funai que preparava a abertura da rodovia Perimetral Norte (BR-210) \"contatou\" os Wajãpi do Amapari, já devastados pelo sarampo. Quando as obras pararam, em 1976, a estrada já entrava mais de 30 km na área indígena e a abria a caçadores e garimpeiros, segundo o ISA.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Wajãpi",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Wajãpi (Dominique T. Gallois)",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://midianinja.org/?p=23277",
+    "veiculo": "Mídia Ninja (Andressa Santa Cruz e Bruno Walter Caporrino)",
+    "tipo": "noticia",
+    "data": "2019-08-04"
+   },
+   {
+    "url": "https://www.marxists.org/portugues/tematica/livros/cnv/pdf/volume_2_digital.pdf",
+    "veiculo": "Comissão Nacional da Verdade, Relatório, vol. II, texto 5, p. 239 (2014; cópia em marxists.org)",
+    "tipo": "oficial",
+    "data": "2014-12"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "akratikateje-tucurui-1974",
   "titulo": "Tucuruí: transferência forçada dos Akrãtikatêjê (Gavião da Montanha)",
   "data_inicio": "1974",
@@ -9738,7 +11061,7 @@
    "min": 45,
    "max": 45,
    "unidade": "deslocados",
-   "observacao": "\"Aproximadamente 45 pessoas, à época\" (CNV, p. 231)."
+   "observacao": "\"Aproximadamente 45 pessoas, à época\" (CNV, p. 231). As fontes divergem quanto à data: o ISA diz que \"a Funai determinou então a remoção do grupo da Montanha para o interior do PI Mãe Maria\" em 1971, antes do início da barragem (1972); a CNV liga a transferência à construção de Tucuruí, em meados da década de 1970."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
@@ -9751,6 +11074,12 @@
     "veiculo": "Comissão Nacional da Verdade, Relatório, vol. II, texto 5, pp. 205 e 231 (2014; cópia em marxists.org)",
     "tipo": "oficial",
     "data": "2014-12"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Gavião_Parkatêjê",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Gavião Parkatêjê (Iara Ferraz)",
+    "tipo": "artigo",
+    "data": null
    }
   ],
   "imagem": null,
@@ -9779,7 +11108,7 @@
   "vitimas": {
    "min": 23,
    "max": null,
-   "observacao": "Piso documental: entre 1974, quando a população Yawaripë do vale do Ajarani foi estimada em 102 pessoas, e meados de 1975, o grupo sofreu 23 mortes por epidemias trazidas pelo contato com os trabalhadores da obra, caindo para 79 (Taylor, citado no laudo de Nádia Farage, 1999, apud Sousa, Faces da História). As 23 mortes equivalem a cerca de 22%, o percentual que Ramos (1979) dá para quatro aldeias no mesmo período. Ficam sem número absoluto a epidemia de sarampo que matou metade de outras quatro comunidades dois anos depois e os 80% da população da região citados pelo ISA. A CNV registra que em 1974 \"a primeira epidemia vitimou 20 índios\" e estima que cerca de 80% da população do rio Apiaú tenha morrido em meados da década de 1970 (Ramos, 1993). As fontes divergem sobre o Ajarani: de cerca de 400 pessoas nos anos 1960 a 79 em 1975, segundo a CNV; de 102 em 1974 a 79 em 1975, segundo Taylor."
+   "observacao": "Piso documental: entre 1974, quando a população Yawaripë do vale do Ajarani foi estimada em 102 pessoas, e meados de 1975, o grupo sofreu 23 mortes por epidemias trazidas pelo contato com os trabalhadores da obra, caindo para 79 (Taylor, citado no laudo de Nádia Farage, 1999, apud Sousa, Faces da História). As 23 mortes equivalem a cerca de 22%, o percentual que Ramos (1979) dá para quatro aldeias no mesmo período. Ficam sem número absoluto a epidemia de sarampo que matou metade de outras quatro comunidades dois anos depois e os 80% da população da região citados pelo ISA. A CNV registra que em 1974 \"a primeira epidemia vitimou 20 índios\" e estima que cerca de 80% da população do rio Apiaú tenha morrido em meados da década de 1970 (Ramos, 1993). As fontes divergem sobre o Ajarani: de cerca de 400 pessoas nos anos 1960 a 79 em 1975, segundo a CNV; de 102 em 1974 a 79 em 1975, segundo Taylor. Na Serra das Surucucus, a CNV (p. 232) registra que a Divisão de Saúde da Funai se negou a vacinar os indígenas e que a exploração de cassiterita começou ali em grande escala em 1975, abrindo as invasões garimpeiras."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -9957,6 +11286,54 @@
   "origem": "manual"
  },
  {
+  "id": "matis-contato-epidemias-1976",
+  "titulo": "Epidemias depois da \"atração\" da Funai matam cerca de um terço dos Matis",
+  "data_inicio": "1975",
+  "data_fim": "1983",
+  "precisao_data": "ano",
+  "data_estimada": true,
+  "nota_data": "As fontes divergem sobre o primeiro contato: 25/08/1975 segundo a Campanha Javari (1986) e 21/12/1976 segundo Melatti (1981), ambos citados pelo ISA. O fim (1983) é o ano da contagem de 87 sobreviventes.",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Ituí, Posto Indígena de Atração Ituí",
+   "terra_indigena": "Vale do Javari"
+  },
+  "povos": [
+   "Matis"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 58,
+   "max": 60,
+   "unidade": "pessoas",
+   "observacao": "Soma das parcelas que o ISA dá: \"de 10 a 12 mortes ocasionadas por várias doenças\" entre 1976 e 1980 e \"em torno de 48 Matis\" mortos por duas epidemias de gripe entre junho de 1981 e junho de 1982. Em 1983, \"a população Matis passou de 135 para 87 pessoas - com a morte de 35% de sua população\" (ISA, citando Porantim, 1982; Melatti, 1983; Campanha Javari, 1986). Barbara Arisi (2016) estima que \"dois terços da população matis\" tenham morrido em decorrência do contato. Nenhuma fonte publica os nomes."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Depois dos primeiros contatos feitos pela Funai a partir do Posto Indígena de Atração Ituí, epidemias de gripe e outras doenças mataram de 58 a 60 Matis entre 1976 e 1982, segundo o ISA; em 1983 restavam 87 pessoas. O ISA registra que, a partir de 1978, o posto \"não tinha remédios para a assistência ou gasolina para remoção dos casos mais graves\". Os mais atingidos foram crianças e idosos. Segundo a antropóloga Barbara Arisi, o contato ocorreu quando \"a Funai auxiliou a Petrobrás a realizar perfurações\" na região, com uma frente de atração improvisada.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Matis",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Matis (Hilton Nascimento, CTI)",
+    "tipo": "artigo",
+    "data": "2008-04"
+   },
+   {
+    "url": "https://www.cartacapital.com.br/?p=10052",
+    "veiculo": "CartaCapital, \"A Funai e a farsa da política dos 'índios isolados'\" (Barbara Arisi)",
+    "tipo": "artigo",
+    "data": "2016-01-27"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "arawete-contato-1976",
   "titulo": "Mortes de Araweté no contato da Funai após a Transamazônica",
   "data_inicio": "1976",
@@ -10012,6 +11389,86 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "awa-guaja-turiacu-1976",
+  "titulo": "Doenças depois do contato no alto Turiaçu reduzem grupo Awá Guajá de 56 para 26 pessoas",
+  "data_inicio": "1976",
+  "data_fim": "1980",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "Alto rio Turiaçu; aldeia Cocal (antigo Posto Indígena Guajá)",
+   "terra_indigena": "Alto Turiaçu"
+  },
+  "povos": [
+   "Awá Guajá"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 30,
+   "max": 30,
+   "unidade": "reducao_populacional",
+   "observacao": "\"Dos 56 indivíduos contatados em 1976, restaram somente 26 pessoas, em 1980, doentes de malária e gripe\" (ISA, citando Gomes e Meirelles, 2002). A queda de 30 é cálculo do projeto a partir desses números; a fonte não conta os mortos. Gomes (1985), citado pelo ISA, diz que desde essa época até o fim da década de 1980 os Awá morreram de \"tuberculose, sarampo, malária, disenteria e, sobretudo, gripe\"."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Depois de expedições de atração iniciadas em 1973, o órgão indigenista contatou em 1976 um grupo Awá Guajá no alto rio Turiaçu, que deu origem à aldeia Cocal. Dos 56 contatados, restavam 26 em 1980, doentes de malária e gripe, segundo o ISA.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Awa_Guajá",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Awa Guajá, seção \"Histórias dos contatos\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "colonia-guarani-foz-titulos-1976",
+  "titulo": "Incra prepara títulos para colonos na Colônia Guarani, em Foz do Iguaçu, com aval da Funai",
+  "data_inicio": "1976",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Foz do Iguaçu",
+   "uf": "PR",
+   "regiao": "Colônia Guarani (Três Lagoas)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Avá-Guarani"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Colônia Guarani (Três Lagoas). Ofício do Incra de 23/01/1976 fala em títulos para \"55 ocupantes\"; o relatório da Funai, em \"70 lotes prontos para ser entregues\". Na década de 1930 viviam ali \"cerca de 40 famílias indígenas\", segundo o mesmo relatório."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1976, o Incra preparou a titulação a colonos da Colônia Guarani, em Foz do Iguaçu, demarcada dentro da área ocupada pelos Guarani. O relatório do servidor da Funai Nelson Silva registra a área \"toda intrusada\", diz que não vive família indígena alguma ali e sugere levar os Guarani que fossem encontrados para o Parque Nacional do Iguaçu. O CTI lembra que Nelson Silva é o mesmo que, como chefe do posto de Rio das Cobras, praticou violências descritas no Relatório Figueiredo.",
+  "fontes": [
+   {
+    "url": "https://biblioteca.trabalhoindigenista.org.br/wp-content/uploads/2018/07/Relatório-CNV_final_.pdf",
+    "veiculo": "Centro de Trabalho Indigenista, relatório à Comissão Nacional da Verdade sobre os Guarani do oeste do Paraná, p. 61",
+    "tipo": "relatorio",
+    "data": "2013-10"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "karipuna-ro-contato-1976",
@@ -10092,6 +11549,46 @@
     "veiculo": "Comissão Nacional da Verdade, Relatório, vol. II, texto 5, p. 216 (2014; cópia em marxists.org)",
     "tipo": "oficial",
     "data": "2014-12"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "zoro-contato-epidemias-1976",
+  "titulo": "\"Pacificação\" da Funai é seguida de epidemias que matam 44 Zoró",
+  "data_inicio": "1976",
+  "data_fim": "1979",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Rio Branco, afluente do Roosevelt (noroeste de Mato Grosso)",
+   "terra_indigena": "Zoró"
+  },
+  "povos": [
+   "Zoró (Pangyjej)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 44,
+   "max": 44,
+   "unidade": "pessoas",
+   "observacao": "\"Desde os primeiros contatos com os peões da fazenda Castanhal, em 1976, até fins de 1979, ocorreram cerca de 44 óbitos, metade dos quais de pessoas com trinta anos ou mais\" (ISA, citando Forseth & Lovøld, 1984, e Brunelli, 1987). As estimativas de população divergem: os sertanistas da Funai estimavam 800 a 1.000 pessoas, número que \"um ano depois do contato\" havia se reduzido à metade; a tabela do ISA dá 350 em 1977."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Os Zoró, pressionados por seringais, madeireiras e posseiros depois da abertura da BR-364, encontraram peões da fazenda Castanhal em 1976; em outubro de 1977 uma expedição da Funai chefiada por Apoena Meirelles fez o contato oficial na sede da fazenda. Tuberculose, gripe, diarreia e malária mataram cerca de 44 pessoas até o fim de 1979, segundo o ISA, que chama de \"desastrosos\" as omissões e a conivência do órgão indigenista.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Zoró",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Zoró (João Dal Poz)",
+    "tipo": "artigo",
+    "data": null
    }
   ],
   "imagem": null,
@@ -10228,6 +11725,48 @@
   "origem": "manual"
  },
  {
+  "id": "tremembe-tapera-ducoco",
+  "titulo": "Ducoco Agrícola despeja famílias Tremembé da Tapera",
+  "data_inicio": "1977",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "data_estimada": true,
+  "nota_data": "O ISA situa a compra das fazendas \"no fim da década de 1970\" e não data o despejo; o ano 1977 é só o marcador.",
+  "local": {
+   "municipio": "Itarema",
+   "uf": "CE",
+   "regiao": "Tapera, antiga fazenda São Gabriel",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tremembé"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "familias",
+   "observacao": "\"Muitas famílias\", sem número (mínimo do plural)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "No fim da década de 1970, empresas de plantio de coqueiro compraram fazendas vizinhas da antiga Terra do Aldeamento dos Tremembé. Uma delas, a Ducoco Agrícola S.A., que adquiriu a antiga fazenda São Gabriel, despejou muitas famílias da região da Tapera, segundo o ISA. Nos anos 1980 a comunidade denunciou queima de roçados, destruição de casas de farinha e ameaças de capangas.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Tremembé",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Tremembé (Carlos Guilherme do Valle)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "ofaie-transferencia-kadiweu-1978",
   "titulo": "Funai transfere os Ofaié para a reserva Kadiwéu",
   "data_inicio": "1978",
@@ -10280,6 +11819,46 @@
   "lideranca": null,
   "nota_data": "CNV, vol. II, p. 216: os Ofaié \"passaram oito anos\" na reserva Kadiwéu; o fim (1986) é calculado a partir disso.",
   "data_estimada": true
+ },
+ {
+  "id": "potiguara-agicam-funai-1978",
+  "titulo": "Funai autoriza a instalação da Agroindústria Camaratuba (AGICAM) na terra Potiguara",
+  "data_inicio": "1978",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PB",
+   "regiao": "Terra Indígena Potiguara (Baía da Traição, Marcação e Rio Tinto)",
+   "terra_indigena": "Potiguara"
+  },
+  "povos": [
+   "Potiguara"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Terra Potiguara; a fonte não dá a área ocupada pela usina nem número de pessoas atingidas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1978, a Funai autorizou a instalação da usina Agroindústria Camaratuba (AGICAM) na terra indígena Potiguara. Segundo o antropólogo José Glebson Vieira, no ISA, a autorização mostrou o descaso do órgão com a posse indígena e estimulou a expansão dos canaviais e o aumento de invasores. Diante da ameaça, os Potiguara iniciaram a autodemarcação, frustrada pela Funai.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Potiguara",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Potiguara (José Glebson Vieira)",
+    "tipo": "artigo",
+    "data": "2006-10"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "rancho-jakare-kadiweu-1978",
@@ -10409,6 +11988,90 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "Liderança pankararé (a CNV cita o caso entre as mortes e atentados contra lideranças)"
+ },
+ {
+  "id": "nelson-xangre-ameaca-1980",
+  "titulo": "Cacique Kaingang Nelson Xangrê denuncia ameaça de morte de funcionário da Funai",
+  "data_inicio": "1980",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "data_estimada": true,
+  "nota_data": "A CNV cita a entrevista do Porantim de junho/julho de 1980 (ano III, n. 20, p. 9), dada depois de três meses de esconderijo; a ameaça é anterior, de 1980 ou do fim de 1979.",
+  "local": {
+   "municipio": "Nonoai",
+   "uf": "RS",
+   "regiao": null,
+   "terra_indigena": "Nonoai"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "Ameaça de morte contra Nelson Xangrê."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Depois de liderar a expulsão dos intrusos da TI Nonoai, o cacique Nelson Xangrê passou a sofrer ameaças que atribuiu a um funcionário da Funai. Após três meses escondido, disse ao Porantim (junho/julho de 1980) que a ameaça de morte partiu de um funcionário do órgão: \"É que eu não deixava a Funai torcer meu braço\". A CNV registra o caso entre as ameaças a lideranças Kaingang que se opunham à exploração de madeira nas terras indígenas.",
+  "fontes": [
+   {
+    "url": "https://www.marxists.org/portugues/tematica/livros/cnv/pdf/volume_2_digital.pdf",
+    "veiculo": "Comissão Nacional da Verdade, Relatório, vol. II, texto 5, p. 251 (2014; cópia em marxists.org)",
+    "tipo": "oficial",
+    "data": "2014-12"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "cacique"
+ },
+ {
+  "id": "truka-sememp-lavoura-1980",
+  "titulo": "Companhia de Sementes e Mudas de Pernambuco invade a Ilha da Assunção e destrói 17 hectares de lavoura dos Truká",
+  "data_inicio": "1980",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "data_estimada": true,
+  "nota_data": "A única data é o ano da foto cuja legenda registra a destruição (1980); a invasão pode ser anterior.",
+  "local": {
+   "municipio": "Cabrobó",
+   "uf": "PE",
+   "regiao": "Ilha da Assunção, rio São Francisco",
+   "terra_indigena": "Truká"
+  },
+  "povos": [
+   "Truká"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Lavoura de feijão de 17 hectares destruída, segundo a legenda de uma foto de 1980 no verbete do ISA. A fonte não registra pessoas feridas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A Companhia de Sementes e Mudas de Pernambuco (SEMEMPE) invadiu terras dos Truká na Ilha da Assunção, no rio São Francisco, e destruiu 17 hectares de lavoura de feijão dos indígenas, segundo o ISA. O verbete registra que desde 1965 o estado de Pernambuco havia comprado parte da ilha para um núcleo de colonização, ignorando a ação do SPI, e que no fim dos anos 1960 outro órgão estatal se apropriou de um trecho da ilha para um viveiro de mudas.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Truká",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Truká (Equipe de edição; legenda de foto de Aderbal Brandão Gomes de Sá, 1980)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "angelo-kreta-1980",
@@ -10690,7 +12353,7 @@
   "vitimas": {
    "min": 17,
    "max": null,
-   "observacao": "17 lideranças assassinadas entre 1982 e 1997 (sobrinho de Galdino, ao IHU); lista da FASE chega a mais de 20 nomes. Inclui casos com card próprio (João Cravim, Djalma Souza Lima, Galdino)."
+   "observacao": "17 lideranças assassinadas entre 1982 e 1997 (sobrinho de Galdino, ao IHU); a FASE (manifesto de 2008) fala na morte de \"mais de 20 lideranças que lutavam pela terra\" e nomeia oito: Antônio Júlio da Silva (1983), Jacinto Rodrigues e José Pereira (1986), Djalma Souza Lima (1988), João Cravim (1988), Galdino Jesus dos Santos (1997), Raimundo Sota (2002) e Aurino Pereira dos Santos (2007). Inclui casos com card próprio (João Cravim, Djalma Souza Lima, Galdino)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -10715,6 +12378,95 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "pataxo-sao-lucas-cerco-1982",
+  "titulo": "Fazendeiros cercam os Pataxó Hã-Hã-Hãe na fazenda São Lucas; 29 crianças morrem em três anos",
+  "data_inicio": "1982",
+  "data_fim": "1985",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "BA",
+   "regiao": "Fazenda São Lucas",
+   "terra_indigena": "Caramuru-Paraguassu"
+  },
+  "povos": [
+   "Pataxó Hã-Hã-Hãe"
+  ],
+  "tipo": "indireta",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "atingidos",
+    "observacao": "Ameaças e agressões de capangas contra a comunidade, sem número (mínimo do plural)."
+   }
+  ],
+  "vitimas": {
+   "min": 29,
+   "max": 29,
+   "unidade": "pessoas",
+   "observacao": "\"In three years, from 1982 to 1985, 29 children died\" (Ordep Serra, Cultural Survival). A fonte não detalha a causa das mortes; ela as registra no contexto do bloqueio imposto pelos fazendeiros. Fonte única para o número."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1982, os Pataxó Hã-Hã-Hãe que viviam refugiados na Fazenda Guarani, em Minas Gerais, voltaram à Reserva Caramuru-Paraguassu e ocuparam a fazenda São Lucas, criada pelo grileiro Jenner Pereira Rocha. Desde então, segundo o antropólogo Ordep Serra, sofreram ameaças e agressões de capangas; os fazendeiros os impediam de ir às cidades vizinhas comprar comida e até de buscar água na seca. Entre 1982 e 1985, 29 crianças morreram.",
+  "fontes": [
+   {
+    "url": "https://www.culturalsurvival.org/node/4422",
+    "veiculo": "Cultural Survival Quarterly, \"The Pataxo of Bahia: Persecution and Discrimination Continue\" (Ordep Serra)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "waldomiro-osmino-maxakali-1982",
+  "titulo": "Waldomiro e Osmino Maxakali são assassinados",
+  "data_inicio": "1982",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MG",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Maxakali (Tikmũ'ũn)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": 2,
+   "unidade": "pessoas",
+   "observacao": "Waldomiro Maxacali e Osmino Maxacali (grafia da fonte)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "A Comissão da Verdade de Minas Gerais recomendou investigar as mortes; sem informação sobre inquérito nas fontes consultadas.",
+  "resumo": "A Comissão da Verdade de Minas Gerais recomendou a investigação das mortes de Waldomiro Maxacali e Osmino Maxacali, \"assassinados em 1982\", segundo o Brasil de Fato. As fontes lidas não dizem onde nem por quem.",
+  "fontes": [
+   {
+    "url": "https://www.brasildefato.com.br/2020/02/01/ditadura-militar-a-terrivel-violencia-contra-os-indios-em-mg/",
+    "veiculo": "Brasil de Fato MG, \"Ditadura militar: a terrível violência contra os índios em MG\" (Rafaella Dotta)",
+    "tipo": "noticia",
+    "data": "2020-02-01"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "cinta-larga-guariba-1982",
@@ -10919,6 +12671,52 @@
   "lideranca": "liderança Guarani, Herói Nacional"
  },
  {
+  "id": "antonio-julio-pataxo-1984",
+  "titulo": "Tiro de rifle disparado da fazenda Paraíso fere na cabeça Antonio Julio da Silva, Pataxó",
+  "data_inicio": "1984",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "BA",
+   "regiao": "Fazenda São Lucas, vizinha da fazenda Paraíso",
+   "terra_indigena": "Caramuru-Paraguassu"
+  },
+  "povos": [
+   "Pataxó Hã-Hã-Hãe"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Antonio Julio da Silva, ferido na cabeça. As fontes divergem: o manifesto Pataxó Hã-Hã-Hãe publicado pela FASE (2008) põe Antônio Júlio da Silva entre as lideranças mortas, com o ano de 1983; Ordep Serra relata o tiro na cabeça em 1984 e não diz se ele morreu."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1984, fazendeiros que não conseguiam expulsar os Pataxó Hã-Hã-Hãe da fazenda São Lucas intensificaram a violência: Antonio Julio da Silva foi ferido na cabeça por um tiro de rifle disparado da fazenda Paraíso, vizinha. Um mês depois, dois funcionários da Funai que voltavam de depor sobre o caso quase foram mortos por pistoleiros, segundo Ordep Serra.",
+  "fontes": [
+   {
+    "url": "https://www.culturalsurvival.org/node/4422",
+    "veiculo": "Cultural Survival Quarterly, \"The Pataxo of Bahia: Persecution and Discrimination Continue\" (Ordep Serra)",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://fase.org.br/wp-content/uploads/2014/08/Ha-Ha-Hae.pdf",
+    "veiculo": "FASE, campanha e manifesto do povo Pataxó Hã-Hã-Hãe sobre a ACO 312 — PDF, cópia em data/fontes/",
+    "tipo": "indigenista",
+    "data": "2008"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "tucurui-parakana",
   "titulo": "Hidrelétrica de Tucuruí inunda parte da TI Parakanã",
   "data_inicio": "1984",
@@ -10957,6 +12755,49 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "jose-carvalho-kiriri-1984",
+  "titulo": "Em conflito com posseiros e fazendeiros que querem tomar a terra Kiriri, José Carvalho, Kiriri, é assassinado em Ribeira do Pombal",
+  "data_inicio": "1984-07",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "data_estimada": true,
+  "nota_data": "O jornal de 5/8/1984 diz que o assassinato foi \"há poucos dias\"; julho de 1984 vem dos resumos de imprensa que deram a pista.",
+  "local": {
+   "municipio": "Ribeira do Pombal",
+   "uf": "BA",
+   "regiao": "Povoado de Mirandela, perto da reserva Kiriri",
+   "terra_indigena": "Kiriri"
+  },
+  "povos": [
+   "Kiriri"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "\"O índio José Carvalho foi assassinado há poucos dias\" (Jornal do Brasil, 5/8/1984). Resumos de A Tarde e da Folha da Tarde citados em notícias antigas do ISA falam em 1 a 3 mortos, mas não foram lidos; aqui fica só a morte lida na fonte."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre autoria, investigação ou responsabilização nas fontes consultadas. O cardeal prometeu procurar pessoalmente o governador João Durval Carneiro para tratar da questão, segundo o jornal.",
+  "resumo": "Em 1984, o índio Kiriri José Carvalho foi assassinado no município de Ribeira do Pombal, num conflito entre os Kiriri, posseiros e fazendeiros, segundo o Jornal do Brasil. Depois de receber uma comissão da Associação Nacional de Apoio ao Índio (ANAÍ), o arcebispo de Salvador, cardeal Avelar Brandão Vilela, pediu à Secretaria de Segurança Pública da Bahia providências para impedir um novo conflito e relatou ao Departamento de Polícia do Interior o clima de tensão no povoado de Mirandela, perto da reserva. O presidente da ANAÍ, Ordep Serra, disse que a ajuda do arcebispo era importante para a integridade física dos índios, \"ameaçados por fazendeiros que querem tomar suas terras\".",
+  "fontes": [
+   {
+    "url": "https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=030015_10&pagfis=124617",
+    "veiculo": "Jornal do Brasil, \"Arcebispo faz apelo por índios\", 1º caderno, p. 14 (Hemeroteca Digital da BN)",
+    "tipo": "noticia",
+    "data": "1984-08-05",
+    "verificado_navegador": "2026-12-01"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "akuntsu-massacre-1985",
@@ -11373,7 +13214,7 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Cacique Rosalino Gomes de Oliveira, morto de madrugada em casa. O ISA diz que três lideranças foram assassinadas no período, entre elas Rosalino; os outros nomes não estão nas fontes lidas."
+   "observacao": "Cacique Rosalino Gomes de Oliveira, morto de madrugada em casa. O ISA diz que três lideranças foram assassinadas no período, entre elas Rosalino; os outros nomes não estão nas fontes lidas. O ISA registra que, entre a criação do GT da Funai (1978) e o início da homologação, nove anos depois, \"três lideranças indígenas foram assassinadas, entre elas Rosalino, por grileiros comandados por um fazendeiro\"; as outras duas não são nomeadas."
   },
   "outras_violencias": [
    {
@@ -17805,6 +19646,65 @@
   }
  },
  {
+  "id": "morcego-agrotoxicos-serra-da-moca-2021",
+  "titulo": "Fazendeiros e empresa de aviação pulverizam agrotóxicos perto da comunidade Morcego, na TI Serra da Moça",
+  "data_inicio": "2021",
+  "data_fim": "2022-07",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Boa Vista",
+   "uf": "RR",
+   "regiao": null,
+   "terra_indigena": "TI Serra da Moça (comunidade Morcego)"
+  },
+  "povos": [
+   "Macuxi",
+   "Wapichana"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "contaminados",
+   "observacao": "Moradores relataram ao MPF, em maio de 2022, ardência no corpo, dificuldade respiratória, dor de cabeça, náusea, coceira e irritação nos olhos; o Dsei Leste de Roraima confirmou atendimentos de saúde que poderiam estar ligados aos agrotóxicos. Sem número nas fontes; 2 é o menor número que o plural admite."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 1,
+    "max": 1,
+    "unidade": "estruturas",
+    "observacao": "Roça comunitária dentro da TI atingida por agrotóxico em maio de 2022, com perda da plantação (relatório do Ibama)."
+   }
+  ],
+  "situacao": "Foram registradas cinco pulverizações aéreas a partir de 2021, mesmo depois de o Ibama autuar e suspender a atividade; as multas chegaram a R$ 307,5 mil após a reincidência confirmada em julho de 2022. Em 18/09/2026, a 1ª Vara Federal Cível de Roraima condenou dois agropecuaristas e uma empresa de aviação agrícola a pagar R$ 750 mil por danos morais coletivos e confirmou a proibição de pulverização aérea na Fazenda Paricarana e arredores (Ação Civil Pública nº 1008692-10.2023.4.01.4200); cabe recurso. O MPF também apresentou acusação criminal contra os agropecuaristas.",
+  "resumo": "A Fazenda Paricarana, a menos de 300 metros da comunidade Morcego, habitada por Macuxi e Wapichana, recebeu pulverizações aéreas de agrotóxicos a partir de 2021. Os indígenas relataram sintomas de intoxicação e perda de cultivos. A denúncia partiu do Conselho Indígena de Roraima.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-rr/noticias/mpf-obtem-condenacao-de-responsaveis-por-pulverizacao-aerea-de-agrotoxicos-na-terra-indigena-serra-da-moca-rr",
+    "veiculo": "MPF/RR",
+    "tipo": "oficial",
+    "data": "2026-09-23",
+    "verificado_navegador": "2026-11-26"
+   },
+   {
+    "url": "https://cir.org.br/post/justica-federal-reconhece-dano-coletivo-apos-denuncia-do-cir-sobre-pulverizacao-de-agrotoxicos-na-comunidade-indigena-morcego",
+    "veiculo": "CIR",
+    "tipo": "midia_indigena",
+    "data": "2026-09-22"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": false,
+  "nota_data": null
+ },
+ {
   "id": "isac-tembe-2021",
   "titulo": "Isac Tembé morto pela PM perto de Capitão Poço",
   "data_inicio": "2021-02-12",
@@ -18073,6 +19973,64 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "liderança, coordenadora da Associação Wakoborũn"
+ },
+ {
+  "data_fim": null,
+  "lideranca": null,
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "escala": "caso",
+  "natureza_contagem": "documentada",
+  "id": "korekorema-yanomami-tiros-garimpeiros-2021",
+  "titulo": "Garimpeiros encapuzados atiram contra casas da comunidade Korekorema, no Palimiú",
+  "data_inicio": "2021-06-16",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Alto Alegre",
+   "uf": "RR",
+   "regiao": null,
+   "terra_indigena": "TI Yanomami (região do Palimiú, rio Uraricoera)"
+  },
+  "povos": [
+   "Yanomami"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Moradores obrigados a se esconder na floresta, sem número; 2 é o menor número que o plural admite. Sem feridos relatados."
+  },
+  "grau_confirmacao": "apurado",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 2,
+    "max": null,
+    "unidade": "estruturas",
+    "observacao": "Casas da comunidade atingidas pelos tiros; 2 é o menor número que o plural admite."
+   }
+  ],
+  "situacao": "A Hutukara denunciou o ataque em ofício de 17/06/2021 à Frente de Proteção Etnoambiental Yanomami (Funai), à Superintendência da PF em Roraima e à 1ª Brigada de Infantaria de Selva, com cópia ao MPF-RR. Segundo a Folha BV, seria o sexto ataque; o ofício cita também um ataque recente em Maikohipi. Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Às 21h de 16/06/2021, um grupo de garimpeiros encapuzados disparou contra as casas da comunidade Korekorema, na região do Palimiú, e os moradores se esconderam na floresta, segundo denúncia da Hutukara Associação Yanomami.",
+  "fontes": [
+   {
+    "url": "https://www.folhabv.com.br/?p=77058",
+    "veiculo": "Folha BV",
+    "tipo": "midia_local",
+    "data": "2021-06-18",
+    "verificado_navegador": "2026-11-26"
+   },
+   {
+    "url": "https://www.diariodocentrodomundo.com.br/garimpeiros-atacam-3a-comunidade-indigena-rr-ja-sao-9-pedidos-de-socorro-ignorados/",
+    "veiculo": "Diário do Centro do Mundo (reproduz o Brasil de Fato)",
+    "tipo": "noticia",
+    "data": "2021-06-18"
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "A matéria de 18/06/2021 diz \"às 21h desta quarta-feira (16)\"; 16/06/2021 foi uma quarta-feira."
  },
  {
   "id": "xakriaba-escola-2021",
@@ -18436,9 +20394,9 @@
   ],
   "tipo": "agressao_fisica",
   "vitimas": {
-   "min": 40,
-   "max": 40,
-   "observacao": "Total do relatório: 45. 5 caso(s) de 5 caso(s) de 2022 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 17 lesões corporais dolosas (relatório) e 28 tentativas de assassinato (segundo a APIB).",
+   "min": 39,
+   "max": 39,
+   "observacao": "Total do relatório: 45. 6 caso(s) de 6 caso(s) de 2022 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 17 lesões corporais dolosas (relatório) e 28 tentativas de assassinato (segundo a APIB).",
    "unidade": "casos"
   },
   "natureza_contagem": "documentada",
@@ -18501,7 +20459,7 @@
     "PA": 0,
     "PE": 1,
     "PR": 2,
-    "RR": 2,
+    "RR": 1,
     "SC": 1,
     "TO": 1
    }
@@ -18524,9 +20482,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 171,
-   "max": 171,
-   "observacao": "Total do relatório: 180. 9 vítima(s) de 9 caso(s) de 2022 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). De 416 casos de violência contra a pessoa registrados no ano. Total 2019–2022: 795 assassinatos."
+   "min": 170,
+   "max": 170,
+   "observacao": "Total do relatório: 180. 10 vítima(s) de 10 caso(s) de 2022 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). De 416 casos de violência contra a pessoa registrados no ano. Total 2019–2022: 795 assassinatos."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -18609,7 +20567,7 @@
     "PR": 6,
     "RJ": 1,
     "RN": 2,
-    "RR": 41,
+    "RR": 40,
     "RS": 4,
     "SC": 3,
     "SE": 1,
@@ -19241,6 +21199,58 @@
     "observacao": "Adenísio dos Santos Portilho (cinco tiros nas pernas), Cleozo dos Santos (tiros na cabeça e no ombro) e outro indígena."
    }
   ]
+ },
+ {
+  "data_fim": null,
+  "lideranca": "Líder indígena (Folha BV, a partir da nota da Hutukara)",
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "escala": "caso",
+  "natureza_contagem": "documentada",
+  "id": "napolepi-yanomami-garimpeiros-2022",
+  "titulo": "Garimpeiros matam liderança Yanomami e ferem adolescente na comunidade Napolepi",
+  "data_inicio": "2022-10-02",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "RR",
+   "regiao": null,
+   "terra_indigena": "TI Yanomami (comunidade Napolepi, rio Uraricoera)"
+  },
+  "povos": [
+   "Yanomami"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Liderança de 46 anos, atingida no rosto e no tórax. Sem nome, por ser Yanomami."
+  },
+  "grau_confirmacao": "apurado",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 1,
+    "max": 1,
+    "unidade": "pessoas",
+    "observacao": "Adolescente de 15 anos com o rosto atravessado por uma bala; levado ao Hospital Geral de Roraima e depois à Casai."
+   }
+  ],
+  "situacao": "A Hutukara denunciou o ataque ao MPF em 04/10/2022 e pediu à Funai, à PF e ao Exército a retirada do garimpo, a reconstrução da Base de Proteção Etnoambiental Korekorema e a presença da Força Nacional. Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Na noite de 02/10/2022, um grupo de mais de dez garimpeiros chegou em duas embarcações e atirou contra cinco Yanomami numa tenda de comércio perto da comunidade Napolepi, no rio Uraricoera. Uma liderança de 46 anos morreu e um adolescente de 15 anos foi baleado no rosto.",
+  "fontes": [
+   {
+    "url": "https://www.folhabv.com.br/?p=91099",
+    "veiculo": "Folha BV",
+    "tipo": "midia_local",
+    "data": "2022-10-05",
+    "verificado_navegador": "2026-11-26"
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "A matéria de 05/10/2022 diz que o ataque ocorreu \"na noite do último domingo, 02\"."
  },
  {
   "id": "kanamari-lideranca-ameacada-2022",
@@ -22714,9 +24724,9 @@
  {
   "id": "licia-guajajara-amarante-2024",
   "titulo": "Lícia Oliveira Guajajara morta a facadas em Amarante",
-  "data_inicio": "2024-09",
+  "data_inicio": "2024-09-04",
   "data_fim": null,
-  "precisao_data": "mes",
+  "precisao_data": "dia",
   "local": {
    "municipio": "Amarante do Maranhão",
    "uf": "MA",
@@ -22730,12 +24740,12 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Mulher de 35 anos. Feminicídio."
+   "observacao": "Lícia Oliveira Guajajara, de 35 anos, morta a golpes de faca. Feminicídio."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "A Polícia Civil investiga; o suspeito, companheiro da vítima, estava foragido na data da reportagem.",
+  "situacao": "O companheiro dela havia 10 anos, Izane de Almeida Santos, que estava foragido, se entregou à polícia após negociação e teve a prisão temporária cumprida em 06/09/2024, na Delegacia Regional de Imperatriz. A Polícia Civil investiga o caso como feminicídio. A fonte não diz se ele é indígena.",
   "lideranca": null,
   "resumo": "Lícia foi morta na aldeia Nova Viana. O Imparcial a descreve como mais uma indígena assassinada na região, a terceira em cerca de dois meses.",
   "imagem": null,
@@ -22745,12 +24755,19 @@
     "veiculo": "O Imparcial",
     "tipo": "midia_local",
     "data": "2024-09-05"
+   },
+   {
+    "url": "https://oimparcial.com.br/noticias/2024/09/homem-e-preso-por-feminicidio-de-indigena-em-amarante-do-maranhao/",
+    "veiculo": "O Imparcial",
+    "tipo": "midia_local",
+    "data": "2024-09-07",
+    "verificado_navegador": "2026-11-27"
    }
   ],
   "status": "aprovado",
   "origem": "manual",
   "data_estimada": true,
-  "nota_data": "A reportagem (5/09/2024) não dá a data do crime; foi usado o mês da publicação."
+  "nota_data": "A prisão foi \"nessa sexta-feira (6)\", 06/09/2024, e \"dois dias após o crime\" (O Imparcial, 07/09/2024); daí a data de 04/09/2024."
  },
  {
   "id": "akroa-gamella-tiros-2024",
@@ -23584,10 +25601,10 @@
   ],
   "tipo": "territorio",
   "vitimas": {
-   "min": 196,
-   "max": 196,
+   "min": 195,
+   "max": 195,
    "unidade": "casos",
-   "observacao": "Total do relatório: 210. 14 caso(s) de 14 caso(s) de 2025 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 210 casos de invasão possessória, exploração ilegal de recursos e danos ao patrimônio; mais 169 conflitos por direitos territoriais."
+   "observacao": "Total do relatório: 210. 15 caso(s) de 15 caso(s) de 2025 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 210 casos de invasão possessória, exploração ilegal de recursos e danos ao patrimônio; mais 169 conflitos por direitos territoriais."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -24368,12 +26385,12 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Tinha 28 anos. Feminicídio, segundo o Cimi. Relatório Cimi 2025, p. 145. Fontes citadas pelo Cimi: G1/MS, 19/02/2025; Campo Grande News, 19/02/2025."
+   "observacao": "Tinha 28 anos. Feminicídio, segundo o Cimi. Relatório Cimi 2025, p. 145. Fontes citadas pelo Cimi: G1/MS, 19/02/2025; Campo Grande News, 19/02/2025. O Midiamax grafa \"Juliana Domingues\" e \"Nhu Porã\" e diz que o crime foi presenciado pelo filho do casal, de 7 anos, e por outro filho dela, de 11; o Cimi fala num filho de 8 anos."
   },
   "natureza_contagem": "documentada",
-  "grau_confirmacao": "apurado",
+  "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "O suspeito fugiu e seguia foragido; investigação da Deam de Dourados.",
+  "situacao": "Em 21/07/2026, o Tribunal do Júri da Comarca de Dourados condenou o companheiro dela, Wilson Garcia, a 36 anos e 10 meses de prisão em regime fechado e ao pagamento de ao menos R$ 20 mil de indenização às crianças; o MPMS apontou como agravantes o crime na frente dos filhos e o uso de recurso que dificultou a defesa da vítima. Depois do crime, ele fugiu e se escondeu na casa dos pais, numa aldeia de Caarapó (Midiamax). O Cimi registrava o suspeito como foragido.",
   "lideranca": null,
   "resumo": "Juliana foi morta na aldeia Ñu Porã depois de uma discussão com o marido, principal suspeito, na frente do filho de 8 anos.",
   "imagem": null,
@@ -24383,6 +26400,13 @@
     "veiculo": "Cimi — relatório Violência contra os Povos Indígenas no Brasil, dados de 2025 (PDF, cópia em data/fontes/)",
     "tipo": "relatorio",
     "data": "2026-08"
+   },
+   {
+    "url": "https://midiamax.com.br/policia/2026/tribunal-juri-condena-36-anos-homem-matou-companheira-frente-criancas-dourados/",
+    "veiculo": "Midiamax",
+    "tipo": "midia_local",
+    "data": "2026-07-23",
+    "verificado_navegador": "2026-11-26"
    }
   ],
   "status": "aprovado",
@@ -26467,7 +28491,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "A Justiça mandou soltá-lo por não haver elementos concretos que o ligassem a organização criminosa e por considerar a preventiva desnecessária.",
+  "situacao": "A Justiça mandou soltá-lo por não haver elementos concretos que o ligassem a organização criminosa e por considerar a preventiva desnecessária. Em 17/03/2026, Suruí foi novamente preso preventivamente, sob a mesma acusação, e levado ao presídio de Teixeira de Freitas; segundo o MPF, a DPE-BA e a Funai, ele está no Programa de Proteção aos Defensores de Direitos Humanos da Bahia por sofrer ameaças de morte (Porantim n. 484).",
   "lideranca": "Cacique",
   "resumo": "Uma das principais lideranças Pataxó foi presa na TI Barra Velha do Monte Pascoal, acusada de porte ilegal de armas e de integrar organização criminosa, num contexto de conflitos fundiários, assassinatos e ameaças de morte contra lideranças.",
   "imagem": null,
@@ -26477,6 +28501,12 @@
     "veiculo": "Cimi — relatório Violência contra os Povos Indígenas no Brasil, dados de 2025 (PDF, cópia em data/fontes/)",
     "tipo": "relatorio",
     "data": "2026-08"
+   },
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2026/07/Porantim-484_Abr-2026.pdf",
+    "veiculo": "Porantim n. 484 (Cimi), abril de 2026 (PDF, cópia em data/fontes/varr-1126/)",
+    "tipo": "indigenista",
+    "data": "2026-04"
    }
   ],
   "status": "aprovado",
@@ -26892,12 +28922,12 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Tinha 20 anos. Relatório Cimi 2025, p. 145. Fontes citadas pelo Cimi: Campo Grande News, 30/07/2025."
+   "observacao": "Tinha 20 anos. Relatório Cimi 2025, p. 145. Fontes citadas pelo Cimi: Campo Grande News, 30/07/2025. Morto a golpes de machado na noite de 30/07/2025 (Campo Grande News, que o chama de Clanderson Vilhalva Arce)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "Registrado pela Polícia Civil como homicídio qualificado; em investigação.",
+  "situacao": "O enteado da vítima, de 17 anos, foi apreendido pela Polícia Militar no local e confessou o crime, segundo a corporação. Ele disse à polícia que reagiu porque Clanderson agredia a mãe dele, que tinha medida protetiva contra ele. Registrado pela Polícia Civil como homicídio qualificado; em investigação.",
   "lideranca": null,
   "resumo": "O corpo do jovem foi encontrado decapitado e esquartejado na aldeia Ñu Porã, com sinais de luta.",
   "imagem": null,
@@ -26907,6 +28937,13 @@
     "veiculo": "Cimi — relatório Violência contra os Povos Indígenas no Brasil, dados de 2025 (PDF, cópia em data/fontes/)",
     "tipo": "relatorio",
     "data": "2026-08"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/indigena-e-esquartejado-e-decapitado-pelo-enteado-apos-briga-em-aldeia",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2025-07-30",
+    "verificado_navegador": "2026-11-27"
    }
   ],
   "status": "aprovado",
@@ -27430,13 +29467,13 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "O Dourados News trata a vítima como liderança local e diz que ela morreu na madrugada de 07/09/2025, no Hospital Evangélico, depois de esfaqueada na noite de sábado (06/09). O povo não consta da fonte.",
+   "observacao": "O Dourados News trata a vítima como liderança local e diz que ela morreu na madrugada de 07/09/2025, no Hospital Evangélico, depois de esfaqueada na noite de sábado (06/09). O povo não consta da fonte. Tinha 40 anos; o Midiamax o chama de cacique e grafa \"Rossati\".",
    "unidade": "pessoas"
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "A Polícia Civil investiga. Um homem e uma mulher se apresentaram ao SIG (Setor de Investigações Gerais) de Dourados, com advogados, em 08/09/2025. Testemunhas dizem que a vítima discutiu com a mulher e brigou com o autor; lideranças indígenas dizem que não houve briga: ele saiu do bar com a bebida, foi segurado pela mulher e esfaqueado pelo autor. A irmã da vítima, Sandra Rosatti Medina, diz que ele citou os nomes dos suspeitos ainda na ambulância e que ela foi ameaçada por um dos suspeitos. Indígenas das aldeias Bororó e Jaguapiru fizeram protesto por segurança em 08/09/2025.",
+  "situacao": "A Polícia Civil investiga. Um homem e uma mulher se apresentaram ao SIG (Setor de Investigações Gerais) de Dourados, com advogados, em 08/09/2025. Testemunhas dizem que a vítima discutiu com a mulher e brigou com o autor; lideranças indígenas dizem que não houve briga: ele saiu do bar com a bebida, foi segurado pela mulher e esfaqueado pelo autor. A irmã da vítima, Sandra Rosatti Medina, diz que ele citou os nomes dos suspeitos ainda na ambulância e que ela foi ameaçada por um dos suspeitos. Indígenas das aldeias Bororó e Jaguapiru fizeram protesto por segurança em 08/09/2025. Em março de 2026, o MPMS denunciou Marcio Barbosa Samaniego (apontado como autor das facadas), Junior Vera e Rosa Maria Samaniego Barbosa (que, segundo a denúncia, iniciaram as agressões com socos e tapas); a denúncia diz que Marcio e Rosa Maria acreditavam que a vítima estaria envolvida na morte de um irmão deles. A audiência de instrução foi marcada para 16/11/2026 (Midiamax, 01/10/2026); o resultado não foi encontrado. Na mesma noite, segundo o boletim de ocorrência citado pelo Midiamax, um irmão de Idalino atirou no peito de um dos suspeitos.",
   "lideranca": "Liderança local da Reserva de Dourados (Dourados News)",
   "resumo": "Um homem esfaqueou Idalino Rossati Medina, liderança local, na cabeça e no abdômen, na saída de um bar da Avenida Presidente Vargas, em Dourados. A família e as lideranças contestam a versão de que houve briga.",
   "imagem": null,
@@ -27447,6 +29484,13 @@
     "tipo": "midia_local",
     "data": "2025-09-08",
     "verificado_navegador": "2026-11-12"
+   },
+   {
+    "url": "https://midiamax.com.br/policia/2026/ano-apos-assassinato-cacique-justica-marca-audiencia-trio-dourados/",
+    "veiculo": "Midiamax",
+    "tipo": "midia_local",
+    "data": "2026-10-01",
+    "verificado_navegador": "2026-11-26"
    }
   ],
   "status": "aprovado",
@@ -28988,6 +31032,55 @@
   "origem": "manual"
  },
  {
+  "data_fim": null,
+  "lideranca": null,
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "escala": "caso",
+  "natureza_contagem": "documentada",
+  "id": "escola-xukuru-kariri-tiros-2025",
+  "titulo": "Atiradores disparam contra a Escola Estadual Indígena Pajé Miguel Selestino, dos Xukuru-Kariri",
+  "data_inicio": "2025-11-10",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Palmeira dos Índios",
+   "uf": "AL",
+   "regiao": null,
+   "terra_indigena": "Território Xukuru-Kariri"
+  },
+  "povos": [
+   "Xukuru-Kariri"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "estruturas",
+   "observacao": "Tiros atingiram portões e paredes da escola; ninguém ficou ferido."
+  },
+  "grau_confirmacao": "apurado",
+  "situacao": "A 5ª Delegacia Regional de Polícia investiga; o gestor da escola registrou boletim de ocorrência e a polícia fez perícia. Se for confirmada ligação com a disputa fundiária, a PF pode assumir. O Sinteal liga o ataque à luta pela demarcação. Sem suspeitos divulgados. O relatório do Cimi sobre 2025 registra o ataque à escola Pajé Miguel Celestino, na aldeia Fazenda Canto, e diz que os autores não foram identificados.",
+  "resumo": "Na madrugada de 10/11/2025, a Escola Estadual Indígena Pajé Miguel Selestino, do povo Xukuru-Kariri, em Palmeira dos Índios, foi alvo de tiros que atingiram portões e paredes.",
+  "fontes": [
+   {
+    "url": "https://tribunahoje.com/noticias/policia/2025/11/11/171466-escola-indigena-e-atingida-por-tiros-em-palmeira-dos-indios-e-policia-civil-investiga-ataque",
+    "veiculo": "Tribuna Hoje",
+    "tipo": "midia_local",
+    "data": "2025-11-11",
+    "verificado_navegador": "2026-11-26"
+   },
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2026/08/relatorio-violencia-povos-indigenas-2025-cimi.pdf",
+    "veiculo": "Cimi — relatório Violência contra os Povos Indígenas no Brasil, dados de 2025 (PDF, cópia em data/fontes/)",
+    "tipo": "relatorio",
+    "data": "2026-08"
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "A matéria de 11/11/2025 diz \"na madrugada de segunda-feira (10)\". O relatório do Cimi sobre 2025 situa os disparos na noite de 9 de novembro."
+ },
+ {
   "id": "mulher-indigena-guajara-mirim-2025",
   "titulo": "Mulher indígena agredida pelo companheiro em Guajará-Mirim",
   "data_inicio": "2025-11-10",
@@ -30276,12 +32369,12 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Tinha 28 anos. Desapareceu em 1/02/2026; o corpo foi encontrado em 10/02, às margens da RR-203."
+   "observacao": "Tinha 28 anos. Desapareceu em 1/02/2026 (a Folha BV diz 31/01, depois de ser visto numa festa na Comunidade Indígena Juracy); o corpo foi encontrado em 10/02, às margens da RR-203."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "denuncia",
   "escala": "caso",
-  "situacao": "A Polícia Civil classificou a causa da morte como indeterminada e considera mais provável um acidente de moto; diz que a hipótese de homicídio permanece, com menor plausibilidade. O CIR contesta (o corpo estava só de cueca e meias, e anéis sumiram), pediu atuação da PF e do MPF e prepara análise independente dos laudos. O MPF disse que pediria o inquérito. Em 07/08/2026, lideranças do CIR levaram o caso ao Conselho Nacional dos Direitos Humanos: segundo o advogado do CIR, a polícia apresentou o laudo técnico e as lideranças contestaram o resultado; o CNDH disse que analisaria a situação.",
+  "situacao": "A Polícia Civil classificou a causa da morte como indeterminada e considera mais provável um acidente de moto; diz que a hipótese de homicídio permanece, com menor plausibilidade. O CIR contesta (o corpo estava só de cueca e meias, e anéis sumiram), pediu atuação da PF e do MPF e prepara análise independente dos laudos. O MPF disse que pediria o inquérito. Em 21/02/2026, a Polícia Civil fez uma reconstituição simulada com o Instituto de Criminalística, na presença do delegado-geral, do secretário de Segurança, da Funai e do CIR; segundo o diretor do instituto, havia três linhas de investigação e nada \"100% concluído\" (Folha BV). Em 07/08/2026, lideranças do CIR levaram o caso ao Conselho Nacional dos Direitos Humanos: segundo o advogado do CIR, a polícia apresentou o laudo técnico e as lideranças contestaram o resultado; o CNDH disse que analisaria a situação.",
   "resumo": "Gabriel Ferreira Rodrigues, coordenador regional da juventude de Amajari, foi encontrado morto nove dias após desaparecer. Entidades indígenas tratam o caso como assassinato; o Acampamento Terra Livre de Roraima reuniu cerca de 800 pessoas sob o lema \"Quem matou Gabriel?\".",
   "imagem": null,
   "fontes": [
@@ -30314,11 +32407,79 @@
     "veiculo": "Conselho Indígena de Roraima (CIR)",
     "tipo": "midia_indigena",
     "data": "2026-08-07"
+   },
+   {
+    "url": "https://www.folhabv.com.br/policia/reconstituicao-simulada-e-realizada-para-esclarecer-morte-de-jovem-indigena-em-amajari/",
+    "veiculo": "Folha BV",
+    "tipo": "midia_local",
+    "data": "2026-02-22",
+    "verificado_navegador": "2026-11-27"
    }
   ],
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "liderança"
+ },
+ {
+  "data_fim": "2026-02-14",
+  "lideranca": null,
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "escala": "caso",
+  "natureza_contagem": "documentada",
+  "id": "rosiana-brito-alves-porto-seguro-2026",
+  "titulo": "Rosiana Brito Alves, indígena de Coroa Vermelha, assassinada; corpo é queimado e escondido numa geladeira",
+  "data_inicio": "2026-02-12",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Porto Seguro / Santa Cruz Cabrália",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "Coroa Vermelha"
+  },
+  "povos": [
+   "Pataxó"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Tinha 29 anos. As fontes a chamam de indígena e dizem que ela desapareceu em Coroa Vermelha, sem nomear o povo; a TI Coroa Vermelha é destinada ao povo Pataxó pelo decreto de homologação de 09/07/1998. Em fevereiro, a identificação dependia de exame de DNA; a matéria de 26/11/2026 a trata como Rosiana, sem dizer se o exame confirmou."
+  },
+  "grau_confirmacao": "apurado",
+  "situacao": "O ex-companheiro, João Marcelo, de 27 anos, acusado de feminicídio, foi preso em 25/11/2026 na zona rural de Cuiabá (MT), em ação da 1ª Delegacia Territorial e da Deam de Porto Seguro com a Polinter de Mato Grosso. Segundo a investigação, ele a matou depois de uma discussão, queimou o corpo e o escondeu numa geladeira. Em fevereiro, um homem de 23 anos foi preso por ocultação de cadáver (A Tarde).",
+  "resumo": "Rosiana Brito Alves, de 29 anos, desapareceu em Coroa Vermelha, em Santa Cruz Cabrália, em 12/02/2026. Seu corpo foi achado carbonizado dentro de uma geladeira num terreno baldio de Porto Seguro, em 14/02. O ex-companheiro foi preso em novembro, acusado de feminicídio.",
+  "fontes": [
+   {
+    "url": "https://www.bahianoticias.com.br/municipios/noticia/53560-ex-companheiro-de-indigena-encontrada-morta-em-geladeira-em-porto-seguro-e-preso",
+    "veiculo": "Bahia Notícias",
+    "tipo": "midia_local",
+    "data": "2026-11-26",
+    "verificado_navegador": "2026-11-26"
+   },
+   {
+    "url": "https://www.correio24horas.com.br/bahia/policia-investiga-se-corpo-carbonizado-encontrado-em-geladeira-e-de-indigena-desaparecida-0226",
+    "veiculo": "Correio",
+    "tipo": "midia_local",
+    "data": "2026-02-26"
+   },
+   {
+    "url": "https://atarde.com.br/policia/homem-e-preso-suspeito-de-ocultar-corpo-carbonizado-em-geladeira-1381232",
+    "veiculo": "A Tarde",
+    "tipo": "midia_local",
+    "data": "2026-02-28"
+   },
+   {
+    "url": "https://www2.camara.leg.br/legin/fed/decret_sn/1998/decreto-47447-9-julho-1998-593453-publicacaooriginal-118062-pe.html",
+    "veiculo": "Decreto de 9 de julho de 1998 (homologa a TI Coroa Vermelha)",
+    "tipo": "oficial",
+    "data": "1998-07-09"
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "A data exata da morte não consta das fontes: ela desapareceu em 12/02/2026 e o corpo foi achado em 14/02/2026."
  },
  {
   "id": "comexatiba-ataques-2026-02",
@@ -30354,7 +32515,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "denuncia",
   "escala": "caso",
-  "situacao": "A PF informou cinco detidos na área; a Secretaria de Segurança da Bahia, 12 pessoas levadas à delegacia. Segundo o Brasil de Fato, PF e Polícia Civil não confirmaram a versão de que os autores dos disparos seriam indígenas, que o coletivo Pataxó nega. Em 24/02/2026, o cacique Rodrigo Santana Pedro, Mandyn Pataxó, e outras onze pessoas indígenas, entre elas menores de idade, foram detidos sob acusação de terem baleado as turistas; a prisão de Mandyn foi convertida em preventiva em 27/02, e a dos demais em domiciliar. Em 09/03, a desembargadora Solange Salgado da Silva (TRF1), a pedido da DPU, mandou soltá-lo \"imediatamente\"; o alvará só saiu em 11/03, e em 12/03 ele seguia preso. Organizações como Cimi e WRM chamam a prisão de injusta e arbitrária e dizem não haver provas da acusação. Desfecho não informado nas fontes lidas.",
+  "situacao": "A PF informou cinco detidos na área; a Secretaria de Segurança da Bahia, 12 pessoas levadas à delegacia. Segundo o Brasil de Fato, PF e Polícia Civil não confirmaram a versão de que os autores dos disparos seriam indígenas, que o coletivo Pataxó nega. Em 24/02/2026, o cacique Rodrigo Santana Pedro, Mandyn Pataxó, e outras onze pessoas indígenas, entre elas menores de idade, foram detidos sob acusação de terem baleado as turistas; a prisão de Mandyn foi convertida em preventiva em 27/02, e a dos demais em domiciliar. Em 09/03, a desembargadora Solange Salgado da Silva (TRF1), a pedido da DPU, mandou soltá-lo \"imediatamente\"; o alvará só saiu em 11/03, e em 12/03 ele seguia preso. Organizações como Cimi e WRM chamam a prisão de injusta e arbitrária e dizem não haver provas da acusação. Desfecho não informado nas fontes lidas. Em pronunciamento no Conselho de Direitos Humanos da ONU, o Cimi denunciou que um adolescente de 14 anos detido com o cacique foi submetido a tortura e confissão forçada e seguia em detenção para adolescentes a 500 km da família; segundo o Porantim, a ordem de soltura de Mandyn só foi cumprida três dias depois da decisão, e ele ficou com tornozeleira eletrônica.",
   "lideranca": null,
   "resumo": "O Coletivo de Lideranças da TI Comexatibá denuncia que fazendeiros e pistoleiros, com helicópteros, motos e carros, atacaram as retomadas e espalharam a versão de que indígenas teriam atirado em turistas.",
   "imagem": null,
@@ -30383,6 +32544,12 @@
     "tipo": "relatorio",
     "data": "2026-03-12",
     "verificado_navegador": "2026-11-20"
+   },
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2026/07/Porantim-484_Abr-2026.pdf",
+    "veiculo": "Porantim n. 484 (Cimi), abril de 2026 (PDF, cópia em data/fontes/varr-1126/)",
+    "tipo": "indigenista",
+    "data": "2026-04"
    }
   ],
   "status": "aprovado",
@@ -30601,6 +32768,64 @@
   "origem": "manual"
  },
  {
+  "data_fim": null,
+  "lideranca": null,
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "escala": "caso",
+  "natureza_contagem": "documentada",
+  "id": "tingui-boto-agrotoxicos-2026",
+  "titulo": "Fazendas vizinhas pulverizam agrotóxicos sobre a TI Tingui-Botó; 30 pessoas adoecem, denuncia o povo",
+  "data_inicio": "2026-04",
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Feira Grande / Campo Grande",
+   "uf": "AL",
+   "regiao": null,
+   "terra_indigena": "TI Tingui-Botó"
+  },
+  "povos": [
+   "Tingui-Botó"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 30,
+   "max": 30,
+   "unidade": "contaminados",
+   "observacao": "\"Ao menos 30 pessoas\" adoecidas, segundo um indígena Tingui-Botó ouvido pelo Cimi (não identificado por segurança). Os indígenas também denunciam a morte de 35 colmeias do apiário da associação."
+  },
+  "grau_confirmacao": "denuncia",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": null,
+    "max": null,
+    "unidade": "estruturas",
+    "observacao": "Casas, posto de saúde, açude, rio e curral atingidos pela pulverização, sem número."
+   }
+  ],
+  "situacao": "Os Tingui-Botó denunciam as pulverizações, feitas por drones e tratores, ao Ministério da Saúde, ao MPF e ao Crea-AL, e entraram com ação na Justiça Federal pedindo ressarcimento dos danos causados pelos drones. Até a publicação, não tinham recebido retorno sobre abertura de investigação. As fazendas não são nomeadas.",
+  "resumo": "Cercados por propriedades privadas, os Tingui-Botó denunciam que fazendeiros vizinhos despejam agrotóxicos com drones e tratores sobre a terra indígena. \"O fazendeiro zomba da gente, passa com o trator bem na divisa\", diz um indígena ao Cimi.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/2026/04/agrotoxicos-pulverizado-por-fazendas-invadem-ti-tingui-boto/",
+    "veiculo": "Cimi Regional Nordeste",
+    "tipo": "indigenista",
+    "data": "2026-04-20",
+    "verificado_navegador": "2026-11-26"
+   },
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2026/07/Porantim-484_Abr-2026.pdf",
+    "veiculo": "Porantim n. 484 (Cimi), abril de 2026 (PDF, cópia em data/fontes/varr-1126/)",
+    "tipo": "indigenista",
+    "data": "2026-04"
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "Data da denúncia publicada pelo Cimi (20/04/2026); segundo a matéria, as pulverizações vêm sendo denunciadas \"há alguns meses\"."
+ },
+ {
   "id": "kaajari-limoeiro-amambai-2026",
   "titulo": "Ataque e prisões na retomada Kaa'Jari, na Fazenda Limoeiro",
   "data_inicio": "2026-04-25",
@@ -30666,7 +32891,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "Dois suspeitos presos e autuados por homicídio doloso; um foragido.",
+  "situacao": "Dois suspeitos presos e autuados por homicídio doloso; um foragido. A PM disse ter \"indícios de quem efetuou os disparos\"; a Funai foi ao local para mediar, e foram apreendidos facões, facas, machado e armas de fogo (Correio de Carajás). O conflito começou na noite de 26/04, depois de um jogo no estádio do Alto Paraná.",
   "lideranca": "Presidente da Associação Meimrô e liderança Kayapó",
   "resumo": "A briga começou numa partida de futebol e terminou com a morte do presidente da Associação Meimrô no setor Morada da Paz. Foram apreendidas quatro armas de fogo caseiras.",
   "imagem": null,
@@ -30676,6 +32901,13 @@
     "veiculo": "O Liberal",
     "tipo": "midia_local",
     "data": "2026-04-28"
+   },
+   {
+    "url": "https://correiodecarajas.com.br/briga-entre-indigenas-termina-em-morte-de-lideranca-em-redencao/",
+    "veiculo": "Correio de Carajás",
+    "tipo": "midia_local",
+    "data": "2026-04-28",
+    "verificado_navegador": "2026-11-27"
    }
   ],
   "status": "aprovado",
@@ -30843,12 +33075,12 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Tinha 40 anos; morto com tiro na cabeça enquanto pilotava uma moto."
+   "observacao": "Tinha 40 anos. As fontes divergem quanto às circunstâncias: morto com tiro na cabeça enquanto pilotava uma moto, segundo o Campo Grande News; atingido por vários tiros de dois homens armados que chegaram de moto enquanto ele esperava o irmão perto de um ponto de ônibus dentro da Reserva Taquaperi, segundo a Mongabay e o Porantim (que situa o local no Chapeuzinho, às margens da MS-289)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "O Ministério dos Povos Indígenas enviou equipe para ouvir a comunidade; indígenas bloquearam a MS-289 em protesto.",
+  "situacao": "O Ministério dos Povos Indígenas enviou equipe para ouvir a comunidade; indígenas bloquearam a MS-289 em protesto. Segundo a Aty Guasu (Porantim), dias antes ele cobrava investigação da PF sobre o atropelamento na MS-289 que matou dois indígenas; a Mongabay registra que moradores não conheciam inimigos dele nem ameaças relatadas, e que a investigação seguia em curso.",
   "lideranca": "vice-cacique",
   "resumo": "A liderança foi morta na região de Taquaperi, onde outros Guarani-Kaiowá foram assassinados nos últimos anos.",
   "imagem": null,
@@ -30876,6 +33108,19 @@
     "veiculo": "Outras Palavras",
     "tipo": "noticia",
     "data": "2026-05"
+   },
+   {
+    "url": "https://news.mongabay.com/2026/05/givaldo-santos-kaiowa-and-guarani-leader-was-killed-on-may-1st-aged-40/",
+    "veiculo": "Mongabay",
+    "tipo": "noticia",
+    "data": "2026-05-22",
+    "verificado_navegador": "2026-11-27"
+   },
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2026/07/Porantim-484_Abr-2026.pdf",
+    "veiculo": "Porantim n. 484 (Cimi), abril de 2026 (PDF, cópia em data/fontes/varr-1126/)",
+    "tipo": "indigenista",
+    "data": "2026-04"
    }
   ],
   "status": "aprovado",
@@ -30960,6 +33205,49 @@
   "origem": "manual"
  },
  {
+  "data_fim": null,
+  "lideranca": null,
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "escala": "caso",
+  "natureza_contagem": "documentada",
+  "id": "angelica-tupinikim-aracruz-2026",
+  "titulo": "Angélica Tupinikim morta com um tiro pelo marido na Aldeia do Ouro, em Aracruz",
+  "data_inicio": "2026-05-14",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Aracruz",
+   "uf": "ES",
+   "regiao": null,
+   "terra_indigena": "Aldeia do Ouro"
+  },
+  "povos": [
+   "Tupinikim"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Angélica Coutinho da Vitória, conhecida como Angélica Tupinikim, de 29 anos. A fonte não diz se o autor é indígena."
+  },
+  "grau_confirmacao": "apurado",
+  "situacao": "O marido, José Fernandes Ferreira Cesário, de 39 anos, foi levado à Polícia Militar pelo cacique da aldeia, preso em flagrante e confessou; responderá por feminicídio e posse ilegal de arma de fogo, segundo o delegado Ricardo Barbosa. Em depoimento, ele disse que o disparo partiu da própria vítima durante uma briga. Foram apreendidas na casa dele mais duas armas sem autorização.",
+  "resumo": "Angélica Tupinikim, de 29 anos, foi morta com um tiro na cabeça pelo marido dentro da Aldeia do Ouro, em Aracruz, em 14/05/2026.",
+  "fontes": [
+   {
+    "url": "https://www.folhavitoria.com.br/policia/mulher-e-morta-pelo-marido-dentro-de-aldeia-indigena-em-aracruz/",
+    "veiculo": "Folha Vitória",
+    "tipo": "midia_local",
+    "data": "2026-05-15",
+    "verificado_navegador": "2026-11-26"
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "A matéria, publicada em 15/05/2026, diz \"na quinta-feira (14)\"."
+ },
+ {
   "id": "karitiana-esfaqueado-2026",
   "titulo": "Indígena Karitiana esfaqueado na Aldeia Central",
   "data_inicio": "2026-05-22",
@@ -31000,6 +33288,47 @@
   "data_estimada": true,
   "nota_data": "A matéria de 24/05/2026 fala em 'noite de sexta-feira'; a sexta anterior é 22/05.",
   "violencia_interna": true
+ },
+ {
+  "id": "ribeirao-do-pardo-invasao-2026-05",
+  "titulo": "Invasão da Aldeia Ribeirão do Pardo, em Ribeirão do Largo, tem disparos, ameaças e agressão",
+  "data_inicio": "2026-05-27",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Ribeirão do Largo",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "Aldeia Ribeirão do Pardo"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "A polícia apura lesão corporal, ameaça e disparos de arma de fogo (e também tráfico de drogas e associação para o tráfico); 1 é o menor número que a lesão corporal admite. As fontes não dizem o povo da aldeia nem quantas pessoas foram atingidas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "As duas invasões à aldeia, em 27/05 e 21/09/2026, são apuradas em inquéritos distintos pela Delegacia Territorial de Itambé. Dois investigados foram presos em 29/10 e outros dois (um homem de 39 anos e uma mulher de 45) em prisão preventiva em 03/11/2026, em Itambé; a Polícia Civil busca outros envolvidos.",
+  "resumo": "Em 27/05/2026, a Aldeia Ribeirão do Pardo, na zona rural de Ribeirão do Largo, no sudoeste da Bahia, foi invadida, com disparos, ameaças e lesão corporal, segundo a investigação da Polícia Civil.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.correio24horas.com.br/bahia/tiros-ameacas-e-carcere-privado-suspeitos-de-invasoes-a-aldeia-indigena-na-bahia-sao-presos-1126",
+    "veiculo": "Correio",
+    "tipo": "midia_local",
+    "data": "2026-11-04",
+    "verificado_navegador": "2026-11-27"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "nube-oma-kulina-desaparecido-2026",
@@ -31183,8 +33512,8 @@
   "data_inicio": "2026-06-18",
   "data_fim": null,
   "precisao_data": "dia",
-  "data_estimada": true,
-  "nota_data": "A matéria (30/07/2026) diz \"18 de junho\" sem o ano; adotou-se 2026.",
+  "data_estimada": false,
+  "nota_data": null,
   "local": {
    "municipio": "Brasileia",
    "uf": "AC",
@@ -31198,12 +33527,12 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Tinha 27 anos. Um integrante do grupo invasor, não indígena, também morreu numa troca de tiros e não é contado. A fonte não diz se Arlindo era o alvo."
+   "observacao": "Tinha 29 anos, segundo o Juruá em Tempo de 19/06/2026; a matéria de 30/07 fala em 27. Um integrante do grupo invasor, não indígena, também morreu numa troca de tiros e não é contado. A fonte não diz se Arlindo era o alvo."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "O principal suspeito foi preso em Rio Branco em 30/07/2026; investigação da Polícia Civil de Brasileia com a DHPP.",
+  "situacao": "Segundo o Juruá em Tempo de 19/06, cerca de quatro homens participaram do ataque; Arlindo foi atingido por uns três disparos perto de uma distribuidora de bebidas, e dois suspeitos foram detidos para averiguação logo depois. O principal suspeito foi preso em Rio Branco em 30/07/2026; investigação da Polícia Civil de Brasileia com a DHPP.",
   "lideranca": null,
   "resumo": "Uma organização criminosa rival invadiu um bairro de Brasileia; depois das mortes, os invasores roubaram a casa de um pastor e mantiveram a família sob ameaça.",
   "imagem": null,
@@ -31213,6 +33542,13 @@
     "veiculo": "Juruá em Tempo",
     "tipo": "midia_local",
     "data": "2026-07-30"
+   },
+   {
+    "url": "https://www.juruaemtempo.com.br/destaques/policia-identifica-vitimas-de-tiroteio-que-deixou-dois-mortos-durante-noite-violenta-no-interior-do-acre/",
+    "veiculo": "Juruá em Tempo",
+    "tipo": "midia_local",
+    "data": "2026-06-19",
+    "verificado_navegador": "2026-11-26"
    }
   ],
   "status": "aprovado",
@@ -31664,6 +34000,49 @@
   ]
  },
  {
+  "id": "caracana-mulher-carcere-uiramuta-2026",
+  "titulo": "Mulher indígena agredida e mantida em cárcere pelo companheiro na comunidade Caracanã, em Uiramutã",
+  "data_inicio": "2026-07-16",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Uiramutã",
+   "uf": "RR",
+   "regiao": null,
+   "terra_indigena": "Comunidade Indígena Caracanã"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Mulher indígena de 21 anos, lactante, identificada pela fonte só pelas iniciais. Lesões no braço direito, com suspeita de fratura, no tórax e nas costas, e hematomas na coxa. A fonte não diz se o companheiro é indígena."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O tuxaua da comunidade acionou a Polícia Militar na madrugada de 19/07/2026. O companheiro foi preso em flagrante e levado à Delegacia de Polícia de Pacaraima; durante a abordagem, ameaçou o tuxaua de vingança. A ocorrência foi registrada como lesão corporal dolosa em contexto de violência doméstica, ameaça, omissão de socorro, sequestro e cárcere privado.",
+  "resumo": "Uma mulher indígena de 21 anos foi agredida pelo companheiro na comunidade Caracanã, em Uiramutã, e depois impedida por ele de sair de casa e de receber socorro. Ela foi atendida em Uiramutã e transferida para Pacaraima.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.folhabv.com.br/cotidiano/mulher-e-vitima-de-agressoes-e-carcere-privado-em-comunidade-indigena-de-uiramuta/",
+    "veiculo": "Folha BV",
+    "tipo": "midia_local",
+    "data": "2026-07-19",
+    "verificado_navegador": "2026-11-26"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A matéria de domingo, 19/07/2026, diz que a agressão foi \"na última sexta-feira (16)\", mas 16/07/2026 foi uma quinta-feira; adotou-se o dia 16, e a data pode ser 17/07."
+ },
+ {
   "id": "xitei-agente-saude-2026",
   "titulo": "Agente indígena de saúde Yanomami morto a tiros no polo Xitei",
   "data_inicio": "2026-07-17",
@@ -32014,7 +34393,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "denuncia",
   "escala": "caso",
-  "situacao": "O Ibama multou infratores em R$ 215 mil e embargou cerca de 60 hectares no Lago Verde. O MPF ajuizou ação para impedir que a prefeitura licencie obras no Lago Verde e nas APPs. A APIB acionou o STF e pediu investigação da PF sobre queimadas no Pará. Sem informação sobre autoria dos incêndios.",
+  "situacao": "O Ibama multou infratores em R$ 215 mil e embargou cerca de 60 hectares no Lago Verde. O MPF ajuizou ação para impedir que a prefeitura licencie obras no Lago Verde e nas APPs. A APIB acionou o STF e pediu investigação da PF sobre queimadas no Pará. Sem informação sobre autoria dos incêndios. Em 22/11/2026, durante uma manifestação dos Borari contra as queimadas, uma mulher ligada a um empreendimento turístico tentou avançar sobre o espaço dos manifestantes e, ao ser impedida, agrediu fisicamente um grupo de indígenas, segundo relatos reunidos pela Coiab, que pede investigação e responsabilização; sem informação sobre boletim de ocorrência. Na mesma noite, os Borari bloquearam o acesso à vila em protesto (O Liberal).",
   "lideranca": null,
   "resumo": "Para a cacica Neca Borari, o incêndio é criminoso e serve ao loteamento: \"Se apaga o fogo desse lado, para ali já tem outro e outro, e já está tudo demarcado para um loteamento.\" O cacique Laudeco fala em \"um fogo programado, planejado e executado\". Brigadistas encontraram estacas recém-fincadas para demarcar área privada em terra indígena.",
   "imagem": null,
@@ -32030,10 +34409,32 @@
     "veiculo": "APIB",
     "tipo": "midia_indigena",
     "data": "2026-11-11"
+   },
+   {
+    "url": "https://coiab.org.br/respeito-ao-povo-borari-de-alter-do-chao/",
+    "veiculo": "Coiab",
+    "tipo": "midia_indigena",
+    "data": "2026-11-24",
+    "verificado_navegador": "2026-11-27"
+   },
+   {
+    "url": "https://www.oliberal.com/para/indigenas-borari-bloqueiam-acesso-a-alter-do-chao-em-protesto-contra-queimadas-1.1197200",
+    "veiculo": "O Liberal",
+    "tipo": "midia_local",
+    "data": "2026-11-22"
    }
   ],
   "status": "aprovado",
-  "origem": "manual"
+  "origem": "manual",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "pessoas",
+    "observacao": "Agressão a manifestantes Borari em 22/11/2026, denunciada pela Coiab: \"um grupo de indígenas\", sem número nem nomes; 2 é o menor número que a palavra admite."
+   }
+  ]
  },
  {
   "id": "ituna-itata-invasao-2026",
@@ -32148,6 +34549,53 @@
   "origem": "manual"
  },
  {
+  "data_fim": null,
+  "lideranca": null,
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "escala": "caso",
+  "natureza_contagem": "documentada",
+  "id": "leonardo-alves-pataxo-boca-da-mata-2026",
+  "titulo": "Homem encapuzado mata a tiros Leonardo Alves de Souza, Pataxó, na aldeia Boca da Mata",
+  "data_inicio": "2026-08-29",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Porto Seguro (distrito de Caraíva)",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "TI Barra Velha (aldeia Boca da Mata)"
+  },
+  "povos": [
+   "Pataxó"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Tinha 35 anos. As fontes divergem quanto ao horário: madrugada de sábado (29) segundo o Correio; tarde de sábado segundo o Bahia Notícias."
+  },
+  "grau_confirmacao": "apurado",
+  "situacao": "A 1ª Delegacia Territorial de Porto Seguro instaurou inquérito. Foram achados vestígios de munição de dois calibres. Até a publicação, a autoria e a motivação eram desconhecidas e ninguém tinha sido preso.",
+  "resumo": "Um homem com o rosto coberto entrou num estabelecimento da aldeia Pataxó Boca da Mata, em Caraíva, ameaçou o dono para que não interferisse e matou a tiros Leonardo Alves de Souza, de 35 anos, em 29/08/2026.",
+  "fontes": [
+   {
+    "url": "https://www.correio24horas.com.br/bahia/indigena-e-morto-a-tiros-por-homem-encapuzado-em-bar-perto-de-aldeia-na-bahia-0926",
+    "veiculo": "Correio",
+    "tipo": "midia_local",
+    "data": "2026-09-01",
+    "verificado_navegador": "2026-11-26"
+   },
+   {
+    "url": "https://www.bahianoticias.com.br/municipios/noticia/52336-extremo-sul-homem-encapuzado-assassina-indigena-na-bahia",
+    "veiculo": "Bahia Notícias",
+    "tipo": "midia_local",
+    "data": "2026-08-31"
+   }
+  ]
+ },
+ {
   "id": "tapy-kora-ataque-fogo-tiros-2026-09",
   "titulo": "Homens armados e policiais atacam com fogo, tiros e gás a retomada Tapy Kora, em Amambai",
   "data_inicio": "2026-09-04",
@@ -32216,8 +34664,101 @@
   "origem": "manual"
  },
  {
+  "data_fim": null,
+  "lideranca": null,
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "escala": "caso",
+  "natureza_contagem": "documentada",
+  "id": "nivaldo-sousa-porto-lindo-2026",
+  "titulo": "Nivaldo Sousa morto a facadas na aldeia Porto Lindo, em Japorã",
+  "data_inicio": "2026-09-05",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Japorã",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "TI Porto Lindo"
+  },
+  "povos": [
+   "Guarani Nhandeva"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Tinha 29 anos. Socorrido por uma equipe da Sesai, morreu a caminho do hospital. A matéria não diz o povo; a TI Porto Lindo é habitada por Guarani Ñandeva, segundo o Terras Indígenas no Brasil (ISA)."
+  },
+  "grau_confirmacao": "apurado",
+  "violencia_interna": true,
+  "situacao": "Segundo a Polícia Civil, o principal suspeito é um irmão da vítima; a esposa de Nivaldo disse ao cacique Onésio Dias que ele foi atingido pelos golpes do irmão. O corpo foi levado ao IML de Naviraí. Sem informação sobre prisão nas fontes consultadas.",
+  "resumo": "Nivaldo Sousa, de 29 anos, foi esfaqueado por volta das 22h de sábado, 05/09/2026, na aldeia Porto Lindo, em Japorã. Menos de seis horas depois, um adolescente foi morto na mesma aldeia.",
+  "fontes": [
+   {
+    "url": "https://midiamax.com.br/policia/2026/menos-24-horas-2-homicidios-sao-registrados-aldeia-indigena-japora/",
+    "veiculo": "Midiamax",
+    "tipo": "midia_local",
+    "data": "2026-09-06",
+    "verificado_navegador": "2026-11-26"
+   },
+   {
+    "url": "https://terrasindigenas.org.br/pt-br/terras-indigenas/6199",
+    "veiculo": "Terras Indígenas no Brasil (ISA) — Terra Indígena Porto Lindo",
+    "tipo": "indigenista",
+    "data": null
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "A matéria de 06/09/2026 diz \"na noite de sábado (5)\"."
+ },
+ {
+  "data_fim": null,
+  "lideranca": null,
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "escala": "caso",
+  "natureza_contagem": "documentada",
+  "id": "adolescente-porto-lindo-2026-09",
+  "titulo": "Adolescente de 17 anos morto a facada na aldeia Porto Lindo, em Japorã",
+  "data_inicio": "2026-09-06",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Japorã",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "TI Porto Lindo"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Adolescente indígena de 17 anos, não nomeado pela fonte, encontrado com uma perfuração de faca no tórax e um ferimento na mão que pode indicar tentativa de defesa. A fonte não diz o povo."
+  },
+  "grau_confirmacao": "apurado",
+  "situacao": "O cacique Onésio Dias comunicou a morte à polícia. O segurança da aldeia entregou uma faca achada perto do corpo; a polícia apura se ela tem relação com o crime. A autoria depende das investigações da Polícia Civil e dos exames do IML de Naviraí.",
+  "resumo": "Um adolescente indígena de 17 anos foi encontrado morto por volta das 3h30 do domingo, 06/09/2026, numa estrada usada como pista de caminhada dentro da aldeia Porto Lindo, em Japorã. Foi a segunda morte na aldeia em menos de 24 horas.",
+  "fontes": [
+   {
+    "url": "https://midiamax.com.br/policia/2026/menos-24-horas-2-homicidios-sao-registrados-aldeia-indigena-japora/",
+    "veiculo": "Midiamax",
+    "tipo": "midia_local",
+    "data": "2026-09-06",
+    "verificado_navegador": "2026-11-26"
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "A matéria de 06/09/2026 diz \"na madrugada deste domingo (6)\"."
+ },
+ {
   "id": "casai-yanomami-vigilantes-2026",
-  "titulo": "Indígena baleado por vigilantes na Casai Yanomami",
+  "titulo": "Jovem Yanomami baleado por vigilantes perto da Casai, em Boa Vista",
   "data_inicio": "2026-09-14",
   "data_fim": null,
   "precisao_data": "dia",
@@ -32228,7 +34769,7 @@
    "terra_indigena": null
   },
   "povos": [
-   "Povo não identificado nas fontes"
+   "Yanomami"
   ],
   "tipo": "agressao_fisica",
   "vitimas": {
@@ -32239,7 +34780,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "A PM registrou lesão corporal e os revólveres foram apreendidos pela Delegacia de Homicídios. Segundo a PM, indígenas alcoolizados pularam o muro com madeira, pedras e um facão; dois vigilantes deram ao menos sete tiros. A matéria não traz a versão indígena.",
+  "situacao": "Em 26/11/2026, a Polícia Civil prendeu temporariamente, por 30 dias, os dois vigilantes, investigados por tentativa de homicídio qualificado (Operação Extra Muros, Delegacia Geral de Homicídios, com autorização da 1ª Vara do Tribunal do Júri de Boa Vista e parecer favorável do Ministério Público). Segundo a investigação, o jovem foi perseguido e os tiros ocorreram a cerca de 60 metros do perímetro externo da Casai, e não dentro dela, como se considerou no início. Na época, a PM registrou lesão corporal e a versão de que indígenas pularam o muro com madeira, pedras e um facão.",
   "lideranca": null,
   "resumo": "Vigilantes privados atiraram contra indígenas no entorno da Casa de Saúde Indígena Yanomami, em Boa Vista.",
   "imagem": null,
@@ -32255,6 +34796,13 @@
     "veiculo": "Mídia Indígena",
     "tipo": "midia_indigena",
     "data": "2026-09-16"
+   },
+   {
+    "url": "https://roraima1.com.br/policia-civil-prende-dois-vigilantes-investigados-por-tentativa-de-homicidio-contra-jovem-yanomami-em-boa-vista/",
+    "veiculo": "Roraima 1",
+    "tipo": "midia_local",
+    "data": "2026-11-26",
+    "verificado_navegador": "2026-11-26"
    }
   ],
   "status": "aprovado",
@@ -32279,7 +34827,7 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Morte encefálica constatada no dia seguinte (22/09). Segundo exames citados pelo Cimi, havia lesões na cabeça e no cérebro."
+   "observacao": "Morte encefálica constatada no dia seguinte (22/09). Segundo o Cimi, citado pelo O Povo, exames feitos no Hospital Geral de Fortaleza apontaram lesões na cabeça e no cérebro."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "denuncia",
@@ -32298,6 +34846,47 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "ribeirao-do-pardo-invasao-2026-09",
+  "titulo": "Invasão armada à Aldeia Ribeirão do Pardo tem cárcere privado, agressões e tiros",
+  "data_inicio": "2026-09-21",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Ribeirão do Largo",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "Aldeia Ribeirão do Pardo"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "A polícia apura invasão armada a domicílio, cárcere privado, lesão corporal, ameaça e disparos de arma de fogo; 1 é o menor número que a lesão corporal admite. As fontes não dizem o povo da aldeia nem quantas pessoas foram atingidas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "As duas invasões à aldeia, em 27/05 e 21/09/2026, são apuradas em inquéritos distintos pela Delegacia Territorial de Itambé. Dois investigados foram presos em 29/10 e outros dois (um homem de 39 anos e uma mulher de 45) em prisão preventiva em 03/11/2026, em Itambé; a Polícia Civil busca outros envolvidos.",
+  "resumo": "Em 21/09/2026, a Aldeia Ribeirão do Pardo, em Ribeirão do Largo, sofreu uma invasão armada a domicílio, com cárcere privado, lesão corporal, ameaça e disparos, segundo a investigação da Polícia Civil. Foi a segunda invasão à aldeia no ano.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.correio24horas.com.br/bahia/tiros-ameacas-e-carcere-privado-suspeitos-de-invasoes-a-aldeia-indigena-na-bahia-sao-presos-1126",
+    "veiculo": "Correio",
+    "tipo": "midia_local",
+    "data": "2026-11-04",
+    "verificado_navegador": "2026-11-27"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "takuara-munduruku-incendios-2026",
@@ -32423,7 +35012,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "A APIB pediu apoio ao MPF, ao Ministério Público Eleitoral, à PF e ao MP-SP. A Prefeitura de Avaí repudiou as declarações e disse que os benefícios não serão interrompidos. Dirceu Pereira Carvalho, apontado como autor, disse estar arrependido e chamou os áudios de mal-entendido. Sem informação sobre inquérito.",
+  "situacao": "A APIB encaminhou representação criminal e notícia de fato ao MPF, ao Ministério Público Eleitoral, à PF e ao MP-SP; a Procuradoria Regional Eleitoral em São Paulo confirmou ter recebido a notícia de fato. Nos áudios, o autor pede a um amigo que, segundo as gravações, teria cargo na prefeitura que aja contra os indígenas e diz que poderiam contar com policiais da cidade; o Metrópoles não diz que o próprio autor seja servidor (a deputada Erika Hilton fala em ameaças \"por um servidor público da cidade\"). O MPI, o MDHC e o MIR disseram atuar em força-tarefa para pedir a investigação das denúncias. A Prefeitura de Avaí repudiou as declarações e disse que os benefícios não serão interrompidos. Dirceu Pereira Carvalho, apontado como autor, disse estar arrependido e chamou os áudios de mal-entendido. Sem informação sobre inquérito.",
   "lideranca": null,
   "resumo": "Depois do 2º turno, circularam em grupos de WhatsApp áudios atribuídos a Dirceu Pereira Carvalho, que mora perto da TI Araribá: \"Nós sabemos quem foi PT aqui. [...] Fez coisa errada, nós vamos para cima\". O cacique Chicão Terena chamou as falas de discurso de ódio.",
   "imagem": null,
@@ -32439,6 +35028,13 @@
     "veiculo": "ICL Notícias",
     "tipo": "noticia",
     "data": "2026-11-07"
+   },
+   {
+    "url": "https://www.metropoles.com/sao-paulo/esses-malditos-antipetista-ameaca-indigenas-no-interior-de-sao-paulo",
+    "veiculo": "Metrópoles",
+    "tipo": "noticia",
+    "data": "2026-10-30",
+    "verificado_navegador": "2026-11-27"
    }
   ],
   "status": "aprovado",
@@ -32735,6 +35331,54 @@
   "origem": "manual"
  },
  {
+  "data_fim": null,
+  "lideranca": null,
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "escala": "caso",
+  "natureza_contagem": "documentada",
+  "id": "xakriaba-sumare-iii-2026",
+  "titulo": "Motorista da saúde indígena morto a tiro na aldeia Sumaré III, na TI Xakriabá",
+  "data_inicio": "2026-10-03",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "São João das Missões",
+   "uf": "MG",
+   "regiao": null,
+   "terra_indigena": "TI Xakriabá (aldeia Sumaré III)"
+  },
+  "povos": [
+   "Xakriabá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Homem de 35 anos, motorista do subsistema de saúde indígena, não nomeado pelas fontes. Atingido por um tiro de revólver calibre .38."
+  },
+  "grau_confirmacao": "oficial",
+  "violencia_interna": true,
+  "situacao": "A Polícia Federal investiga homicídio qualificado. Segundo a PF, o autor é um tio da vítima; a discussão começou numa festa e virou luta corporal antes do disparo. A PF diz que a motivação não tem relação com a eleição (o crime foi na véspera do primeiro turno). A prisão preventiva, expedida pela Vara Única da Comarca de Manga, foi cumprida pela PF em 22/11/2026, com comunicação prévia à Funai (Resolução nº 287/2019 do CNJ).",
+  "resumo": "Um homem Xakriabá de 35 anos, motorista da saúde indígena, foi morto com um tiro durante uma festa na aldeia Sumaré III, na Terra Indígena Xakriabá, em 03/10/2026. O investigado foi preso preventivamente quase dois meses depois.",
+  "fontes": [
+   {
+    "url": "https://www.em.com.br/gerais/2026/10/7514343-homem-e-morto-a-tiros-na-area-indigena-xacriaba-na-vespera-da-eleicao.html",
+    "veiculo": "Estado de Minas",
+    "tipo": "noticia",
+    "data": "2026-10-04"
+   },
+   {
+    "url": "https://www.em.com.br/gerais/2026/11/7542437-preso-indigena-investigado-por-homicidio-em-aldeia-no-norte-de-minas.html",
+    "veiculo": "Estado de Minas",
+    "tipo": "noticia",
+    "data": "2026-11-22",
+    "verificado_navegador": "2026-11-26"
+   }
+  ]
+ },
+ {
   "id": "funai-sao-jeronimo-explosivos-2026",
   "titulo": "Unidade da Funai na TI São Jerônimo é atacada com explosivos",
   "data_inicio": "2026-10-08",
@@ -32814,7 +35458,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "O MPF documentou \"ameaças de violência armada\" e, em 23/10/2026, a Justiça Federal determinou o envio de forças federais; segundo o procurador, não houve invasão depois da chegada delas.",
+  "situacao": "O MPF documentou \"ameaças de violência armada\" e, em 23/10/2026, a Justiça Federal determinou o envio de forças federais; segundo o procurador, não houve invasão depois da chegada delas. Em 16/11/2026, numa ronda de apoio à Funai na região de Vila Cascalheira, uma viatura da Força Nacional teve pneus furados por \"miguelitos\" e foi atingida por cerca de 20 tiros, sem feridos; os agentes acharam um acampamento clandestino com duas espingardas, munição e mudas de maconha, e três homens fugiram para a mata (O Liberal, com nota do MJSP).",
   "lideranca": null,
   "resumo": "Áudios enviados a um Parakanã falavam em 100 a 300 pessoas preparando a invasão para 25 de outubro, comprando lonas e ferramentas, e diziam que os indígenas \"deveriam sair\", com referências a disparos. Um integrante da PF disse que as informações \"têm consistência\".",
   "imagem": null,
@@ -32842,6 +35486,13 @@
     "veiculo": "Brasil de Fato",
     "tipo": "noticia",
     "data": "2026-10-12"
+   },
+   {
+    "url": "https://www.oliberal.com/policia/viatura-da-forca-nacional-e-alvejada-20-vezes-em-terra-indigena-no-para-1.1197012",
+    "veiculo": "O Liberal",
+    "tipo": "midia_local",
+    "data": "2026-11-22",
+    "verificado_navegador": "2026-11-26"
    }
   ],
   "status": "aprovado",
@@ -32865,7 +35516,7 @@
   "vitimas": {
    "min": 3,
    "max": 3,
-   "observacao": "Álvaro Ferreira (frentista em Faxinalzinho, segundo a Agência Pública; \"o indígena Álvaro Ferreira\", segundo o Brasil de Fato), morto durante briga na casa do cacique; outros dois indígenas, identificados por moradores como Alexandro e Silvano, morreram horas depois, durante ação do Batalhão de Choque da Brigada Militar. Segundo a Brigada Militar (via Rádio Minuano), uma indígena em trabalho de parto foi impedida de sair da área durante o conflito e o bebê não resistiu até a chegada ao hospital; essa morte não está somada."
+   "observacao": "Álvaro Ferreira (frentista em Faxinalzinho, segundo a Agência Pública; \"o indígena Álvaro Ferreira\", segundo o Brasil de Fato), morto durante briga na casa do cacique, aos 37 anos (RD Uirapuru); outros dois indígenas, Alexandro Brandino, de 25 anos, e Silvano Domingos Candoia, de 30, morreram horas depois, durante ação do Batalhão de Choque da Brigada Militar. Segundo a Brigada Militar (via Rádio Minuano), uma indígena em trabalho de parto foi impedida de sair da área durante o conflito e o bebê não resistiu até a chegada ao hospital; essa morte não está somada."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "denuncia",
@@ -32902,6 +35553,13 @@
     "veiculo": "Brasil de Fato",
     "tipo": "noticia",
     "data": "2026-11-13"
+   },
+   {
+    "url": "https://rduirapuru.com.br/confronto-na-reserva-do-votouro-tem-quatro-vitimas-entre-elas-um-recem-nascido",
+    "veiculo": "RD Uirapuru",
+    "tipo": "midia_local",
+    "data": "2026-10-14",
+    "verificado_navegador": "2026-11-26"
    }
   ],
   "imagem": null,
@@ -33237,7 +35895,7 @@
    "observacao": "Ameaça coletiva, sem ataque consumado nas fontes até 20/11/2026. Mínimo lógico: as fontes falam em possíveis ataques \"contra os indígenas Korubo\"; o número de atingidos é desconhecido."
   },
   "grau_confirmacao": "apurado",
-  "situacao": "O ribeirinho José Nelson da Silva Costa foi visto pela última vez na sexta-feira, 13/11, no rio Itacoaí; seu barco e o motor foram encontrados em aldeias Korubo. Houve protestos em Atalaia do Norte. A Funai suspendeu por 30 dias o atendimento presencial em suas duas principais unidades da região. O MPF pediu à PF inquérito urgente e a presença do Exército nos rios; o governo do Amazonas pediu a Força Nacional. Segundo a ac24horas (20/11), não há confirmação de envolvimento dos Korubo no desaparecimento. A Univaja pediu investigação imparcial.",
+  "situacao": "O ribeirinho José Nelson da Silva Costa foi visto pela última vez na sexta-feira, 13/11, no rio Itacoaí; seu barco e o motor foram encontrados em aldeias Korubo. Houve protestos em Atalaia do Norte. A Funai suspendeu por 30 dias o atendimento presencial em suas duas principais unidades da região. O MPF pediu à PF inquérito urgente e a presença do Exército nos rios; o governo do Amazonas pediu a Força Nacional. Segundo a ac24horas (20/11), não há confirmação de envolvimento dos Korubo no desaparecimento. A Univaja pediu investigação imparcial. Em 19/11, a PF encontrou uma canoa de alumínio de cerca de seis metros e um motor de 15 HP que seriam de José Nelson, de 72 anos, e que, segundo as informações iniciais, teriam sido subtraídos; os equipamentos vão à perícia. As buscas foram suspensas depois de nove dias, com retomada prevista pela Defesa Civil para 23/11, e o MPAM instaurou a Notícia de Fato nº 252.2026.000068. Em 17/11, integrantes do povo Matis fizeram um ato de solidariedade e conciliação com a família. Até 20/11, não havia confirmação de que ele tenha sido vítima de crime nem relato de ataque consumado contra os Korubo (Fato Amazônico).",
   "resumo": "Depois do desaparecimento de um ribeirinho no rio Itacoaí e do achado do barco dele em aldeias Korubo, ameaças de retaliação em Atalaia do Norte levaram autoridades a temer invasões e ataques contra os Korubo, povo de contato recente. A Univaja alertou que \"acusações sem provas podem colocar comunidades inteiras em perigo\".",
   "fontes": [
    {
@@ -33251,6 +35909,13 @@
     "veiculo": "ac24horas",
     "tipo": "midia_local",
     "data": "2026-11-20"
+   },
+   {
+    "url": "https://fatoamazonico.com.br/apos-nove-dias-desaparecido-no-vale-do-javari-ribeirinho-de-72-anos-nao-e-encontrado-pf-recupera-embarcacao-e-motor/",
+    "veiculo": "Fato Amazônico",
+    "tipo": "midia_local",
+    "data": "2026-11-20",
+    "verificado_navegador": "2026-11-26"
    }
   ],
   "data_estimada": true,
@@ -33322,10 +35987,10 @@
    "min": 1,
    "max": 1,
    "unidade": "presos",
-   "observacao": "Prisão temporária de Dioni Alcântara Batista (grafado \"Dione Alcântara Terena\" pela Mídia Indígena). Outros dois Terena, Raimão da Silva e Odair de Castro Mamedes, foram presos na mesma operação e seguiam presos em 19/11 (Campo Grande News); não somados, porque as fontes lidas só contestam a prisão de Dioni. A Aty Guasu denuncia possíveis episódios de violência e tortura sob custódia; a Mídia Indígena ressalva que as denúncias não foram comprovadas."
+   "observacao": "Prisão temporária de Dioni Alcântara Batista (grafado \"Dione Alcântara Terena\" pela Mídia Indígena). Outros dois Terena, Ramão da Silva (Midiamax e Dourados News; Raimão, segundo o Campo Grande News) e Odair de Castro Mamedes, foram presos na mesma operação e seguiram presos até o fim do prazo da prisão temporária e foram soltos por decisão de 25/11 (Campo Grande News, que também registra a grafia Ramão Delfino Gabriel); não somados, porque as fontes lidas só contestam a prisão de Dioni. A Aty Guasu denuncia possíveis episódios de violência e tortura sob custódia; a Mídia Indígena ressalva que as denúncias não foram comprovadas."
   },
   "grau_confirmacao": "denuncia",
-  "situacao": "A PF cumpriu seis mandados de prisão temporária e sete de busca da 3ª Vara Federal de Campo Grande, investigando a ocupação das fazendas São Sebastião e Água Clara em 13/06/2026; o delegado diz que os presos praticaram \"condutas criminosas contra os fazendeiros\", e três investigados não foram encontrados. Nove dias depois da prisão, a Justiça soltou Dioni a pedido da DPU, que apresentou fotografias indicando que ele estava em outro local; o MPF se manifestou a favor, dizendo que os depoimentos \"não apontam a presença de DIONI no local dos fatos\". A soltura não encerra o inquérito. A Aty Guasu pediu exame independente, acesso à defesa e contato com a família.",
+  "situacao": "A PF cumpriu seis mandados de prisão temporária e sete de busca da 3ª Vara Federal de Campo Grande, investigando a ocupação das fazendas São Sebastião e Água Clara em 13/06/2026; o delegado diz que os presos praticaram \"condutas criminosas contra os fazendeiros\", e três investigados não foram encontrados (segundo o Midiamax, um deles é cacique). Nove dias depois da prisão, a Justiça soltou Dioni a pedido da DPU, que apresentou fotografias indicando que ele estava em outro local; o MPF se manifestou a favor, dizendo que os depoimentos \"não apontam a presença de DIONI no local dos fatos\". A decisão que revogou a prisão de Dioni é de 18/11 (Campo Grande News); a soltura, segundo o Midiamax, foi em 19/11. Em 25/11, o juiz federal Felipe Bittencourt Potrich mandou soltar Odair de Castro Mamede e Ramão Delfino Gabriel, porque o prazo de 15 dias da prisão temporária terminou sem prorrogação nem conversão em preventiva; a Funai sustentava que a presença dos dois no local não bastava para provar participação consciente nos crimes. A soltura não encerra o inquérito, que segue na PF. A Aty Guasu pediu exame independente, acesso à defesa e contato com a família.",
   "resumo": "A Polícia Federal prendeu o cacique Terena Dioni Alcântara, então coordenador regional da Funai em Campo Grande, na Operação Poké'Exa, que apura retomadas de fazendas na TI Buriti, à espera de demarcação há mais de 20 anos. A Aty Guasu denunciou possível tortura sob custódia, e o povo Terena fala em criminalização da luta pela terra. Ele foi solto nove dias depois, quando a DPU apresentou um álibi e o MPF disse não haver prova de sua presença no local.",
   "fontes": [
    {
@@ -33351,10 +36016,30 @@
     "veiculo": "Campo Grande News",
     "tipo": "midia_local",
     "data": "2026-11-19"
+   },
+   {
+    "url": "https://midiamax.com.br/politica/transparencia/2026/ex-coordenador-funai-ms-preso-pf-consegue-liberdade-justica/",
+    "veiculo": "Midiamax",
+    "tipo": "midia_local",
+    "data": "2026-11-19",
+    "verificado_navegador": "2026-11-26"
+   },
+   {
+    "url": "https://www.douradosnews.com.br/noticias/cidades/2026/11/19/ex-coordenador-da-funai-em-ms-preso-por-suposta-milicia-indigena-obtem-liberdade.html",
+    "veiculo": "Dourados News",
+    "tipo": "midia_local",
+    "data": "2026-11-19",
+    "verificado_navegador": "2026-11-26"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/justica-determina-soltura-de-dois-indigenas-presos-por-conflito-em-sidrolandia",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2026-11-26"
    }
   ],
-  "data_estimada": true,
-  "nota_data": "A prisão foi \"nesta terça-feira (10)\" (Mídia Indígena, 10/11/2026). A data da soltura vem dos \"nove dias após ser preso\" da matéria do Campo Grande News de 19/11."
+  "data_estimada": false,
+  "nota_data": null
  },
  {
   "id": "kaingang-pontao-operacao-brigada-militar-2026",
@@ -33502,10 +36187,10 @@
   ],
   "tipo": "territorio",
   "vitimas": {
-   "min": 15,
-   "max": 15,
-   "unidade": "familias",
-   "observacao": "\"Cerca de 15 famílias\" isoladas, segundo a Comissão Guarani Yvyrupa; sem número de pessoas. Sem feridos nas fontes."
+   "min": 43,
+   "max": 43,
+   "unidade": "atingidos",
+   "observacao": "43 pessoas, \"entre crianças, adultos e idosos\", em cerca de 15 famílias (Plural); a Comissão Guarani Yvyrupa fala em \"cerca de 15 famílias\". Sem feridos nas fontes. O título do Plural cita Terra Roxa, mas o texto situa a ocupação em Guaíra."
   },
   "grau_confirmacao": "denuncia",
   "situacao": "A CGY cobra atuação urgente da Funai, do MPF, do Ministério dos Povos Indígenas e da PF. A demarcação está parada desde 2018 por decisão da Justiça Federal, com recurso pendente no TRF4. Sem informação sobre investigação.",
@@ -33516,6 +36201,13 @@
     "veiculo": "Comissão Guarani Yvyrupa",
     "tipo": "midia_indigena",
     "data": "2026-11-16"
+   },
+   {
+    "url": "https://www.plural.jor.br/fazendeiro-isola-43-ava-guarani-e-impede-acesso-a-alimentos-e-agua-em-terra-roxa/",
+    "veiculo": "Plural",
+    "tipo": "noticia",
+    "data": "2026-11",
+    "verificado_navegador": "2026-11-26"
    }
   ],
   "data_estimada": true,
