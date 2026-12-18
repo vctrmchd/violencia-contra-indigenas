@@ -2811,6 +2811,46 @@
   "nota_data": "Fim inferido pelo projeto. A carta de 1811 estendeu os \"privilégios\" da Carta Régia de 13/05/1808 à sociedade de comércio entre as capitanias de Goiás e do Pará (Sposito, Almanack, 2011). A lei aprovada pela Câmara em 27/10/1831 (sanção confirmada em 05/05/1832, segundo Sposito) revogou as Cartas Régias de 1808 na parte da guerra e da servidão e declarou que \"os Indios tidos até aqui em servidão serão d’ella desonerados\"; o texto da lei não cita a carta de 1811."
  },
  {
+  "id": "guegue-sao-goncalo-esbulho-1812",
+  "titulo": "Fazendeiros tomam as terras do aldeamento Gueguê de São Gonçalo, no Piauí",
+  "data_inicio": "1812-06-27",
+  "data_fim": "1818",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "São Gonçalo do Piauí",
+   "uf": "PI",
+   "regiao": "Aldeamento de São Gonçalo (atual São Gonçalo do Piauí)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Gueguê"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Sem número de atingidos; uma terra (o aldeamento)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Em resposta ao requerimento de 27/06/1812, o Conde de Aguiar mandou em 10/04/1813 que, sendo verdade, se restituíssem as terras. Em 1818, há termos de posse das fazendas Boa Esperança e das Moquilas no perímetro do aldeamento (Rodrigues e Costa, 2026). Desfecho não informado.",
+  "resumo": "Em requerimento à Corte de 27/06/1812, João Marcelino, do aldeamento Gueguê de São Gonçalo, denunciou a invasão das terras: \"estes esbulhadores são Joze Antonio, João de Mello e Francisco Jozé\"; \"se pretendem cultivar o terreno que se lhe deu, acham uma força maior, a que não podem resistir\" (Rodrigues e Costa, 2026).",
+  "fontes": [
+   {
+    "url": "https://revistatopicos.com.br/artigos/guerras-sangrentas-e-jogos-de-aliancas-as-relacoes-de-conflito-e-resistencia-indigena-no-sertao-piauiense-no-periodo-joanino",
+    "veiculo": "Rodrigues e Costa, Revista Tópicos, v. 4, n. 38",
+    "tipo": "artigo",
+    "data": "2026-10-24"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "porekamekra-sao-pedro-de-alcantara-1814",
   "titulo": "Bandeira captura Põrekamekrá e Põkateyê para venda no Pará",
   "data_inicio": "1814",
@@ -3099,6 +3139,57 @@
   "data_estimada": true
  },
  {
+  "id": "puri-ponte-nova-colonos-1822",
+  "titulo": "Colonos portugueses atacam e matam Puri perto de Ponte Nova, segundo o diretor dos Índios Guido Marlière",
+  "data_inicio": "1822",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MG",
+   "regiao": "Vizinhanças de Ponte Nova, termo de Mariana",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Puri"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. A carta diz que \"houverão mortes de Indios Puriz, e Portuguezes, sendo estes os injustos agressores\", sem separar quantos morreram de cada lado; por isso o mínimo lógico não é usado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Marlière pediu \"hua Inquirição Jurídica, e punidos os agressores p.a não renovar hua Guerra Cruel\". Desfecho não informado.",
+  "resumo": "Em carta de 24/04/1822, o diretor geral dos Índios de Minas Gerais, Guido Marlière, relatou mortes de Puri nas vizinhanças de Ponte Nova, causadas por portugueses, \"os injustos agressores\", e denunciou que os agressores se desculpavam dizendo que os indígenas não eram batizados (Dornela e Costa, 2024).",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/anaismp/a/H7qJsxG5QD84pCQHVZ8jsNG/",
+    "veiculo": "Dornela e Costa, \"Cartografia da invasão, conquista e ocupação de territórios indígenas em Minas Gerais\", Anais do Museu Paulista, v. 32",
+    "tipo": "artigo",
+    "data": "2024"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "As mortes são relatadas em carta de Guido Marlière de 24/04/1822, que as situa depois de ele deixar o comando; o ano é o da carta.",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": null,
+    "max": null,
+    "unidade": "pessoas",
+    "observacao": "\"os Indíos estão ao desemparo, mortos, perseguidos e expoliados alguns das suas terras\" (Marlière)."
+   }
+  ]
+ },
+ {
   "id": "trafico-kurukas-seculo-xix",
   "titulo": "Tráfico de crianças indígenas (kurukas) e \"tutela\" como cativeiro em MG e no ES",
   "data_inicio": "1822",
@@ -3118,7 +3209,7 @@
    "min": null,
    "max": null,
    "unidade": "escravizados",
-   "observacao": "ESCRAVIZAÇÃO. Sem número total. Moreira (2020) registra que um kuruca custava 100 mil-réis ou uma espingarda em São Mateus, e que algumas comunidades pobres viviam quase só desse tráfico. Ela enquadra a prática como \"transferência forçada de crianças de um grupo para outro grupo\", um dos atos de genocídio da Convenção da ONU. Nenhuma estimativa encontrada nas fontes consultadas (Moreira (Redalyc) e Missagia de Mattos (Dimensões, 2006))."
+   "observacao": "ESCRAVIZAÇÃO. Sem número total. Moreira (2020) registra que um kuruca custava 100 mil-réis ou uma espingarda em São Mateus, e que algumas comunidades pobres viviam quase só desse tráfico. Ela enquadra a prática como \"transferência forçada de crianças de um grupo para outro grupo\", um dos atos de genocídio da Convenção da ONU. Nenhuma estimativa encontrada nas fontes consultadas (Moreira (Redalyc) e Missagia de Mattos (Dimensões, 2006)). No Mucuri (BA), em 1844, autoridades locais \"pretenderam arrancar dos indígenas suas crianças, a título de receberem gratificação por cada uma delas\"; em 1847, para evitar que os colonos arrancassem as crianças à força, foi posto um destacamento de oito praças; segundo Ottoni (1858), \"cada criança custava cem mil réis\" (Ribeiro, 2023)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -3131,6 +3222,12 @@
     "veiculo": "Vânia M. Losada Moreira, História Unisinos 24(3), 2020 (Redalyc)",
     "tipo": "artigo",
     "data": "2020"
+   },
+   {
+    "url": "https://www.redalyc.org/journal/6720/672076012004/html/",
+    "veiculo": "Ribeiro, \"Indígenas, catequese e civilização no município da vila de São José de Porto Alegre, Bahia (1842-1849)\", Fronteiras, n. 42",
+    "tipo": "artigo",
+    "data": "2023"
    }
   ],
   "imagem": null,
@@ -3321,6 +3418,46 @@
     "observacao": "ESCRAVIZAÇÃO: crianças capturadas para o tráfico (kurukas) e adultos forçados a carregar as \"bagagens\" dos atacantes. Sem número."
    }
   ]
+ },
+ {
+  "id": "sete-lagoas-indigenas-escravizados-1832",
+  "titulo": "Fazendeiro de Sete Lagoas mantém 13 indígenas escravizados, registrados como \"gentios\" em inventário",
+  "data_inicio": "1832",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Sete Lagoas",
+   "uf": "MG",
+   "regiao": "Sete Lagoas",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 13,
+   "max": 13,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Dos 36 escravos de Manoel José Machado, \"13 eram indígenas e aparecem identificados como sendo gentios no documento\"; 11 adultos e 2 idosos, todos homens, com valores equiparados aos dos escravizados africanos (Amantino, 2006)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem responsabilização. Para Amantino, o inventário \"é um indício de que a escravidão indígena foi usada durante muito tempo em determinadas áreas\".",
+  "resumo": "Um inventário de Sete Lagoas de 1832 registra que Manoel José Machado era dono de 36 escravizados, 13 deles indígenas, identificados como \"gentios\" e avaliados como os escravizados de origem africana.",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/vh/a/DPBhw4sSnG3jQRL794K7D4x/?lang=pt",
+    "veiculo": "Marcia Amantino, \"As Guerras Justas e a escravidão indígena em Minas Gerais nos séculos XVIII e XIX\", Varia Historia, v. 22, n. 35",
+    "tipo": "artigo",
+    "data": "2006-06"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "cabanagem",
@@ -3573,6 +3710,136 @@
   "lideranca": "Lideranças kaingang (Vitorino Condá e Estevão do Nascimento Veri)"
  },
  {
+  "id": "kaingang-rs-aldeamentos-1848",
+  "titulo": "Governo do Rio Grande do Sul confina os Kaingang em aldeamentos para distribuir suas terras a colonos alemães",
+  "data_inicio": "1845",
+  "data_fim": "1850",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Norte e noroeste do Rio Grande do Sul: aldeamentos de Guarita, Nonoai e Campo do Meio",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. Os caciques aceitaram os aldeamentos \"sob pena de serem exterminados, como de fato alguns o foram\" (ISA). As fontes divergem quanto ao início: aldeamentos fundados \"entre 1848 e 1850\" (ISA, citando Becker); conflitos e aldeamento \"a partir de 1845\" (DW)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Política oficial da província. \"Simultaneamente ao aldeamento, os territórios foram sendo ocupados pelas fazendas\" (ISA).",
+  "resumo": "Os aldeamentos fundados pelo governo do Rio Grande do Sul entre 1848 e 1850 tinham como objetivo \"concentrar os Kaingang dos caciques Nonoai, Fongue e Braga a fim de distribuir suas terras para os colonos alemães\" (ISA, citando Becker). Vencidos um a um, os caciques aceitaram os aldeamentos sob ameaça de extermínio.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Kaingang",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Kaingang",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://ihu.unisinos.br/641730-os-conflitos-entre-imigrantes-alemaes-e-kaingang-no-sul",
+    "veiculo": "Valentina Gindri, DW, republicado pelo IHU",
+    "tipo": "noticia",
+    "data": "2024-07-25"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "potica-prado-1846",
+  "titulo": "Moradores do Prado teriam assassinado o capitão Potica e pessoas do seu grupo",
+  "data_inicio": "1846",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Prado",
+   "uf": "BA",
+   "regiao": "Prado",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Naknenuk (\"Naqnenuc\" na fonte)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Potica \"com outros do seu grupo\" (sem número). Fonte única: o missionário registra \"as notícias que corriam\"."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1846, Frei Caetano de Troina informou ao governo da Bahia que, segundo \"as notícias que corriam\", o capitão Potica, com outros do seu grupo, tinha sido assassinado pelos moradores do Prado (Ribeiro, 2023).",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/journal/6720/672076012004/html/",
+    "veiculo": "Ribeiro, \"Indígenas, catequese e civilização no município da vila de São José de Porto Alegre, Bahia (1842-1849)\", Fronteiras, n. 42",
+    "tipo": "artigo",
+    "data": "2023"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Potica, \"capitão\" de um grupo Naknenuk.",
+  "data_estimada": true,
+  "nota_data": "A notícia está numa carta de Frei Caetano de Troina de 1846 (Troina, 1846b, citado por Ribeiro); o ano é o da carta."
+ },
+ {
+  "id": "gyporok-itaunas-salles",
+  "titulo": "Morador chamado Salles mata à traição o chefe Gyporok e 14 pessoas do seu grupo em Itaúnas",
+  "data_inicio": "1847",
+  "data_fim": "1858",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "ES",
+   "regiao": "Sítio das Itaúnas, termo de São Mateus",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Borum, Puri e Maxakali (grupo de Gyporok, segundo Frei Caetano de Troina)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 15,
+   "max": 15,
+   "unidade": "pessoas",
+   "observacao": "\"Gyporok e mais 14 de seu grupo foram assassinados traiçoeiramente\" (Ribeiro, 2023, citando Ottoni, 1858). Frei Caetano de Troina descreve o grupo de Gyporok (também grafado Juppuroca) como formado por \"Botocudos, Puri e Maxakalí\"."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Depois de receber de Teófilo Ottoni, em 1847, a promessa da \"amizade dos cristãos\", o chefe Gyporok e mais 14 pessoas do seu grupo foram assassinados à traição por um morador chamado Salles no sítio das Itaúnas, em São Mateus. \"A confiança que Gyporok deu às palavras de amizade de Ottoni custou-lhe a própria vida\" (Ribeiro, 2023).",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/journal/6720/672076012004/html/",
+    "veiculo": "Ribeiro, \"Indígenas, catequese e civilização no município da vila de São José de Porto Alegre, Bahia (1842-1849)\", Fronteiras, n. 42",
+    "tipo": "artigo",
+    "data": "2023"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Gyporok (Juppuroca), chefe do grupo, \"o principal entre os cinco\" chefes descritos por Frei Caetano de Troina.",
+  "data_estimada": true,
+  "nota_data": "Teófilo Ottoni encontrou Gyporok em 1847 e publicou o relato do assassinato em 1858; o crime ocorreu entre essas datas."
+ },
+ {
   "id": "kraho-pedro-afonso-1848",
   "titulo": "Fazendeiros conseguem a transferência dos Krahô para Pedro Afonso, onde epidemias os reduzem a 620",
   "data_inicio": "1848",
@@ -3620,6 +3887,46 @@
     "observacao": "DESLOCAMENTO FORÇADO: os fazendeiros, alegando roubo de gado, \"conseguiram que o missionário capuchinho Frei Rafael de Taggia os transferisse para Pedro Afonso\" em 1848. Sem número de pessoas."
    }
   ]
+ },
+ {
+  "id": "mucuri-emboscada-marianno-1848",
+  "titulo": "Moradores de São José de Porto Alegre armam emboscada e fazem uma \"carnificina\" de indígenas no sítio de Marianno",
+  "data_inicio": "1848",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Mucuri",
+   "uf": "BA",
+   "regiao": "Sítio de Marianno, duas léguas acima da vila de São José de Porto Alegre (atual Mucuri)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos do Mucuri (chamados de \"selvagens\" na fonte)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 16,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número de mortos na fonte. O piso de 16 vem dos \"dezesseis crânios\" das vítimas vendidos depois a um francês \"por conta do Museo de Paris\" (Ottoni, 1858, p. 181, citado por Ribeiro, 2023)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1848, no sítio de um certo Marianno, perto da vila de São José de Porto Alegre, moradores atraíram indígenas a uma emboscada e \"fizeram uma carnificina\"; os restos das vítimas foram vendidos a um francês. Segundo Ottoni, os indígenas do Mucuri \"eram caçados como veados e abatidos sem escrúpulos\" (Ribeiro, 2023).",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/journal/6720/672076012004/html/",
+    "veiculo": "Ribeiro, \"Indígenas, catequese e civilização no município da vila de São José de Porto Alegre, Bahia (1842-1849)\", Fronteiras, n. 42",
+    "tipo": "artigo",
+    "data": "2023"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "atalaia-guarapuava-esbulho",
@@ -3925,6 +4232,46 @@
     "veiculo": "ISA — Povos Indígenas no Brasil, Kaingang",
     "tipo": "artigo",
     "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "jauaperi-expedicao-vasconcellos-1856",
+  "titulo": "Expedição do major Manoel Ribeiro de Vasconcellos ataca aldeia Waimiri-Atroari no Jauaperi, saqueia e incendeia as casas",
+  "data_inicio": "1856",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Jauaperi, baixo rio Negro",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Waimiri-Atroari (chamados de \"Uaimiris\" nos documentos da província)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Mínimo: \"uma velha e uma criança que não tiveram forças para fugir\" morreram numa das casas incendiadas. No combate, os indígenas fugiram \"deixando no campo grande número de mortos\", sem número (João Barbosa Rodrigues, 1885, citado por Monte, 1992). O relatório do major, transcrito por Monte, não menciona mortos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Depois do ataque, a província instalou um destacamento de dez guardas e um cabo no Jauaperi. Sem responsabilização.",
+  "resumo": "Por ordem de 15/03/1856 do presidente da província do Amazonas, João Pedro Dias Vieira, o major Manoel Ribeiro de Vasconcellos subiu o Jauaperi com cinquenta praças da Guarda Nacional para \"conduzir\" os Waimiri-Atroari para fora das matas. A tropa abriu fogo, invadiu a aldeia, saqueou e queimou as casas. Segundo João Barbosa Rodrigues, \"os invasores queriam prezas\"; para Monte, a expedição deu início a décadas de expedições punitivas (Monte, 1992).",
+  "fontes": [
+   {
+    "url": "https://pesquisa.museudoindio.gov.br/uploads/r/museu-nacional-dos-povos-indigenas/0/4/f/04f54cf12e04da0243119687f96342fab1e8083e28551cced3d3e360d3d5c7d5/MONTE_PAULO_-_ETNO-HISTORIA_WAIMIRI-ATROARI_1663-1962.pdf",
+    "veiculo": "Paulo Pinto Monte, \"Etno-história Waimiri-Atroari (1663-1962)\", dissertação de mestrado, PUC-SP (acervo do Museu Nacional dos Povos Indígenas)",
+    "tipo": "artigo",
+    "data": "1992"
    }
   ],
   "imagem": null,
@@ -4269,6 +4616,46 @@
     "observacao": "A aldeia do Ipegue foi destruída pelas tropas paraguaias em 1866 (ISA). A região ficou ocupada a partir de janeiro de 1865."
    }
   ]
+ },
+ {
+  "id": "jacoca-tabajara-venda-terras-1865",
+  "titulo": "Governo imperial demarca a sesmaria da Jacoca e vende as terras dos Tabajara à elite agrária",
+  "data_inicio": "1865",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Conde",
+   "uf": "PB",
+   "regiao": "Sesmaria da Jacoca, litoral sul da Paraíba",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tabajara"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Sem número de atingidos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1865, \"sob a justificativa de que os indígenas estavam miscigenados à população regional, as terras do aldeamento foram vendidas à elite agrária\". Os Tabajara viviam aldeados na sesmaria da Jacoca; o discurso da miscigenação serviu ao esbulho de suas terras (Cruz, 2025).",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufmg.br/index.php/temporalidades/article/view/48738",
+    "veiculo": "Amandda Yvnne Figueiredo da Cruz, \"Micro-história, identidades e registros\", Temporalidades, v. 17, n. 1 (resumo)",
+    "tipo": "artigo",
+    "data": "2025-06-21"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "pacalala-kinikinawa-maria-domingas-1866",
@@ -4717,9 +5104,9 @@
  {
   "id": "sao-pedro-alcantara-variola-1877",
   "titulo": "Varíola mata cerca de 400 indígenas no aldeamento capuchinho de São Pedro de Alcântara",
-  "data_inicio": "1877",
+  "data_inicio": "1877-01",
   "data_fim": null,
-  "precisao_data": "ano",
+  "precisao_data": "mes",
   "local": {
    "municipio": null,
    "uf": "PR",
@@ -4736,7 +5123,7 @@
    "min": 400,
    "max": null,
    "unidade": "pessoas",
-   "observacao": "\"morrem 400 índios, sem contar os do sertão contaminados pelos parentes que fugiram do aldeamento\"; a epidemia \"atinge especialmente os Kaiowá\" (Amoroso, 1998). As fontes divergem quanto à doença e à data do extermínio dos Kaiowá do aldeamento: a Agência FAPESP, citando a mesma pesquisadora, diz que morreram \"devido a uma epidemia de cólera na década de 1860\". As fontes não indicam transmissão intencional."
+   "observacao": "\"morrem 400 índios, sem contar os do sertão contaminados pelos parentes que fugiram do aldeamento\"; a epidemia \"atinge especialmente os Kaiowá\" (Amoroso, 1998). As fontes divergem quanto à doença e à data do extermínio dos Kaiowá do aldeamento: a Agência FAPESP, citando a mesma pesquisadora, diz que morreram \"devido a uma epidemia de cólera na década de 1860\". As fontes não indicam transmissão intencional. Em texto de 1999, Amoroso dá a data: o frei Timotheo de Castelnovo constatou a varíola em 08/01/1877 e \"Em poucos dias foram mais de 400 mortos\"; entre 8 e 14 de janeiro, \"todos os homens adultos da aldeia Kaiowá estavam mortos\". A doença chegou por um morador da Colônia Militar do Jataí; os Kaingang aldeados foram vacinados e \"escaparam ilesos\" (Amoroso, 1999)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -4755,6 +5142,12 @@
     "veiculo": "Agência FAPESP (José Tadeu Arantes)",
     "tipo": "noticia",
     "data": "2016-06-30"
+   },
+   {
+    "url": "https://acervo.socioambiental.org/sites/default/files/documents/0UD00102.pdf",
+    "veiculo": "Marta Rosa Amoroso, \"Com quantos povos se fazia um aldeamento\", ANPOCS, 1999 (acervo do ISA)",
+    "tipo": "artigo",
+    "data": "1999-10"
    }
   ],
   "imagem": null,
@@ -4973,6 +5366,46 @@
     "observacao": "ESCRAVIZAÇÃO por dívida: o trabalhador comprava no armazém da firma e assumia \"um compromisso do qual jamais se libertará a não ser pela fuga\" (relatório de Pimentel Barboza, SPI, 1927, citado por Brand et al.). Sem número de pessoas escravizadas. O mesmo relatório diz que os indígenas eram, em média, 75% dos trabalhadores da erva na região do Iguatemi e que no estabelecimento de Mangahy a \"população indígena seria superior a 200 índios\"; a fonte não diz quantos estavam presos por dívida."
    }
   ]
+ },
+ {
+  "id": "marakaka-tenente-horta-1883",
+  "titulo": "Lancha de guerra do tenente Horta e subdelegado de Moura atacam Waimiri-Atroari em Marakaká e atiram a noite toda",
+  "data_inicio": "1883-10-22",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Marakaká, região de Moura, baixo rio Negro",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Waimiri-Atroari"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. A cronologia de Monte (1992), feita a partir dos relatórios da província e de Barbosa Rodrigues (1885), registra que a lancha, depois de avistadas 10 ubás, partiu \"para a agressão\", tomou as canoas e disparou armas Minié \"durante toda a noite, promovendo uma cruenta matança\"."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre responsabilização.",
+  "resumo": "Em 22/10/1883, depois de avistar dez canoas Waimiri-Atroari em Marakaká, a lancha de guerra com o tenente Horta e o subdelegado de Moura atacou os indígenas, tomou as canoas e disparou armas Minié a noite toda, numa \"cruenta matança\". Foi um dos últimos episódios das expedições punitivas que, segundo Monte, se estenderam até 1884 (Monte, 1992).",
+  "fontes": [
+   {
+    "url": "https://pesquisa.museudoindio.gov.br/uploads/r/museu-nacional-dos-povos-indigenas/0/4/f/04f54cf12e04da0243119687f96342fab1e8083e28551cced3d3e360d3d5c7d5/MONTE_PAULO_-_ETNO-HISTORIA_WAIMIRI-ATROARI_1663-1962.pdf",
+    "veiculo": "Paulo Pinto Monte, \"Etno-história Waimiri-Atroari (1663-1962)\", dissertação de mestrado, PUC-SP (acervo do Museu Nacional dos Povos Indígenas)",
+    "tipo": "artigo",
+    "data": "1992"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "pedra-branca-kariri-sapuya-kamaka-1884",
@@ -6835,6 +7268,52 @@
   "lideranca": null
  },
  {
+  "id": "kaapor-declinio-pos-contato-1928",
+  "titulo": "Epidemias reduzem os Ka'apor a menos de um quarto depois do contato contínuo",
+  "data_inicio": "1928",
+  "data_fim": "1975",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "Rios Gurupi e Turiaçu",
+   "terra_indigena": "Alto Turiaçu"
+  },
+  "povos": [
+   "Ka'apor"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 160,
+   "max": 1512,
+   "unidade": "reducao_populacional",
+   "observacao": "ESTIMATIVA de queda populacional, não contagem de mortes. Máximo (cálculo do projeto a partir das estimativas de censos citadas pelo ISA): 2.000 (1928), 1.095 (1943), 912 (1954), 822 (1962) e 488 (1975). Mínimo: a epidemia de sarampo de 1950–1951, de 750 para 590 (Quadro 1 de Rodrigues, Albertoni e Mendonça, 2020, com base em Darcy Ribeiro)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "agregado",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Depois do início do contato contínuo, em 1928, o povo Ka'apor caiu de cerca de 2.000 pessoas para 488 em 1975. Segundo o ISA, o declínio deveu-se \"primordiamente a epidemias de infecções respiratórias (especialmente sarampo e outras síndromes virais) e a cuidados de saúde inadequados\".",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Ka%27apor",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Ka'apor",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://www.scielo.br/j/sausoc/a/JN6TjVdsvWySrh9QQrkVJjS/?lang=pt",
+    "veiculo": "Douglas Rodrigues, Lavínia Albertoni e Sofia Mendonça, \"Antes sós do que mal acompanhados\", Saúde e Sociedade, v. 29, n. 3",
+    "tipo": "artigo",
+    "data": "2020"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "korubo-peruanos-1928",
   "titulo": "Peruanos matam cerca de 40 Korubo no Vale do Javari",
   "data_inicio": "1928",
@@ -6922,6 +7401,48 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "aureliano-ticuna-preso-1930",
+  "titulo": "Não indígenas prendem o Tikuna Aureliano, que reunia seguidores no lago Cujaru, \"sob o pretexto\" de imposto",
+  "data_inicio": "1930",
+  "data_fim": "1935",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Lago Cujaru, rio Jacurapá, alto Solimões",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tikuna"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "presos",
+   "observacao": "A fonte não descreve violência física."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Entre 1930 e 1935, quando o jovem Tikuna Aureliano passou a ter visões e a reunir cada vez mais seguidores, os \"civilizados\" intervieram e o prenderam \"sob o pretexto de que não pagava imposto de uma espécie de violão que fabricava\" (Nimuendajú, citado pelo ISA). Para o ISA, é lícito supor que a ação partiu dos patrões do regime de barracão.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Ticuna",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Ticuna",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O ISA, citando Nimuendajú (1952), situa o movimento de Aureliano \"entre 1930 e 1935\"."
  },
  {
   "id": "gaviao-parkateje-expedicoes-exterminio-1930",
@@ -7070,6 +7591,67 @@
   "origem": "manual"
  },
  {
+  "id": "caramuru-paraguacu-tropa-1936",
+  "titulo": "Polícia Militar da Bahia e jagunços de fazendeiros invadem o Posto Indígena Caramuru-Paraguaçu sob o pretexto de uma revolta comunista",
+  "data_inicio": "1936",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "BA",
+   "regiao": "Posto Indígena Caramuru-Paraguaçu, região do rio Pardo e de Itabuna",
+   "terra_indigena": "Caramuru-Paraguassu"
+  },
+  "povos": [
+   "Pataxó Hã-Hã-Hãe"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. As fontes divergem sobre a violência: segundo Ordep Serra (Cultural Survival), os invasores atiraram, espancaram e torturaram os homens e violentaram as mulheres (\"shooting, beating and torturing the men and violating the women\"); segundo Paraiso, que se apoia em documentos do governo da Bahia de 1936, a sede do posto foi tomada \"sem o disparo de um único tiro, pois ali só estava um velho cozinheiro\"; o ISA fala em \"grande repressão policial\" contra pequenos arrendatários e \"pouco mais de três dezenas de índios\", com base no depoimento do próprio comandante da tropa, coronel Antonio Medeiros Azevedo, a Paraiso. As versões que negam ou reduzem a violência vêm de documentos do Estado e do comando da tropa. Operação de grande escala; o mínimo lógico não é usado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Segundo Paraiso, a tropa somava \"mil e duzentos homens\", entre militares e \"trabalhadores de fazendas armados por seus patrões\". Sem informação sobre responsabilização.",
+  "resumo": "Em 1936, alegando que uma revolução comunista começaria no posto, a Polícia Militar da Bahia, apoiada por trabalhadores armados pelos fazendeiros, invadiu o Posto Indígena Caramuru-Paraguaçu, atirando, espancando e torturando os homens e violentando as mulheres, segundo Ordep Serra. As fontes divergem: a versão de que a sede foi tomada sem tiros vem de documentos do governo baiano e do depoimento do comandante da tropa. Em seguida, a reserva foi reduzida.",
+  "fontes": [
+   {
+    "url": "https://www.culturalsurvival.org/node/4422",
+    "veiculo": "Ordep Serra, Cultural Survival Quarterly, v. 13, n. 1",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://anpuh.org.br/uploads/anais-simposios/pdf/2019-01/1548772005_808dfbb43e9a0bf6b6f4292786124880.pdf",
+    "veiculo": "Maria Hilda Baqueiro Paraiso, anais do Simpósio Nacional da ANPUH, 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Patax%C3%B3_H%C3%A3-H%C3%A3-H%C3%A3e",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Pataxó Hã-Hã-Hãe (Jurema Souza e Maria Rosário Carvalho)",
+    "tipo": "artigo",
+    "data": "2005-05"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 1,
+    "max": 1,
+    "unidade": "terras",
+    "observacao": "Logo depois, o SPI e o governo da Bahia negociaram a redução da reserva para 36 mil hectares (Cultural Survival)."
+   }
+  ]
+ },
+ {
   "id": "cadeia-icatu-spi",
   "titulo": "Cadeia do SPI no posto Icatu recebe indígenas presos de todo o país",
   "data_inicio": "1937",
@@ -7128,6 +7710,168 @@
   "data_estimada": true
  },
  {
+  "id": "ava-canoeiro-cacadores-cara-preta",
+  "titulo": "Caçadores de indígenas, como Martim Cabeça Seca e Vicente Mariquinha, massacram aldeias Avá-Canoeiro no Araguaia",
+  "data_inicio": "1940",
+  "data_fim": "1969",
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "TO",
+   "regiao": "Serra das Cobras e Lago da Onça, entre os rios Javaés e Formoso do Araguaia",
+   "terra_indigena": "Taego Ãwa"
+  },
+  "povos": [
+   "Avá-Canoeiro (Ãwa)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 200,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "\"o assassinato de centenas de índios e o massacre de aldeias inteiras nas décadas de 40, 50 e 60\" (ISA); \"centenas\" vale ao menos 200, o menor número que a palavra admite, não uma estimativa do total."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Na região do Araguaia, a literatura, a memória regional e a dos Javaé e dos Avá-Canoeiro atribuem a caçadores de \"Cara Preta\", como Martim Cabeça Seca e Vicente Mariquinha, o assassinato de centenas de Avá-Canoeiro e o massacre de aldeias inteiras nos anos 1940, 1950 e 1960. Tutawa contou ao grupo técnico da Funai que passou metade da vida fugindo de massacres, incêndios de aldeias e caçadores a cavalo (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Av%C3%A1-Canoeiro",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Avá-Canoeiro",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 2,
+    "max": null,
+    "unidade": "aldeias",
+    "observacao": "Aldeias inteiras massacradas, como as da Serra das Cobras e do Lago da Onça."
+   }
+  ]
+ },
+ {
+  "id": "guarani-oeste-pr-colonizadoras-1940",
+  "titulo": "Colonizadoras, fazendeiros e pistoleiros matam e expulsam Guarani no oeste do Paraná",
+  "data_inicio": "1940",
+  "data_fim": "1960",
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "PR",
+   "regiao": "Oeste do Paraná: Guaíra, Terra Roxa, Toledo e Foz do Iguaçu",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Guarani"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. \"ocorreu uma verdadeira matança de índios Guarani no oeste do Paraná a partir da década de 40\" (CTI, a partir de depoimentos recolhidos em 2013). Conflito longo; o mínimo lógico não é usado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A partir dos anos 1940, com a colonização do oeste do Paraná apoiada pelo governo estadual, Guarani foram obrigados a abrir picadas e roçar fazendas sem pagamento, expulsos de suas aldeias e mortos por pistoleiros a mando de fazendeiros, segundo depoimentos reunidos pelo CTI para a CNV.",
+  "fontes": [
+   {
+    "url": "https://biblioteca.trabalhoindigenista.org.br/wp-content/uploads/2018/07/Relatório-CNV_final_.pdf",
+    "veiculo": "Centro de Trabalho Indigenista, Violações dos direitos humanos e territoriais dos Guarani no oeste do Paraná (relatório entregue à CNV, 2013), pp. 28–32",
+    "tipo": "relatorio",
+    "data": "2013-10"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": null,
+    "max": null,
+    "unidade": "deslocados",
+    "observacao": "\"Onde era tekoha virou fazenda\"; \"Fizeram despejo!\" (depoimento citado pelo CTI)."
+   },
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "Indígenas obrigados a abrir picadas e roçar fazendas sem pagamento: \"pegavam os índios com força, polícia federal, e mandava fazer a picada pras fazendas\" (depoimento citado pelo CTI)."
+   }
+  ]
+ },
+ {
+  "id": "guato-ilha-insua-fazendeiros",
+  "titulo": "Fazendeiros ameaçam de morte e expulsam os Guató da ilha Ínsua",
+  "data_inicio": "1940",
+  "data_fim": "1957",
+  "precisao_data": "decada",
+  "local": {
+   "municipio": "Corumbá",
+   "uf": "MS",
+   "regiao": "Ilha Ínsua, Pantanal",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Guató"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "Sem número. \"muitos Guató que não aceitaram trabalhar para os fazendeiros foram ameaçados de morte e expulsos do lugar\"; \"Foram poucas as famílias que continuaram a viver na Ilha Ínsua\" (ISA). Expulsão de grande parte do povo; o mínimo lógico não é usado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "A partir de 1957, os Guató \"passaram a ser considerados extintos e foram ignorados por parte dos órgãos governamentais\" (ISA). Sem responsabilização.",
+  "resumo": "\"O gado dos fazendeiros invadia as roças dos índios\" na ilha Ínsua, e os Guató que não aceitaram trabalhar para os fazendeiros foram ameaçados de morte e expulsos. Muitos foram para as periferias de Corumbá, Ladário, Aquidauana, Poconé e Cáceres e, a partir de 1957, passaram a ser tratados como extintos pelo Estado (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Guat%C3%B3",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Guató (Jorge Eremites de Oliveira, Marilene da Silva Ribeiro e Giovani José da Silva)",
+    "tipo": "artigo",
+    "data": "2008-11"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/artigos/povos-indigenas-conheca-a-breve-historia-do-povo-guato",
+    "veiculo": "Campo Grande News (artigo de Jorge Eremites de Oliveira)",
+    "tipo": "midia_local",
+    "data": "2016-05-29"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O ISA situa a pressão dos fazendeiros antes de 1957, quando o SPI passou a considerar os Guató extintos; a dispersão é associada às décadas de 1940 e 1950.",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "atingidos",
+    "observacao": "Ameaças de morte."
+   }
+  ]
+ },
+ {
   "id": "kanoe-ricardo-franco-1940",
   "titulo": "SPI leva os Kanoê para o Posto Ricardo Franco, onde o sarampo quase os extermina",
   "data_inicio": "1940",
@@ -7177,6 +7921,94 @@
   ]
  },
  {
+  "id": "karaja-epidemias-1940",
+  "titulo": "Epidemias da frente de expansão reduzem os Iny Karajá de cerca de 4.000 para 1.000",
+  "data_inicio": "1940",
+  "data_fim": "1956",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "TO",
+   "regiao": "Médio Araguaia e Ilha do Bananal",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Iny (Karajá)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 3000,
+   "max": 3000,
+   "unidade": "reducao_populacional",
+   "observacao": "ESTIMATIVA de queda populacional, não contagem de mortes: de 4.000 para 1.000 entre 1940 e 1956, por \"Gripe, sarampo, malária, tuberculose\" (Quadro 1 de Rodrigues, Albertoni e Mendonça, 2020, com base no ISA, em Ribeiro e em Hemming). Entre os Javaé, vizinhos, as epidemias começaram \"provavelmente no início dos anos 30, por meio do contato com uma das equipes de funcionários do SPI\" (ISA)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "agregado",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Entre 1940 e 1956, gripe, sarampo, malária e tuberculose reduziram os Iny Karajá do Araguaia de cerca de 4.000 para 1.000 pessoas, segundo quadro de estudo publicado na Saúde e Sociedade.",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/sausoc/a/JN6TjVdsvWySrh9QQrkVJjS/?lang=pt",
+    "veiculo": "Douglas Rodrigues, Lavínia Albertoni e Sofia Mendonça, \"Antes sós do que mal acompanhados\", Saúde e Sociedade, v. 29, n. 3",
+    "tipo": "artigo",
+    "data": "2020"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Java%C3%A9",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Javaé (Patrícia de Mendonça Rodrigues)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "marrecas-guarani-preso-spi-1940",
+  "titulo": "Funcionários do SPI prendem um Guarani na cadeia do posto de Marrecas e o obrigam a trabalhar",
+  "data_inicio": "1940",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "PR",
+   "regiao": "Reserva de Marrecas",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Guarani"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "escravizados",
+   "observacao": "\"Fizeram dele escravo. De dia o soltavam pra trabalhar e pela noite ele ficava no presídio\"; recapturado por um funcionário do SPI depois de fugir. A vítima é o pai de Manuel dos Santos, sem nome na fonte."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Nos anos 1940, um Guarani foi preso no posto do SPI da reserva de Marrecas: de dia era obrigado a trabalhar e à noite ficava na cadeia. Fugiu, foi recapturado por um funcionário do SPI e levado de volta, até conseguir escapar com a família, segundo o relato do filho.",
+  "fontes": [
+   {
+    "url": "https://biblioteca.trabalhoindigenista.org.br/wp-content/uploads/2018/07/Relatório-CNV_final_.pdf",
+    "veiculo": "Centro de Trabalho Indigenista, Violações dos direitos humanos e territoriais dos Guarani no oeste do Paraná (relatório entregue à CNV, 2013), pp. 51–52",
+    "tipo": "relatorio",
+    "data": "2013-10"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O filho situa o fato \"em 1940, por aí\" (citado por Pimentel, Pierri e Bellenzani, 2010, via CTI)."
+ },
+ {
   "id": "massacre-kraho-1940",
   "titulo": "Massacre dos Krahô por fazendeiros",
   "data_inicio": "1940",
@@ -7199,7 +8031,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "Fazendeiros justificaram o ataque com furtos de gado atribuídos aos indígenas; não foi encontrada informação sobre punição.",
+  "situacao": "Fazendeiros justificaram o ataque com furtos de gado atribuídos aos indígenas. Foi um dos raros casos de condenação: \"o governo do Estado Novo pressionou as autoridades estaduais no sentido de se realizar o julgamento\", e os fazendeiros cumpriram a pena \"em liberdade condicional\"; o interventor de Goiás delimitou depois a terra Krahô por decreto (ISA, Melatti).",
   "resumo": "Fazendeiros atacaram duas aldeias Krahô em meio à disputa por terras devolutas cobiçadas pela expansão pecuária. O episódio é retratado no filme \"Crowrã — A Flor do Buriti\" (2023).",
   "fontes": [
    {
@@ -7314,6 +8146,61 @@
   "origem": "manual"
  },
  {
+  "id": "wari-expedicoes-exterminio-seringalistas",
+  "titulo": "Seringalistas organizam expedições de extermínio contra aldeias Wari', algumas com metralhadoras",
+  "data_inicio": "1940",
+  "data_fim": "1961",
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "RO",
+   "regiao": "Rios Pacaás Novos, Ouro Preto, Negro e Ocaia",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Wari'"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número absoluto. As expedições, \"somadas às epidemias, liquidaram dois terços de sua população\" (Funai). As fontes divergem quanto ao peso de cada causa: para o ISA, as epidemias da \"pacificação\" sozinhas \"exterminaram certamente mais de dois terços da população\". Conflito longo; o mínimo lógico não é usado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Com o segundo ciclo da borracha, nos anos 1940, seringalistas organizaram expedições de extermínio que atacavam aldeias Wari' ao amanhecer, \"algumas vezes portando metralhadoras, matando grande parte de seus habitantes\" (ISA). O auge foi por volta de 1950. Somadas às epidemias da \"pacificação\" do SPI, que chegou ao Negro e ao Ocaia em 1961, as expedições liquidaram dois terços da população.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Wari%27",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Wari' (Aparecida Vilaça e Beth Conklin)",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://www.normasbrasil.com.br/norma/despacho-46-2009_72425.html",
+    "veiculo": "Funai, Despacho nº 46, de 04/09/2009 (resumo do relatório de identificação da TI Rio Negro-Ocaia, DOU)",
+    "tipo": "oficial",
+    "data": "2009-09-04"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "indireta",
+    "min": null,
+    "max": null,
+    "unidade": "pessoas",
+    "observacao": "\"graves epidemias trazidas com a pacificação\" (Funai), a partir de 1956 (primeiro contato, segundo o ISA) e de 1961 nos rios Negro e Ocaia."
+   }
+  ]
+ },
+ {
   "id": "kinikinau-reserva-kadiweu-1940",
   "titulo": "SPI leva os Kinikinau para a reserva Kadiwéu",
   "data_inicio": "1940-06-13",
@@ -7359,6 +8246,57 @@
   "origem": "manual",
   "lideranca": null,
   "nota_data": "Data da chegada à aldeia São João segundo o ISA; a CNV fala em \"início dos anos 1940\"."
+ },
+ {
+  "id": "manoki-seringueiros-1942",
+  "titulo": "Seringueiros intensificam os ataques aos Manoki; dizimados, os sobreviventes se refugiam na missão de Utiariti",
+  "data_inicio": "1942",
+  "data_fim": "1954",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Entre o rio do Sangue e o Cravari",
+   "terra_indigena": "Manoki"
+  },
+  "povos": [
+   "Manoki (Irantxe)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número: as frentes seringalistas \"levaram a cabo matanças de indígenas\" (Agência Pública, a partir do relatório de identificação de Rinaldo Arruda). Conflito longo; o mínimo lógico não é usado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Os ataques de seringueiros aos Manoki \"se intensificaram a partir da Segunda Guerra Mundial\", com matanças. Em 1954, dizimados por doenças e por ataques, os Manoki se refugiaram em massa na missão jesuítica de Utiariti, onde eram proibidos de fazer seus rituais e obrigados a falar português (Agência Pública, 2018).",
+  "fontes": [
+   {
+    "url": "https://apublica.org/2018/03/indios-manoki-lutam-por-territorio-invadido-por-fazendas/",
+    "veiculo": "Agência Pública (Anna Beatriz Anjos)",
+    "tipo": "noticia",
+    "data": "2018-03-21"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A fonte diz que os ataques se intensificaram \"a partir da Segunda Guerra Mundial\"; 1942 marca o início do esforço da borracha. O refúgio em Utiariti é de 1954.",
+  "outras_violencias": [
+   {
+    "tipo": "indireta",
+    "min": null,
+    "max": null,
+    "unidade": "pessoas",
+    "observacao": "\"dizimados por doenças\" antes do refúgio em 1954."
+   }
+  ]
  },
  {
   "id": "arara-extratores-copaiba-1943",
@@ -7591,6 +8529,95 @@
   "lideranca": null
  },
  {
+  "id": "parana-reducao-reservas-acordo-1949",
+  "titulo": "Governo federal e governo Lupion reduzem sete reservas kaingang e guarani no Paraná e entregam as terras à colonização",
+  "data_inicio": "1945-06-30",
+  "data_fim": "1950-03-06",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "PR",
+   "regiao": "Reservas de São Jerônimo, Apucarana, Queimadas, Ivaí, Faxinal, Rio das Cobras e Mangueirinha",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Kaingang",
+   "Guarani"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 7,
+   "max": 7,
+   "unidade": "terras",
+   "observacao": "Sete reservas: São Jerônimo (decreto-lei 7.692/1945: dos 33.800 ha, só 4.840 ha ficaram para os indígenas) e as seis do Acordo de 1949, que \"sofreram redução de até mais de 2/3 das áreas originalmente concedidas\"; Apucarana caiu de 54.000 ha (outros documentos: 50.000 ou 45.864 ha) para 6.300 ha (Tommasino). No total, \"cerca de 150.000 hectares de terra foram tirados das reservas indígenas e cedidos para colonizadoras\" (CTI)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Atos oficiais (decreto-lei 7.692, de 30/06/1945; termo de 12/05/1949 entre o Ministério da Agricultura e o governador Moisés Lupion; termo de cessão de 06/03/1950). A retirada dos posseiros de São Jerônimo só se resolveu em 1979 e 1985, com rebeliões indígenas (Tommasino).",
+  "resumo": "O decreto-lei 7.692/1945 cedeu ao Paraná a fazenda São Jerônimo, deixando aos indígenas só 4.840 dos 33.800 ha. Pelo Acordo de 1949, firmado com o governo de Moisés Lupion, as reservas de Apucarana, Queimadas, Ivaí, Faxinal, Rio das Cobras e Mangueirinha perderam até mais de dois terços da área, calculada em 100 ha por família de cinco pessoas. As terras foram entregues a colonizadoras.",
+  "fontes": [
+   {
+    "url": "https://www.justica.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-04/17._tomasino_contribuicao_a_cev-pr_texto_.pdf",
+    "veiculo": "Kimiye Tommasino, contribuição à Comissão Estadual da Verdade do Paraná, pp. 21–25 (cópia em data/fontes/historico/)",
+    "tipo": "relatorio",
+    "data": "2014"
+   },
+   {
+    "url": "https://biblioteca.trabalhoindigenista.org.br/wp-content/uploads/2018/07/Relatório-CNV_final_.pdf",
+    "veiculo": "Centro de Trabalho Indigenista, Violações dos direitos humanos e territoriais dos Guarani no oeste do Paraná (relatório entregue à CNV, 2013), p. 52",
+    "tipo": "relatorio",
+    "data": "2013-10"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "ava-canoeiro-correia-de-miranda-uruacu",
+  "titulo": "Família Correia de Miranda massacra Avá-Canoeiro no alto Tocantins",
+  "data_inicio": "1946",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Uruaçu",
+   "uf": "GO",
+   "regiao": "Município de Uruaçu, perto da antiga Amaro Leite, alto Tocantins",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Avá-Canoeiro (Ãwa)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Os Avá-Canoeiro do alto Tocantins \"estavam sendo perseguidos e exterminados pela população do Município de Uruaçu\", \"tendo como exemplo o massacre efetuado pela família Correia de Miranda\". A perseguição levou o SPI a montar uma frente de contato em 1946, desativada em 1955 (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Av%C3%A1-Canoeiro",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Avá-Canoeiro",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O ISA cita o massacre como exemplo da perseguição que motivou a expedição do SPI iniciada em 1946; o massacre é anterior ou contemporâneo a ela, sem ano exato."
+ },
+ {
   "id": "cnv-1946-1988",
   "titulo": "CNV: ao menos 8.350 indígenas mortos por ação ou omissão do Estado",
   "data_inicio": "1946",
@@ -7607,9 +8634,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 6599,
+   "min": 6594,
    "max": null,
-   "observacao": "Total do relatório: 8.350. 1751 vítima(s) de 41 caso(s) de 1946–1988 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Estimativa mínima da Comissão Nacional da Verdade (2014) para apenas 10 povos analisados; o total real é considerado muito maior. Inclui eventos que aparecem como cards separados. Composição da estimativa (nota 2, p. 254): cerca de 1.180 Tapayuna, 118 Parakanã, 72 Araweté, mais de 14 Arara, 176 Panará, 2.650 Waimiri-Atroari, 3.500 Cinta Larga, 192 Xetá, no mínimo 354 Yanomami e 85 Xavante de Marãiwatsédé. A CNV diz não ousar apresentar estimativas para os Guarani e Kaiowá mortos no MS e no PR (nota 3)."
+   "observacao": "Total do relatório: 8.350. 1756 vítima(s) de 45 caso(s) de 1946–1988 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Estimativa mínima da Comissão Nacional da Verdade (2014) para apenas 10 povos analisados; o total real é considerado muito maior. Inclui eventos que aparecem como cards separados. Composição da estimativa (nota 2, p. 254): cerca de 1.180 Tapayuna, 118 Parakanã, 72 Araweté, mais de 14 Arara, 176 Panará, 2.650 Waimiri-Atroari, 3.500 Cinta Larga, 192 Xetá, no mínimo 354 Yanomami e 85 Xavante de Marãiwatsédé. A CNV diz não ousar apresentar estimativas para os Guarani e Kaiowá mortos no MS e no PR (nota 3)."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "oficial",
@@ -7698,6 +8725,198 @@
   ],
   "nota_data": "Período dos documentos do SPI citados pela CNV (1946–1948) e da \"corrida da terra\"; a prisão de Pedro Henrique não tem data própria.",
   "data_estimada": true
+ },
+ {
+  "id": "guarani-oeste-pr-remocao-rio-das-cobras-1946",
+  "titulo": "SPI remove à força famílias guarani do oeste do Paraná em caminhões para a reserva kaingang de Rio das Cobras",
+  "data_inicio": "1946",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PR",
+   "regiao": "De Lope'i, Toledo, Santa Helena e Rio Branco para Rio das Cobras (Laranjeiras do Sul)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Guarani"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "familias",
+   "observacao": "Sem número; \"levaram tudo, as famílias que viviam na região\" (Pedro Alves, citado pelo CTI)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Para liberar as terras aos colonizadores, o SPI recolheu famílias guarani de Toledo, Santa Helena, Rio Branco e Lope'i e as levou em caminhões para Rio das Cobras, terra kaingang: \"levaram como gado\", lembra Pedro Alves. O CTI conclui que o SPI não hesitou \"em fazer uso de força física e de intimidação\" para concentrar os Guarani em reservas.",
+  "fontes": [
+   {
+    "url": "https://biblioteca.trabalhoindigenista.org.br/wp-content/uploads/2018/07/Relatório-CNV_final_.pdf",
+    "veiculo": "Centro de Trabalho Indigenista, Violações dos direitos humanos e territoriais dos Guarani no oeste do Paraná (relatório entregue à CNV, 2013), pp. 39–41",
+    "tipo": "relatorio",
+    "data": "2013-10"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O depoente Gregório Benites situa a remoção \"em 1946, por aí\" (CTI)."
+ },
+ {
+  "id": "kalapalo-gripe-roncador-xingu-1946",
+  "titulo": "Gripe mata 25 Kalapalo depois do primeiro contato com a Expedição Roncador-Xingu",
+  "data_inicio": "1946",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Alto Xingu",
+   "terra_indigena": "Parque Indígena do Xingu"
+  },
+  "povos": [
+   "Kalapalo"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 25,
+   "max": 25,
+   "unidade": "pessoas",
+   "observacao": "Noel Nutels (1968), citado por Rodrigues, Albertoni e Mendonça (2020)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1946, uma epidemia de gripe que se seguiu ao primeiro contato dos Kalapalo com a vanguarda da Expedição Roncador-Xingu matou 25 deles, segundo o sanitarista Noel Nutels.",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/sausoc/a/JN6TjVdsvWySrh9QQrkVJjS/?lang=pt",
+    "veiculo": "Douglas Rodrigues, Lavínia Albertoni e Sofia Mendonça, \"Antes sós do que mal acompanhados\", Saúde e Sociedade, v. 29, n. 3",
+    "tipo": "artigo",
+    "data": "2020"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "aikewara-cajueiro-castanheiros-1947",
+  "titulo": "Dono de barracão e castanheiros atiram nos Aikewara que tentavam contato no Cajueiro",
+  "data_inicio": "1947",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Colocação Cajueiro, perto de uma antiga aldeia Aikewara",
+   "terra_indigena": "Tuwa Apekuokawera"
+  },
+  "povos": [
+   "Aikewara (Suruí do Pará)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "\"ferimentos graves em vários membros do grupo\" (Funai); \"ferindo alguns deles\" (ISA)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1947, quando os Aikewara tentaram se aproximar de coletores de castanha num barracão no Cajueiro, o dono do barracão e seus empregados atiraram neles com espingardas, ferindo gravemente vários. O relato é de Mikwõ, registrado no relatório de identificação da Funai.",
+  "fontes": [
+   {
+    "url": "https://www.normasbrasil.com.br/norma/despacho-3-2012_73041.html",
+    "veiculo": "Funai, Despacho nº 3, de 24/01/2012 (resumo do relatório de identificação da TI Tuwa Apekuokawera, DOU)",
+    "tipo": "oficial",
+    "data": "2012-01-24"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Aikewara",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Aikewara",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 1,
+    "max": 1,
+    "unidade": "aldeias",
+    "observacao": "Com medo dos castanheiros, os Aikewara mudaram a aldeia para 8 km dali (Funai)."
+   }
+  ]
+ },
+ {
+  "id": "nambikwara-epidemias-1948",
+  "titulo": "Epidemias trazidas pelos postos do SPI, pela linha telegráfica e pelas missões reduzem os Nambikwara",
+  "data_inicio": "1948",
+  "data_fim": "1956",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Vale do Juruena e Chapada dos Parecis",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Nambikwara"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 9000,
+   "max": 9000,
+   "unidade": "reducao_populacional",
+   "observacao": "ESTIMATIVA de queda populacional, não contagem de mortes: de 10.000 para 1.000 entre 1948 e 1956 (Quadro 1 de Rodrigues, Albertoni e Mendonça, 2020, com base em Darcy Ribeiro). As fontes divergem muito: o ISA registra 2.000 a 3.000 Nambikwara em 1938 (Lévi-Strauss) e 550 em 1969 (Price), o que daria uma queda bem menor, e diz que a mortalidade nas aldeias sem contato com os postos \"não pode ser estimada\"."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "agregado",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Entre 1948 e 1956, epidemias de gripe, malária, sarampo e tuberculose reduziram os Nambikwara de 10.000 para 1.000 pessoas, segundo quadro baseado em Darcy Ribeiro; as fontes divergem, e o ISA registra números bem menores para a população antes das epidemias. \"No período que vai de 1940 a 1970 há registros de várias epidemias que atingiram os grupos Nambiquara\" (ISA); os grupos da rota da linha telegráfica foram os mais atingidos. No Posto Pyreneus de Souza, do SPI, os Sabanê foram submetidos a trabalho forçado na extração da seringa.",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/sausoc/a/JN6TjVdsvWySrh9QQrkVJjS/?lang=pt",
+    "veiculo": "Douglas Rodrigues, Lavínia Albertoni e Sofia Mendonça, \"Antes sós do que mal acompanhados\", Saúde e Sociedade, v. 29, n. 3",
+    "tipo": "artigo",
+    "data": "2020"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Nambikwara",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Nambikwara",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "\"Obtive relatos de que, nesta época, os Sabanê que habitavam no Posto foram submetidos ao trabalho forçado\" (ISA, anos 1940, Posto Pyreneus de Souza, do SPI, que virou entreposto de seringa extraída com mão de obra indígena)."
+   }
+  ]
  },
  {
   "id": "xeta-exterminio",
@@ -7798,6 +9017,92 @@
   "lideranca": null,
   "data_estimada": true,
   "nota_data": "Monte diz que a milícia foi organizada em janeiro de 1949; a imprensa de Manaus noticiou o massacre em 22/02/1949."
+ },
+ {
+  "id": "nonoai-reserva-florestal-1949",
+  "titulo": "Governo do Rio Grande do Sul cria reserva florestal dentro do Posto Indígena Nonoai e expulsa famílias kaingang",
+  "data_inicio": "1949-03-10",
+  "data_fim": "1951",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Posto Indígena Nonoai",
+   "terra_indigena": "Nonoai"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 30,
+   "max": 30,
+   "unidade": "familias",
+   "observacao": "\"cerca de 30 famílias de indígenas ficaram desabrigadas\" (relatório do encarregado do posto Francisco Vieira, 1951, citado por Rodrigues). O decreto 658/1949 declara reserva florestal \"uma área de 19.998 Ha\" \"junto ao Toldo de Nonoai\"."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O estado se comprometeu, em acordo com a Inspetoria Florestal, a construir casas para os expulsos; um ano depois não tinha cumprido (Rodrigues). O ofício da Inspetoria Florestal culpava os moradores indígenas pelo desmatamento.",
+  "resumo": "O decreto estadual 658, de 10/03/1949, declarou reserva florestal 19.998 ha junto ao Toldo de Nonoai. A partir de 1950, agrimensores entraram na área e o governo estadual exigiu a \"retirada urgente\" dos Kaingang, obrigados a deixar casas e roças. Em 1951, cerca de 30 famílias estavam desabrigadas.",
+  "fontes": [
+   {
+    "url": "https://rd.uffs.edu.br/bitstream/prefix/5219/3/RODRIGUES.pdf",
+    "veiculo": "Géssica Pinto Rodrigues, \"Proteção tutelar às avessas\", dissertação de mestrado, UFFS, pp. 93–94 (cópia em data/fontes/historico/)",
+    "tipo": "artigo",
+    "data": "2022"
+   },
+   {
+    "url": "https://documentacao.socioambiental.org/ato_normativo/UC/5004_20200822_214312.pdf",
+    "veiculo": "Decreto estadual nº 658, de 10/03/1949 (RS), cópia no acervo do ISA",
+    "tipo": "oficial",
+    "data": "1949-03-10"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "kamaiura-gripe-1950",
+  "titulo": "Gripe mata 12 Kamaiurá no Alto Xingu",
+  "data_inicio": "1950",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Alto Xingu",
+   "terra_indigena": "Parque Indígena do Xingu"
+  },
+  "povos": [
+   "Kamaiurá"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 12,
+   "max": 12,
+   "unidade": "pessoas",
+   "observacao": "Noel Nutels (1968), citado por Rodrigues, Albertoni e Mendonça (2020)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1950, depois do contato com a Expedição Roncador-Xingu, uma nova epidemia de gripe matou 12 Kamaiurá, segundo o sanitarista Noel Nutels.",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/sausoc/a/JN6TjVdsvWySrh9QQrkVJjS/?lang=pt",
+    "veiculo": "Douglas Rodrigues, Lavínia Albertoni e Sofia Mendonça, \"Antes sós do que mal acompanhados\", Saúde e Sociedade, v. 29, n. 3",
+    "tipo": "artigo",
+    "data": "2020"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "kaxarari-cativeiro-quaresma-1950",
@@ -8101,6 +9406,176 @@
   ]
  },
  {
+  "id": "costa-do-estrela-milton-correa-1952",
+  "titulo": "Milton Corrêa expulsa o núcleo kaiowá da \"Costa do Estrela\", em Bela Vista",
+  "data_inicio": "1952",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MS",
+   "regiao": "\"Costa do Estrela\", bacia do rio Estrela, então município de Bela Vista",
+   "terra_indigena": "Ñande Ru Marangatu"
+  },
+  "povos": [
+   "Kaiowá"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "Sem número: \"um nucleo de indios\" foi \"totalmente disperso\" (ofício de Agapito de Paula Boeira ao SPI, transcrito no laudo)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Denunciado ao SPI por Agapito de Paula Boeira em 09/12/1952; o mesmo ofício denuncia o assassinato de um indígena da Costa do Estrela pelo irmão de Milton Corrêa (card `nelson-akae-kaiowa-1952`). Sem responsabilização.",
+  "resumo": "Em 1952, o núcleo kaiowá da \"Costa do Estrela\" foi \"totalmente disperso\" \"por determinação do snr. Milton Corrêa, que dizendo-se dono da mencionada área, os afugentou dali, embora na realidade não seja proprietário legal\". Os Kaiowá mais velhos de Ñande Ru Marangatu apontam Milton Corrêa e Pio Silva como principais responsáveis pelo esbulho, com apoio de \"capangas\" (laudo pericial de 2009).",
+  "fontes": [
+   {
+    "url": "https://omp.ufgd.edu.br/livrosabertos/catalog/download/149/196/477?inline=1",
+    "veiculo": "Jorge Eremites de Oliveira e Levi Marques Pereira, \"Ñande Ru Marangatu: laudo antropológico e histórico\", Editora UFGD, 2009, pp. 42–43, 57–58 e 62–63 (PDF, cópia em data/fontes/historico/)",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O ofício de 09/12/1952 diz que a expulsão aconteceu \"há pouco tempo\"."
+ },
+ {
+  "id": "dede-posto-maxacali-1952",
+  "titulo": "SPI transfere o indígena Dedé do Posto Caramuru para o \"Posto Maxacali\", e ele desaparece",
+  "data_inicio": "1952",
+  "data_fim": "1953",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "BA",
+   "regiao": "Posto Indígena Caramuru, reserva Caramuru-Paraguaçu; transferido para o \"Posto Maxacali\", em Minas Gerais",
+   "terra_indigena": "Caramuru-Paraguassu"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "Desaparecido depois da transferência: \"ninguém sabe se é vivo ou morto\". O povo não é dito; a reserva Caramuru-Paraguaçu é de vários povos. O colchete \"[presídio Crenak]\" é do ISA."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Segundo o relato de Otaviano, morador de Itabuna, a Jurema Souza (2004), o indígena Dedé, do Posto Caramuru, \"foi mudado para o Posto Maxacali [presídio Crenak] e desapareceu\", em 1952 ou 1953, no período mais intenso da política de arrendamento do SPI na reserva.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Patax%C3%B3_H%C3%A3-H%C3%A3-H%C3%A3e",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Pataxó Hã-Hã-Hãe (Jurema Souza e Maria Rosário Carvalho)",
+    "tipo": "artigo",
+    "data": "2005-05"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O depoente diz que o fato \"teria ocorrido em 1952 ou 1953, na época do Inspetor Moreira, do SPI\"."
+ },
+ {
+  "id": "guajajara-sao-pedro-dos-cacetes-1952",
+  "titulo": "Povoado ilegal de São Pedro dos Cacetes ocupa a TI Cana Brava por mais de quatro décadas",
+  "data_inicio": "1952",
+  "data_fim": "1995",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "TI Cana Brava",
+   "terra_indigena": "Cana Brava"
+  },
+  "povos": [
+   "Guajajara (Tenetehara)"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Sem número de atingidos. A fonte não descreve violência física no período."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O povoado ilegal de São Pedro dos Cacetes existiu dentro da TI Cana Brava de 1952 a 1995, e os Guajajara \"tiveram que resistir quatro décadas, com apoio apenas esporádico do Governo Federal\" (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Guajajara",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Guajajara",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "kadiweu-arrendamentos-spi-1952",
+  "titulo": "SPI arrenda o território Kadiwéu a pecuaristas",
+  "data_inicio": "1952",
+  "data_fim": "1961",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MS",
+   "regiao": "Reserva Kadiwéu (então Mato Grosso)",
+   "terra_indigena": "Kadiwéu"
+  },
+  "povos": [
+   "Kadiwéu"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "\"Em 1961, já haviam sido efetivados 61 contratos individuais com arrendatários\" (ISA)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "No início dos anos 1990, eram 89 fazendas arrendadas na Terra Kadiwéu (ISA). Em 1967, o ex-funcionário do SPI Hélio Jorge Brucker disse à comissão do Relatório Figueiredo que terras indígenas \"foram repassadas a produtores rurais\" (Campo Grande News). Sem responsabilização.",
+  "resumo": "Os pecuaristas começaram a entrar no território Kadiwéu em 1952 e, desde o fim dos anos 1950, passaram a ocupá-lo \"com autorização oficial do Serviço de Proteção ao Índio\". Em 1961 já eram 61 contratos de arrendamento, que deixaram os Kadiwéu \"espremidos nas suas aldeias\" (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Kadiw%C3%A9u",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Kadiwéu (Mônica Pechincha)",
+    "tipo": "artigo",
+    "data": "1999-03"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/relatorio-do-regime-militar-ja-anunciava-conflitos-por-terra-na-regiao-de-ms",
+    "veiculo": "Campo Grande News (Ângela Kempfer)",
+    "tipo": "midia_local",
+    "data": "2013-06-16"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "nelson-akae-kaiowa-1952",
   "titulo": "Nelson (Akaẽ), Kaiowá, assassinado por Damico Damiano Corrêa na Costa do Estrela",
   "data_inicio": "1952",
@@ -8235,6 +9710,46 @@
   "lideranca": null
  },
  {
+  "id": "tapayuna-acucar-arsenico-1953",
+  "titulo": "Tripulação de barco do seringalista Benedito Bruno deixa açúcar com arsênico para os Tapayuna",
+  "data_inicio": "1953",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Córrego da Barrinha, rio Arinos",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tapayuna (Kajkwakratxi)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número de vítimas do envenenamento."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Os ataques contra os Tapayuna continuaram: a partir de 1955, peões e autoridades policiais \"responderam muitas vezes à bala\" na lancha da Colonizadora Noroeste Matogrossense; em 1964, \"ninguém sabe\" quantos indígenas morreram nos conflitos com os trabalhadores armados de uma estrada (ISA). Sem responsabilização.",
+  "resumo": "Em 1953, a tripulação de um barco do seringalista Benedito Bruno Ferreira Lemes, duas vezes prefeito de Diamantino, \"deixou açúcar com arsênico para os índios, no córrego da Barrinha\", sob a responsabilidade de Marcelo da Cruz. O envenenamento foi feito \"a mando de um seringalista de Diamantino\" (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Kajkwakratxi%20(Tapayuna)",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Tapayuna",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "taquara-juti-despejo-1953",
   "titulo": "Despejo da comunidade kaiowá de Taquara com apoio do SPI",
   "data_inicio": "1953",
@@ -8289,6 +9804,251 @@
     "observacao": "\"Pessoas amarradas e colocadas à força na carroceria do caminhão\". Mínimo lógico do plural."
    }
   ]
+ },
+ {
+  "id": "seringal-sao-luis-sarampo-1954",
+  "titulo": "Sarampo mata mais de 400 indígenas levados a trabalhar no seringal São Luís, de João Rivoredo",
+  "data_inicio": "1954",
+  "data_fim": "1955",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RO",
+   "regiao": "Seringal São Luís, rio Branco",
+   "terra_indigena": "Rio Branco"
+  },
+  "povos": [
+   "Tupari",
+   "Makurap",
+   "Djeoromitxí",
+   "Arikapu",
+   "Aruá"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 400,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "ESTIMATIVA do etnólogo Franz Caspar: \"mais de 400 índios de diversos grupos\" morreram na sede do seringal. Os Tupari ficaram \"reduzidos a apenas 66 pessoas\" (ISA). As fontes divergem quanto à data: \"início de 1954\" (verbete Djeoromitxí); Caspar encontrou os povos reduzidos ao voltar, em 1955."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O SPI atraiu os povos do rio Branco para fora de suas aldeias para trabalhar no seringal São Luís, de João Rivoredo, onde contraíram sarampo; Caspar estima que mais de 400 morreram. O ISA aponta Rivoredo como responsável pela dissolução das aldeias, por deixar os indígenas sem assistência médica e por não tomar nenhuma atitude contra as epidemias.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Makurap",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Makurap",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Tupari",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Tupari",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Djeoromitx%C3%AD",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Djeoromitxí",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "Trabalho nos seringais \"em condições servis\" (verbete Makurap); a fonte não usa o termo escravização."
+   }
+  ]
+ },
+ {
+  "id": "xi-kam-araji-massacre-wari",
+  "titulo": "Seringalistas do rio Ouro Preto mandam massacrar a aldeia Wari' de Xi' Kam Araji",
+  "data_inicio": "1954",
+  "data_fim": "1959",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Guajará-Mirim",
+   "uf": "RO",
+   "regiao": "Aldeia Xi' Kam Araji, igarapé da Gruta (We Turu), fora dos limites da TI Rio Negro-Ocaia",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Wari'"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Paletó \"perdeu toda a família em um massacre\"; uma família vale ao menos 2 pessoas. Número total desconhecido."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Em julho de 2007, o grupo técnico da Funai visitou o local com antigos moradores e \"constatou vestígios do massacre\". Sem informação sobre responsabilização.",
+  "resumo": "Entre 1954 e 1959, a aldeia Wari' de Xi' Kam Araji, no igarapé da Gruta, foi massacrada \"a mando de seringalistas locais vindos do rio Ouro Preto\", segundo os Wari' ouvidos no relatório de identificação da TI Rio Negro-Ocaia. Paletó perdeu toda a família.",
+  "fontes": [
+   {
+    "url": "https://www.normasbrasil.com.br/norma/despacho-46-2009_72425.html",
+    "veiculo": "Funai, Despacho nº 46, de 04/09/2009 (resumo do relatório de identificação da TI Rio Negro-Ocaia, DOU)",
+    "tipo": "oficial",
+    "data": "2009-09-04"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O relatório de identificação da Funai situa o massacre \"entre 1954 e 1959\"."
+ },
+ {
+  "id": "xingu-sarampo-1954",
+  "titulo": "Sarampo mata 114 indígenas do Alto Xingu em um mês",
+  "data_inicio": "1954",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Sul da região do Xingu (futuro Parque Indígena do Xingu)",
+   "terra_indigena": "Parque Indígena do Xingu"
+  },
+  "povos": [
+   "Povos do Alto Xingu"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 114,
+   "max": 114,
+   "unidade": "pessoas",
+   "observacao": "\"uma epidemia de sarampo que atingiu 654 pessoas causou 114 mortes\" (Rodrigues, Albertoni e Mendonça, citando Costa, 1987, e Nutels, 1968); \"matou 114 dos 640 indígenas que viviam no sul da região do Xingu, em apenas um mês\" (Pesquisa FAPESP). As fontes divergem quanto à população atingida (640, 650 ou 654)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1954, uma epidemia de sarampo matou 114 indígenas do sul do Xingu em cerca de um mês, mesmo com os cuidados médicos disponíveis. A epidemia levou à criação do programa de saúde da Escola Paulista de Medicina no Xingu.",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/sausoc/a/JN6TjVdsvWySrh9QQrkVJjS/?lang=pt",
+    "veiculo": "Douglas Rodrigues, Lavínia Albertoni e Sofia Mendonça, \"Antes sós do que mal acompanhados\", Saúde e Sociedade, v. 29, n. 3",
+    "tipo": "artigo",
+    "data": "2020"
+   },
+   {
+    "url": "https://revistapesquisa.fapesp.br/projeto-xingu-busca-novas-parceiras-para-ampliar-alcance/",
+    "veiculo": "Revista Pesquisa FAPESP (Ricardo Balthazar)",
+    "tipo": "noticia",
+    "data": "2024-11"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "pripra-posto-duque-de-caxias-1954",
+  "titulo": "Kaingang Priprá é assassinado perto da casa do chefe do posto do SPI Eduardo Hoerhann, depois de denunciar o posto",
+  "data_inicio": "1954-08-24",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "SC",
+   "regiao": "Posto Indígena Duque de Caxias, alto vale do Itajaí",
+   "terra_indigena": "Ibirama-Laklãnõ"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "As fontes divergem quanto ao nome: \"Lilí Priprá\", Kaingang, morto em 24/08/1954 (Bartel, citando Sílvio Coelho dos Santos, 1987); \"Brasílio Priprá\", morto em 1954 (O Globo, que diz que a atual liderança Xokleng Brasílio Priprá, nascida três anos depois, recebeu o nome em homenagem ao morto). O projeto trata como o mesmo assassinato porque as fontes coincidem no ano, no posto, na denúncia contra Hoerhann e no afastamento ou prisão dele, e o Correio Braziliense registra uma só morte (\"um indígena Kaingang\"); nenhuma fonte diz se \"Lilí\" é apelido de Brasílio."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O crime \"apontava para Eduardo Hoerhann que foi afastado do SPI, sendo inocentado anos depois\" (Bartel). Segundo O Globo, Priprá foi morto \"por capangas de Hoerhann, que chegou a ficar preso depois daquele crime\"; o Correio Braziliense diz que Hoerhann foi \"preso, acusado de matar um indígena Kaingang\".",
+  "resumo": "Em 1954, o Kaingang Priprá, levado para ajudar no Posto Indígena Duque de Caxias, foi assassinado perto da casa do chefe do posto, Eduardo Hoerhann, depois de denunciar irregularidades. As fontes divergem quanto ao nome: Lilí Priprá (Bartel) ou Brasílio Priprá (O Globo). Segundo O Globo, ele tinha ido ao Rio denunciar invasões de terras e crueldades de Hoerhann e foi morto por capangas do chefe do posto ao voltar.",
+  "fontes": [
+   {
+    "url": "https://anpuh.org.br/uploads/anais-simposios/pdf/2024-07/1722423600_210627f50ff4e5ad05a6e71062d25589.pdf",
+    "veiculo": "Carlos Eduardo Bartel, anais do Simpósio Nacional da ANPUH, 2024, p. 9",
+    "tipo": "artigo",
+    "data": "2024"
+   },
+   {
+    "url": "https://agorarn.com.br/ultimas/o-povo-dizimado-por-pistoleiros-que-esta-no-centro-de-julgamento-historico-no-stf/",
+    "veiculo": "O Globo, republicado pelo Agora RN",
+    "tipo": "noticia",
+    "data": "2021-09-15"
+   },
+   {
+    "url": "https://www.correiobraziliense.com.br/brasil/2023/09/amp/5127576-xokleng-quem-e-o-povo-alvo-de-violencias-e-contato-forcado-ha-109-anos.html",
+    "veiculo": "Correio Braziliense (Aline Gouveia)",
+    "tipo": "noticia",
+    "data": "2023-09-22"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "kawaiwete-seringais-1955",
+  "titulo": "Seringais e ocupação das terras reduzem os Kawaiwete a um terço",
+  "data_inicio": "1955",
+  "data_fim": "1965",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Rios dos Peixes, Arinos e Teles Pires",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Kawaiwete (Kaiabi)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "reducao_populacional",
+   "observacao": "Sem número absoluto: \"Apenas na década que vai de 1955 a 1965, segundo informações de Georg Grünberg, a população kawaiwete foi reduzida a um terço\"; em 30 ou 40 anos, o povo perdeu \"aproximadamente 60 a 70% de sua população\" (ISA)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "agregado",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "\"A violência na ocupação das terras kawaiwete\", a falta de assistência e as doenças reduziram os Kawaiwete a um terço entre 1955 e 1965. Os que foram trabalhar nos seringais \"eram explorados cruelmente\" (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Kawaiwete_(Kaiabi)",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Kawaiwete (Kaiabi) (Klinton V. Senra)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "antonio-cascorado-1956",
@@ -8447,6 +10207,55 @@
   ]
  },
  {
+  "id": "aikewara-sororozinho-1957",
+  "titulo": "Castanheiros recebem a bala os Aikewara no Sororozinho e matam um homem",
+  "data_inicio": "1957-10",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Margens do Sororozinho, perto do lugar chamado Fortaleza",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Aikewara (Suruí do Pará)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "\"um índio morreu e três outros ficaram feridos\" (ISA)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em outubro de 1957, animados pelos contatos com o missionário dominicano, os Aikewara tentaram se aproximar de castanheiros nas margens do Sororozinho e \"foram repelidos a bala\": um morreu e três ficaram feridos.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Aikewara",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Aikewara",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 3,
+    "max": 3,
+    "unidade": "pessoas",
+    "observacao": "Três feridos."
+   }
+  ]
+ },
+ {
   "id": "cinta-larga-chacina-juina-1958",
   "titulo": "Chacina de Cinta Larga nas cabeceiras do Juína",
   "data_inicio": "1958",
@@ -8595,6 +10404,48 @@
   "data_estimada": true
  },
  {
+  "id": "matses-expedicao-militares-1958",
+  "titulo": "Expedição de 59 militares e 3 civis ataca três malocas Matsés no vale do Javari",
+  "data_inicio": "1958",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Entre os igarapés Flecheira e Santana e no rio Negro, afluente do Curuçá, vale do Javari",
+   "terra_indigena": "Vale do Javari"
+  },
+  "povos": [
+   "Matsés"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 3,
+   "max": 3,
+   "unidade": "aldeias",
+   "observacao": "\"3 civis e 59 militares, encontraram e derrotaram 3 malocas indígenas\" (Coutinho Jr., 1993, citado pelo ISA). Número de mortos não informado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Em 1963, o comandante do Grupamento de Elementos de Fronteira, em Manaus, organizou outra \"expedição punitiva do exército brasileiro contra os 'Mayoruna'\" (ISA). Sem informação sobre responsabilização.",
+  "resumo": "Em 1958, depois de um ataque a madeireiros no igarapé Sacudido atribuído aos Matsés, uma expedição de 59 militares e 3 civis \"derrotou\" três malocas no vale do Javari. Segundo o ISA, documentos do período comprovam a participação dos exércitos brasileiro e peruano em \"correrias punitivas\" contra os Matsés.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Mats%C3%A9s",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Matsés (Beatriz Matos)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A expedição se seguiu ao ataque atribuído aos Matsés em 31/08/1958; a data dela não é dada. Só o ano é certo."
+ },
+ {
   "id": "more-leigue-castedo-1958",
   "titulo": "SPI entrega os Moré ao boliviano Luiz Leigue Castedo, acusado de escravizá-los e matar \"diversos\"",
   "data_inicio": "1958",
@@ -8644,6 +10495,52 @@
    }
   ],
   "nota_data": "A entrega ocorreu \"no fim de 1958\"; o documento do SPI é de meados de 1959."
+ },
+ {
+  "id": "jarudori-bororo-distrito-1958",
+  "titulo": "Mato Grosso reduz a terra Bororo de Jarudori, e Poxoréu cria um distrito por cima dela",
+  "data_inicio": "1958-12",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Poxoréu",
+   "uf": "MT",
+   "regiao": "Jarudori",
+   "terra_indigena": "Jarudori"
+  },
+  "povos": [
+   "Boe (Bororo)"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "A área reconhecida por Rondon, de 100 mil hectares, foi reduzida a 6 mil ha por decreto estadual e registrada em 1958 com 4.706 ha; o Distrito de Paz de Jarudóri, de 142,8 mil ha, se sobrepôs \"completamente ao território indígena\" (IHU). As fontes divergem quanto às datas: reserva criada em 1945 (Cimi) ou demarcada em 1950 (IHU)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Em 2015, uma decisão da Justiça Federal determinou a desintrusão parcial da terra, com a saída de três não indígenas, numa ação civil pública do MPF (IHU). Desfecho não verificado.",
+  "resumo": "A terra Bororo de Jarudori, reconhecida por Rondon com 100 mil hectares, foi reduzida pelo governo de Mato Grosso e registrada com 4.706 ha em 1958. Oito meses depois, em dezembro de 1958, a Lei Municipal nº 1.191 de Poxoréu criou o Distrito de Paz de Jarudóri sobre todo o território e passou a conceder terras a não indígenas. Invasões, violência e epidemias levaram muitas famílias Bororo a sair (Cimi).",
+  "fontes": [
+   {
+    "url": "https://ihu.unisinos.br/169-noticias/noticias-2015/550010-mpfmt-vai-investigar-possivel-tentativa-de-envenenamento-de-criancas-indigenas",
+    "veiculo": "IHU, a partir do EcoDebate",
+    "tipo": "noticia",
+    "data": "2015-12-10"
+   },
+   {
+    "url": "https://cimi.org.br/2006/06/24972/",
+    "veiculo": "Cimi, Newsletter 719",
+    "tipo": "indigenista",
+    "data": "2006-06-20"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "kaingang-rs-reducao-terras-1959",
@@ -8735,6 +10632,86 @@
   ],
   "nota_data": "O depoente diz \"Até 1959, a gente ficou em Sanga-Funda\"; a morte foi nesse período, sem ano exato.",
   "data_estimada": true
+ },
+ {
+  "id": "xikrin-bacaja-epidemias-1959",
+  "titulo": "Epidemias depois do contato do SPI causam \"grande mortandade\" entre os Xikrin do Bacajá",
+  "data_inicio": "1959-11-13",
+  "data_fim": "1965",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Rio Bacajá, perto da foz do igarapé Golosa",
+   "terra_indigena": "Trincheira Bacajá"
+  },
+  "povos": [
+   "Xikrin (Mebêngôkre)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número: \"Não existem dados populacionais confiáveis para esta época. Sabe-se, entretanto, que houve uma grande mortandade\"; \"Gripe, bronco-pneumonia e outras doenças\" (ISA)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Depois do contato feito pelos sertanistas do SPI em 13/11/1959, os Xikrin do Bacajá foram \"vitimados por epidemias que ocasionaram muitas mortes\" e voltaram para as matas. Em 1961, outra frente do SPI os contatou; em 1965, foram transferidos para o local da atual aldeia (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Xikrin_Mebeng%C3%B4kre",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Xikrin (Mebêngôkre)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "aikewara-gripe-variola-1960",
+  "titulo": "Gripe e varíola matam a maior parte dos Aikewara depois do contato",
+  "data_inicio": "1960",
+  "data_fim": "1962",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Área Aikewara",
+   "terra_indigena": "Sororó"
+  },
+  "povos": [
+   "Aikewara (Suruí do Pará)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 92,
+   "max": 92,
+   "unidade": "pessoas",
+   "observacao": "ESTIMATIVA (cálculo do projeto): a gripe de 1960 \"matou dois terços da população, reduzindo-a de 126 para 40 pessoas\" (86), e a varíola \"matou mais seis pessoas\" (ISA). O verbete diverge sobre o ano da varíola (1961 ou 1962)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1960, ano do contato definitivo dos Aikewara com os não indígenas, uma epidemia de gripe matou dois terços do povo, entre eles o velho chefe Mussenai; em seguida, a varíola matou mais seis. Um regional aproveitou a desorganização do grupo para impor-lhe roupas, casas e cabelo à moda dos brasileiros e transformá-lo em caçadores de peles (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Aikewara",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Aikewara",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Mussenai, \"velho chefe\" dos Aikewara, morreu na epidemia de gripe em abril de 1960 (ISA)."
  },
  {
   "id": "ilha-do-bananal-invasao-gado",
