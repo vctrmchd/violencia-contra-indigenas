@@ -20273,7 +20273,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "Cinco fazendeiros mandados a júri popular em 2023.",
+  "situacao": "Cinco fazendeiros mandados a júri popular em 2023. Em maio de 2024, o recurso deles contra o júri estava pendente, e a Justiça rejeitou a denúncia contra outros 14 fazendeiros; o MPF disse que recorreria.",
   "resumo": "Fazendeiros e homens armados atacaram uma retomada Guarani-Kaiowá na Fazenda Yvu. O agente de saúde indígena Clodiodi Aquileu Rodrigues de Souza foi morto. Em 2023, cinco fazendeiros foram mandados a júri popular.",
   "imagem": null,
   "fontes": [
@@ -20294,6 +20294,12 @@
     "veiculo": "IHU Unisinos",
     "tipo": "noticia",
     "data": "2017-06-16"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/juiz-rejeita-denuncia-contra-14-fazendeiros-acusados-do-massacre-de-caarapo",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2024-05-23"
    }
   ],
   "status": "aprovado",
@@ -21455,6 +21461,62 @@
   "lideranca": "guardião do território"
  },
  {
+  "id": "carreteiro-milicia-arrendamento-2020",
+  "titulo": "Grupos armados expulsam Kaingang contrários ao arrendamento da TI Carreteiro",
+  "data_inicio": "2020-06",
+  "data_fim": "2020-09",
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Água Santa",
+   "uf": "RS",
+   "regiao": null,
+   "terra_indigena": "TI Carreteiro"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Mínimo lógico do plural: as ações penais citam lesões corporais, ameaças e tentativas de homicídio, sem número de vítimas."
+  },
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 2,
+    "max": null,
+    "unidade": "estruturas",
+    "observacao": "Mínimo lógico: \"algumas casas\" destruídas. Famílias expulsas, sem número nas fontes."
+   }
+  ],
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "violencia_interna": true,
+  "situacao": "A Operação Carreteiro (setembro de 2020 e julho de 2021) identificou os grupos. Em 08/12/2025, a 3ª Vara Federal de Passo Fundo condenou 12 pessoas (Lex); o MPF destaca oito condenados por milícia privada, a penas de 6 anos e 3 meses a 7 anos e 3 meses. O MPF havia denunciado 21.",
+  "resumo": "Entre junho e setembro de 2020, grupos armados disputaram o controle do dinheiro do arrendamento ilegal da terra para o plantio de soja por não indígenas. Quem discordava do arrendamento foi expulso, e casas foram destruídas, segundo a Justiça Federal.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-rs/noticias/mpf-obtem-condenacao-de-grupos-armados-por-milicia-privada-em-terra-indigena-no-rs",
+    "veiculo": "MPF-RS",
+    "tipo": "oficial",
+    "data": "2025-12-15"
+   },
+   {
+    "url": "https://www.lex.com.br/justica-federal-condena-12-pessoas-por-organizacao-de-milicia-privada-na-terra-indigena-carreteiro/",
+    "veiculo": "Lex Editora",
+    "tipo": "noticia",
+    "data": "2025-12-15"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "massacre-rio-abacaxis-2020",
   "titulo": "Massacre do Rio Abacaxis",
   "data_inicio": "2020-08",
@@ -21478,7 +21540,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "A PF indiciou 13 pessoas; em 2023, o ex-secretário de Segurança e o ex-comandante da PM do Amazonas foram indiciados como mandantes. Em maio de 2025, a Justiça Federal tornou réus 11 PMs denunciados pelo MPF (a HRW fala em 13 denunciados) por homicídio qualificado, ocultação de cadáver, sequestro, tortura e fraude processual. Os Maraguá levaram o caso ao Conselho de Direitos Humanos da ONU. Segundo a HRW (ago/2026), o processo está suspenso desde setembro de 2025 por conflito de competência e ninguém foi responsabilizado. Em outubro de 2026, o caso foi levado à CIDH; segundo o Cimi, quatro ações penais seguem paradas no TRF-1. Em setembro de 2026, a Justiça Federal fixou indenizações por dano moral, entre elas R$ 500 mil à mãe dos jovens Munduruku Josimar Moraes Lopes e Josivan Moraes Lopes; cabe recurso.",
+  "situacao": "A PF indiciou 13 pessoas; em 2023, o ex-secretário de Segurança e o ex-comandante da PM do Amazonas foram indiciados como mandantes. Em maio de 2025, a Justiça Federal tornou réus 11 PMs denunciados pelo MPF (a HRW fala em 13 denunciados) por homicídio qualificado, ocultação de cadáver, sequestro, tortura e fraude processual. Os Maraguá levaram o caso ao Conselho de Direitos Humanos da ONU. Segundo a HRW (ago/2026), as ações penais foram suspensas em maio de 2025 por conflito de competência, suspensão mantida em setembro de 2025, e ninguém foi responsabilizado. Em outubro de 2026, o caso foi levado à CIDH; segundo o Cimi, quatro ações penais seguem paradas no TRF-1. Em setembro de 2026, a Justiça Federal fixou indenizações por dano moral, entre elas R$ 500 mil à mãe dos jovens Munduruku Josimar Moraes Lopes e Josivan Moraes Lopes; cabe recurso.",
   "resumo": "Uma operação da Polícia Militar do Amazonas, apresentada como combate ao tráfico, deixou mortos, desaparecidos e denúncias de tortura entre comunidades indígenas e ribeirinhas. Um tribunal federal suspendeu a operação.",
   "fontes": [
    {
@@ -21678,9 +21740,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 196,
-   "max": 196,
-   "observacao": "Total do relatório: 203. 7 vítima(s) de 6 caso(s) de 2021 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Valor da série recalculada; a edição original pode trazer número diferente."
+   "min": 195,
+   "max": 195,
+   "observacao": "Total do relatório: 203. 8 vítima(s) de 7 caso(s) de 2021 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Valor da série recalculada; a edição original pode trazer número diferente."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -21752,7 +21814,7 @@
     "MA": 10,
     "MG": 1,
     "MS": 35,
-    "MT": 3,
+    "MT": 2,
     "PA": 7,
     "PB": 2,
     "PE": 4,
@@ -21904,6 +21966,47 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "severino-tsaridu-xavante-2021",
+  "titulo": "Cacique Severino Tsaridu Xavante é morto na TI Areões, em disputa ligada à venda de madeira",
+  "data_inicio": "2021-03-10",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Nova Nazaré",
+   "uf": "MT",
+   "regiao": null,
+   "terra_indigena": "TI Areões — aldeia Feliz Natal"
+  },
+  "povos": [
+   "Xavante"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Atacado à noite, depois de o carro em que estava quebrar na estrada da aldeia Dois Galhos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "violencia_interna": true,
+  "situacao": "O MPF denunciou quatro pessoas por homicídio qualificado; elas respondem em liberdade. Em 29/12/2026, a Justiça Federal de Barra do Garças determinou perícia antropológica, com até 120 dias para o laudo, e retirou o sigilo do processo. A audiência de 11/11/2026 foi cancelada.",
+  "resumo": "Segundo a denúncia do MPF, o cacique foi morto a golpes de borduna. As investigações ligam o crime a divergências sobre a comercialização de madeira do território.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.semana7.com.br/justica/justica-federal-de-barra-do-garcas-determina-pericia-em-caso-de-cacique-xavante-morto-em-2021/85501",
+    "veiculo": "Semana 7",
+    "tipo": "midia_local",
+    "data": "2026-12-29"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "cacique da aldeia Feliz Natal"
  },
  {
   "id": "tremembe-oca-2021",
@@ -22296,7 +22399,7 @@
  },
  {
   "id": "jovem-kaingang-guarita-2021",
-  "titulo": "Adolescente Kaingang de 14 anos assassinada perto da TI Guarita",
+  "titulo": "Adolescente Kaingang assassinada perto da TI Guarita",
   "data_inicio": "2021-08",
   "data_fim": null,
   "precisao_data": "mes",
@@ -22313,12 +22416,12 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Encontrada nua, com sinais de violência."
+   "observacao": "Menor de idade. Encontrada nua, com sinais de violência."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "O caso foi a júri popular como feminicídio.",
+  "situacao": "Em fevereiro de 2025, o Tribunal do Júri de Coronel Bicaco condenou um homem a 36 anos e 6 meses de prisão, em regime fechado, por estupro e homicídio qualificado (feminicídio). Cabia recurso.",
   "lideranca": null,
   "resumo": "A morte da adolescente gerou revolta e medo no território indígena.",
   "imagem": null,
@@ -22334,10 +22437,65 @@
     "veiculo": "CUT-RS",
     "tipo": "noticia",
     "data": "2021-08"
+   },
+   {
+    "url": "https://jornaldebrasilia.com.br/noticias/brasil/homem-e-condenado-a-36-anos-de-prisao-por-estupro-e-morte-de-jovem-indigena-no-rs/",
+    "veiculo": "Jornal de Brasília",
+    "tipo": "noticia",
+    "data": "2025-02-17"
    }
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "kuaray-oua-tenonde-pora-2021",
+  "titulo": "Homens armados ameaçam famílias Guarani e incendeiam casas na TI Tenondé Porã, em São Paulo",
+  "data_inicio": "2021-08",
+  "data_fim": "2021-12",
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "São Paulo",
+   "uf": "SP",
+   "regiao": null,
+   "terra_indigena": "TI Tenondé Porã — aldeia Kuaray Oua"
+  },
+  "povos": [
+   "Guarani"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 5,
+   "max": null,
+   "unidade": "familias",
+   "observacao": "Cinco famílias da aldeia ameaçadas. Os tiros relatados foram para o alto, sem feridos."
+  },
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 2,
+    "max": 2,
+    "unidade": "estruturas",
+    "observacao": "Duas casas incendiadas e destruídas entre novembro e dezembro de 2021."
+   }
+  ],
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "A Polícia Federal abriu inquérito em 13/12/2021, e o MPF acompanhava o caso. Sem informação sobre o desfecho nas fontes consultadas.",
+  "resumo": "Cerca de cinco homens não indígenas, que diziam ser donos da área, rondaram a aldeia a partir de agosto de 2021 e voltaram armados em novembro e dezembro. Em 13/12, fizeram ao menos seis disparos. Em 18/12, voltaram com policiais militares e drones e ameaçaram de morte as lideranças Jera Gabriel e Tiago Karai.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://outraspalavras.net/outrasmidias/sp-territorio-guarani-sob-ataque/",
+    "veiculo": "Outras Palavras / Ponte Jornalismo",
+    "tipo": "noticia",
+    "data": "2021-12-22"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "lideranças da aldeia e da Comissão Guarani Yvyrupa"
  },
  {
   "id": "lourenco-karaja-santa-isabel-2021",
@@ -22908,6 +23066,58 @@
   }
  },
  {
+  "id": "timi-vilhalva-limao-verde-2022",
+  "titulo": "Timi Vilhalva, jovem LGBTI+, é morto perto da Reserva Limão Verde; comunidade denuncia crime de ódio",
+  "data_inicio": "2022-01",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Amambai",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "Reserva Indígena Limão Verde"
+  },
+  "povos": [
+   "Guarani-Kaiowá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Segundo a comunidade, foi golpeado na nuca e deixado na mesma estrada em que Cleijomar Vasques foi encontrado meses depois. A Amazônia Real diz que há poucas informações sobre a morte. O relatório do Ministério dos Direitos Humanos cita, sem nome, um jovem morto em janeiro de 2022 perto da aldeia Limão Verde, com perfurações e um golpe na cabeça, caso registrado como acidente; a ligação com Timi é inferência do projeto, pelo mês e pelo local."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Uma liderança diz que a polícia nunca deu resposta sobre o caso. Sem informação sobre inquérito nas fontes consultadas.",
+  "resumo": "A Apib inclui a morte de Timi Vilhalva, em janeiro de 2022, numa série de crimes de ódio contra jovens indígenas LGBTI+ na mesma localidade.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://apiboficial.org/2022/11/25/jovem-indigena-lgbti-da-etnia-guarani-kaiowa-e-assassinado-com-golpes-nas-cabeca/",
+    "veiculo": "Apib",
+    "tipo": "midia_indigena",
+    "data": "2022-11-25"
+   },
+   {
+    "url": "https://ihu.unisinos.br/categorias/624515-indigenas-lgbtqia-sao-assassinados-no-mato-grosso-do-sul",
+    "veiculo": "IHU / Amazônia Real",
+    "tipo": "noticia",
+    "data": "2022-11-30"
+   },
+   {
+    "url": "https://lgbtqia.mdh.gov.br/wp-content/uploads/2026/12/Relatorio-Guarani-Kaiowa-Bem-Viver-3.pdf",
+    "veiculo": "Ministério dos Direitos Humanos e da Cidadania — relatório do Programa Bem Viver+",
+    "tipo": "relatorio",
+    "data": "2026-12"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "jose-ribamar-kaxinawa-feijo-2022",
   "titulo": "José Ribamar Kaxinawá sequestrado, torturado e assassinado em Feijó",
   "data_inicio": "2022-01-07",
@@ -23237,6 +23447,58 @@
   "nota_data": "O relatório informa o mês (julho); o ano foi inferido pela sequência de mortes ligadas ao massacre de Guapo'y (2022)."
  },
  {
+  "id": "gabriel-rodrigues-limao-verde-2022",
+  "titulo": "Gabriel Rodrigues, jovem LGBTI+, é morto perto da Reserva Limão Verde; comunidade denuncia crime de ódio",
+  "data_inicio": "2022-08",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Amambai",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "Reserva Indígena Limão Verde"
+  },
+  "povos": [
+   "Guarani-Kaiowá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Segundo a comunidade, foi golpeado na nuca e deixado na mesma estrada em que Cleijomar Vasques foi encontrado meses depois. A Amazônia Real diz que há poucas informações sobre a morte. O relatório do Ministério dos Direitos Humanos cita, sem nome, um jovem assassinado em setembro de 2022 e deixado na MS-156, caso registrado como acidente; a ligação com Gabriel é inferência do projeto, e o mês diverge (agosto, segundo a Amazônia Real)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Uma liderança diz que a polícia nunca deu resposta sobre o caso. Sem informação sobre inquérito nas fontes consultadas.",
+  "resumo": "A Apib inclui a morte de Gabriel Rodrigues, em agosto de 2022, numa série de crimes de ódio contra jovens indígenas LGBTI+ na mesma localidade.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://apiboficial.org/2022/11/25/jovem-indigena-lgbti-da-etnia-guarani-kaiowa-e-assassinado-com-golpes-nas-cabeca/",
+    "veiculo": "Apib",
+    "tipo": "midia_indigena",
+    "data": "2022-11-25"
+   },
+   {
+    "url": "https://ihu.unisinos.br/categorias/624515-indigenas-lgbtqia-sao-assassinados-no-mato-grosso-do-sul",
+    "veiculo": "IHU / Amazônia Real",
+    "tipo": "noticia",
+    "data": "2022-11-30"
+   },
+   {
+    "url": "https://lgbtqia.mdh.gov.br/wp-content/uploads/2026/12/Relatorio-Guarani-Kaiowa-Bem-Viver-3.pdf",
+    "veiculo": "Ministério dos Direitos Humanos e da Cidadania — relatório do Programa Bem Viver+",
+    "tipo": "relatorio",
+    "data": "2026-12"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "gaviao-hoprore-2022",
   "titulo": "Incêndio destrói aldeia Gavião Hõprore",
   "data_inicio": "2022-09",
@@ -23391,12 +23653,12 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Um jovem de 16 anos foi baleado no braço."
+   "observacao": "Um jovem de 16 anos foi baleado no braço. Segundo o MPF, 12 homens armados fizeram mais de 100 disparos, e houve tentativa de homicídio contra outros 13 indígenas."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "Relatório citado pelo Brasil de Fato informa a prisão de quatro PMs acusados; informação de fonte única. O dono da fazenda pediu reintegração de posse no dia seguinte ao crime.",
+  "situacao": "Relatório citado pelo Brasil de Fato informa a prisão de quatro PMs acusados; informação de fonte única. O dono da fazenda pediu reintegração de posse no dia seguinte ao crime. Em decisão divulgada em 18/12/2026, a Justiça Federal condenou o Estado da Bahia a pagar R$ 3,6 milhões de indenização, em ação do MPF e da DPU, por omissão diante da atuação de policiais militares como segurança privada de fazendeiros.",
   "resumo": "Gustavo Silva da Conceição foi morto com um tiro de fuzil na nuca durante ataque armado de madrugada à retomada da fazenda Therezinha. Os Pataxó denunciam a ação de milícia anti-indígena.",
   "imagem": null,
   "fontes": [
@@ -23411,6 +23673,12 @@
     "veiculo": "Brasil de Fato",
     "tipo": "noticia",
     "data": "2022-09-05"
+   },
+   {
+    "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ba/noticias/justica-condena-bahia-a-r-3-6-mi-por-morte-de-jovem-pataxo-e-omissao-diante-de-historico-de-violencias-no-extremo-sul",
+    "veiculo": "MPF-BA",
+    "tipo": "oficial",
+    "data": "2026-12-18"
    }
   ],
   "status": "aprovado",
@@ -23737,6 +24005,64 @@
   "origem": "manual"
  },
  {
+  "id": "cleijomar-vasques-limao-verde-2022",
+  "titulo": "Cleijomar Rodrigues Vasques, liderança jovem LGBTI+, é morto em Amambai; Apib denuncia crime de ódio",
+  "data_inicio": "2022-11-12",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Amambai",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "Reserva Indígena Limão Verde"
+  },
+  "povos": [
+   "Guarani-Kaiowá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Tinha 16 anos. A comunidade, a Apib e a Aty Guasu denunciam golpes na cabeça e abandono do corpo na MS-156 para simular acidente; a Polícia Civil disse que o laudo aponta atropelamento."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "O delegado de Amambai conduzia inquérito em novembro de 2022, e a Polícia Civil dizia não haver indicador de crime de ódio. Sem informação sobre o desfecho. Em dezembro de 2026, relatório do Ministério dos Direitos Humanos tratou a morte como assassinato, registrado oficialmente como acidente, com \"fortes indícios de encobrimento\".",
+  "resumo": "Cleijomar atuava na luta pela retomada das terras de seu povo. A Apib liga a morte às de Timi Vilhalva e Gabriel Rodrigues, jovens LGBTI+ mortos no mesmo ano, na mesma localidade.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://apiboficial.org/2022/11/25/jovem-indigena-lgbti-da-etnia-guarani-kaiowa-e-assassinado-com-golpes-nas-cabeca/",
+    "veiculo": "Apib",
+    "tipo": "midia_indigena",
+    "data": "2022-11-25"
+   },
+   {
+    "url": "https://ihu.unisinos.br/categorias/624515-indigenas-lgbtqia-sao-assassinados-no-mato-grosso-do-sul",
+    "veiculo": "IHU / Amazônia Real",
+    "tipo": "noticia",
+    "data": "2022-11-30"
+   },
+   {
+    "url": "https://sul21.com.br/?p=187260",
+    "veiculo": "Sul21 / Via Campesina",
+    "tipo": "noticia",
+    "data": "2022-11-24"
+   },
+   {
+    "url": "https://lgbtqia.mdh.gov.br/wp-content/uploads/2026/12/Relatorio-Guarani-Kaiowa-Bem-Viver-3.pdf",
+    "veiculo": "Ministério dos Direitos Humanos e da Cidadania — relatório do Programa Bem Viver+",
+    "tipo": "relatorio",
+    "data": "2026-12"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "liderança da juventude Guarani-Kaiowá"
+ },
+ {
   "id": "cimi-agressoes-2023",
   "titulo": "Tentativas de assassinato e lesões corporais contra indígenas em 2023 (Cimi)",
   "data_inicio": "2023",
@@ -23753,9 +24079,9 @@
   ],
   "tipo": "agressao_fisica",
   "vitimas": {
-   "min": 42,
-   "max": 42,
-   "observacao": "Total do relatório: 53. 11 caso(s) de 11 caso(s) de 2023 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 35 tentativas de assassinato e 18 lesões corporais dolosas (Correio Braziliense).",
+   "min": 40,
+   "max": 40,
+   "observacao": "Total do relatório: 53. 13 caso(s) de 13 caso(s) de 2023 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 35 tentativas de assassinato e 18 lesões corporais dolosas (Correio Braziliense).",
    "unidade": "casos"
   },
   "natureza_contagem": "documentada",
@@ -23811,9 +24137,9 @@
     "AM": 2,
     "AP": 0,
     "BA": 4,
-    "MA": 3,
+    "MA": 2,
     "MG": 1,
-    "MS": 20,
+    "MS": 19,
     "MT": 2,
     "PA": 1,
     "PR": 1,
@@ -23839,9 +24165,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 194,
-   "max": 194,
-   "observacao": "Total do relatório: 208. 14 vítima(s) de 13 caso(s) de 2023 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). \"Ao menos 208\" segundo o relatório."
+   "min": 193,
+   "max": 193,
+   "observacao": "Total do relatório: 208. 15 vítima(s) de 14 caso(s) de 2023 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). \"Ao menos 208\" segundo o relatório."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -23909,7 +24235,7 @@
     "ES": 3,
     "MA": 9,
     "MG": 1,
-    "MS": 43,
+    "MS": 42,
     "MT": 3,
     "PA": 3,
     "PB": 6,
@@ -24611,6 +24937,55 @@
   "lideranca": "liderança"
  },
  {
+  "id": "grajau-mulher-trans-violencia-2023",
+  "titulo": "Homem espanca e violenta mulher trans indígena depois de festa do Dia dos Povos Indígenas em Grajaú",
+  "data_inicio": "2023-04-20",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "data_estimada": true,
+  "nota_data": "A festa foi em 19/04/2023, e as agressões foram vistas na manhã seguinte (O Imparcial); o TDoR cita 19/04.",
+  "local": {
+   "municipio": "Grajaú",
+   "uf": "MA",
+   "regiao": null,
+   "terra_indigena": "TI Morro Branco — aldeia Formigueiro"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Tinha 21 anos; internada em Imperatriz, com lesões no rosto. O povo não consta das fontes."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "violencia_interna": true,
+  "situacao": "A Polícia Civil prendeu o suspeito em 26/04/2023, numa aldeia de Arame, onde ele se escondia. O Imparcial informou que ele responderia por tentativa de homicídio e transfobia e que o estupro ainda seria esclarecido no inquérito. Sem informação sobre o julgamento.",
+  "resumo": "Moradores ouviram gritos e viram as agressões na manhã seguinte à festa. A vítima foi encontrada desacordada.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://oimparcial.com.br/noticias/2023/04/suspeito-e-preso-por-tentar-matar-e-estuprar-indigena-transexual-no-maranhao/",
+    "veiculo": "O Imparcial",
+    "tipo": "midia_local",
+    "data": "2023-04-27"
+   },
+   {
+    "url": "https://www.tdor2.translivesmatter.info/reports/2025/04/07/shakira-pereira-guajajara_grajau-maranhao-brazil_44496c43",
+    "veiculo": "Trans Lives Matter — TDoR",
+    "tipo": "relatorio",
+    "data": "2026-04-03"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "uxiu-yanomami-2023",
   "titulo": "Ataque garimpeiro mata agente de saúde Yanomami em Uxiu",
   "data_inicio": "2023-04-29",
@@ -25220,6 +25595,62 @@
   ]
  },
  {
+  "id": "adolescente-dourados-feminicidio-2023",
+  "titulo": "Homem estupra, tortura e mata adolescente indígena em Dourados",
+  "data_inicio": "2023-12",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Dourados",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Vítima adolescente. As fontes não dizem o povo."
+  },
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 1,
+    "max": 1,
+    "unidade": "pessoas",
+    "observacao": "Estupro e tortura, reconhecidos pelo júri."
+   }
+  ],
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Lideranças indígenas localizaram o suspeito e o entregaram à polícia. Em outubro de 2026, o Tribunal do Júri o condenou a 29 anos e 3 meses, em regime fechado, por homicídio qualificado (feminicídio, motivo fútil e asfixia), estupro e tortura; esta última entrou na acusação depois de recurso do MPMS.",
+  "resumo": "A adolescente foi morta de madrugada, em dezembro de 2023, numa área indígena de Dourados. O autor foi condenado pelo júri em 2026.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.douranews.com.br/dourados/2026/10/17/acusado-de-estuprar-e-matar-indigena-pega-29-anos.html",
+    "veiculo": "Douranews",
+    "tipo": "midia_local",
+    "data": "2026-10-17"
+   },
+   {
+    "url": "https://midiamax.com.br/policia/2026/homem-matou-estuprou-adolescente-aldeia-dourados-condenado-29-anos-prisao/",
+    "veiculo": "Midiamax",
+    "tipo": "midia_local",
+    "data": "2026-10-16",
+    "verificado_navegador": "2026-12-29"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "kaingang-cacique-doble-2023",
   "titulo": "Adolescente Kaingang de 13 anos executada a tiro na TI Cacique Doble",
   "data_inicio": "2023-12",
@@ -25444,6 +25875,46 @@
   "origem": "manual"
  },
  {
+  "id": "bem-viver-lgbtqia-guarani-kaiowa-2024-2026",
+  "titulo": "Espancamentos e ameaças de morte contra indígenas LGBTQIA+ Guarani e Kaiowá, 2024–2026 (MDHC)",
+  "data_inicio": "2024",
+  "data_fim": "2026-09",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MS",
+   "regiao": "Cone Sul de Mato Grosso do Sul",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Guarani-Kaiowá"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 41,
+   "max": 41,
+   "unidade": "casos",
+   "observacao": "23 registros de espancamento e 18 de ameaça de morte. O relatório conta registros, não pessoas, e diz que são só os casos acompanhados pelo programa. Registrou ainda 14 expulsões de casa e nove mortes: três por arma de fogo, uma por arma branca, quatro suicídios e uma por infecção sem atendimento médico adequado. As mortes não são somadas aqui, porque parte delas já aparece em outros cards e nos totais anuais do Cimi."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "agregado",
+  "situacao": "Sem informação consolidada sobre investigação ou responsabilização no relatório.",
+  "resumo": "O Programa Bem Viver+ acompanhou, de 2024 a setembro de 2026, pessoas LGBTQIA+ agredidas, ameaçadas e expulsas de casa nos territórios Guarani e Kaiowá. O relatório aponta agressões de familiares e vizinhos e associa essa violência também à colonização, ao confinamento em reservas e à falta de demarcação.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://lgbtqia.mdh.gov.br/wp-content/uploads/2026/12/Relatorio-Guarani-Kaiowa-Bem-Viver-3.pdf",
+    "veiculo": "Ministério dos Direitos Humanos e da Cidadania — relatório do Programa Bem Viver+",
+    "tipo": "relatorio",
+    "data": "2026-12"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "cimi-agressoes-2024",
   "titulo": "Tentativas de assassinato e lesões corporais contra indígenas em 2024 (Cimi)",
   "data_inicio": "2024",
@@ -25460,9 +25931,9 @@
   ],
   "tipo": "agressao_fisica",
   "vitimas": {
-   "min": 44,
-   "max": 44,
-   "observacao": "Total do relatório: 60. 16 caso(s) de 16 caso(s) de 2024 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 31 tentativas de assassinato e 29 lesões corporais. No mesmo ano, a seção de violência contra a pessoa também registra 20 casos de violência sexual, 19 de abuso de poder, 20 ameaças de morte e 35 ameaças várias, que não entram neste número.",
+   "min": 43,
+   "max": 43,
+   "observacao": "Total do relatório: 60. 17 caso(s) de 17 caso(s) de 2024 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 31 tentativas de assassinato e 29 lesões corporais. No mesmo ano, a seção de violência contra a pessoa também registra 20 casos de violência sexual, 19 de abuso de poder, 20 ameaças de morte e 35 ameaças várias, que não entram neste número.",
    "unidade": "casos"
   },
   "natureza_contagem": "documentada",
@@ -25517,7 +25988,7 @@
     "AM": 0,
     "BA": 2,
     "MA": 7,
-    "MS": 26,
+    "MS": 25,
     "MT": 0,
     "PR": 6,
     "RO": 2,
@@ -26114,7 +26585,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "Suspeito solto pela Justiça em agosto de 2024.",
+  "situacao": "Um dos suspeitos, José Eugênio Fernandes Amoedo, filho de fazendeiro, foi solto pela Justiça em agosto de 2024. Em 12/08/2025, a 4ª Turma do TRF-1 negou por unanimidade o recurso da defesa, e o caso vai a júri popular, sem data marcada na fonte.",
   "resumo": "A pajé e liderança Maria de Fátima Muniz foi morta a tiros durante um ataque de fazendeiros organizados pelo movimento \"Invasão Zero\" contra uma retomada Pataxó Hã-Hã-Hãe.",
   "imagem": null,
   "fontes": [
@@ -26129,6 +26600,12 @@
     "veiculo": "Agência Pública",
     "tipo": "noticia",
     "data": "2024-08"
+   },
+   {
+    "url": "https://www.bahianoticias.com.br/municipios/noticia/46652-trf-nega-recurso-a-filho-de-fazendeiro-reu-em-morte-de-indigena-na-bahia-caso-vai-a-juri-popular",
+    "veiculo": "Bahia Notícias",
+    "tipo": "midia_local",
+    "data": "2025-08-13"
    }
   ],
   "status": "aprovado",
@@ -27908,6 +28385,71 @@
   "origem": "manual"
  },
  {
+  "id": "dourados-protesto-agua-choque-2024",
+  "titulo": "Tropa de Choque da PM ataca protesto por água na Reserva de Dourados",
+  "data_inicio": "2024-11-27",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Dourados",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "Reserva Indígena de Dourados"
+  },
+  "povos": [
+   "Guarani-Kaiowá",
+   "Terena"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 20,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Ao menos 20 feridos, segundo o Cimi (via Alma Preta); O Jacaré cita duas mulheres levadas ao hospital. As fontes também falam em dois ou três indígenas presos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Em outubro de 2025, o MPF moveu ação contra o Estado de Mato Grosso do Sul por violência policial, com pedido de ao menos R$ 5 milhões por dano coletivo. O governo diz que a PM agiu depois de esgotada a negociação; cinco policiais ficaram feridos (O Jacaré). Sem informação sobre sentença.",
+  "resumo": "Os moradores bloqueavam a MS-156 havia três dias contra a falta de água potável. A PM usou balas de borracha a curta distância, bombas e gás de pimenta e invadiu casas sem mandado, segundo o MPF, que classifica o protesto como pacífico.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ms/noticias/acao-do-mpf-busca-responsabilizar-estado-do-ms-por-violencia-policial-em-protesto-indigena-por-agua-potavel",
+    "veiculo": "MPF-MS",
+    "tipo": "oficial",
+    "data": "2025-10-02"
+   },
+   {
+    "url": "https://www.brasildefato.com.br/2024/11/27/tropa-de-choque-da-pm-invade-aldeia-no-ms-e-ataca-indigenas-que-protestam-apos-meses-sem-agua-potavel",
+    "veiculo": "Brasil de Fato",
+    "tipo": "noticia",
+    "data": "2024-11-27"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/policiais-usam-estradas-de-aldeias-e-chegam-atirando-para-acabar-com-bloqueio",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2024-11-27"
+   },
+   {
+    "url": "https://almapreta.com.br/sessao/cotidiano/indigenas-temem-novo-ataque-apos-agressao-de-pms-durante-protesto-contra-falta-de-agua/",
+    "veiculo": "Alma Preta",
+    "tipo": "noticia",
+    "data": "2024-11-28"
+   },
+   {
+    "url": "https://www.ojacare.com.br/2024/11/28/82963",
+    "veiculo": "O Jacaré",
+    "tipo": "midia_local",
+    "data": "2024-11-28"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "oiapoque-mercurio-2024",
   "titulo": "Mercúrio acima do limite em metade das amostras de indígenas do Oiapoque",
   "data_inicio": "2024-12",
@@ -28419,6 +28961,48 @@
   "lideranca": null
  },
  {
+  "id": "uruba-pataxo-escola-2025",
+  "titulo": "Encapuzados vão à escola onde trabalha a vice-cacica Uruba Pataxó para matá-la",
+  "data_inicio": "2025",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "data_estimada": true,
+  "nota_data": "Entrevista de setembro de 2026, em que ela situa o episódio \"no ano passado\".",
+  "local": {
+   "municipio": "Porto Seguro",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "TI Barra Velha do Monte Pascoal — Aldeia Mãe Barra Velha"
+  },
+  "povos": [
+   "Pataxó"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "Ela não estava na escola naquele dia. Relata cinco tentativas de assassinato ou ameaças de morte ao longo da vida."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Uruba está no programa de proteção a defensores de direitos humanos há quatro anos. Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Uruba Pataxó contou que homens encapuzados foram à escola para assassiná-la e que só escapou porque dava uma palestra na universidade.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://apublica.org/2026/12/especulacao-imobiliaria-e-turismo-ameacam-indigenas-pataxo-na-bahia/",
+    "veiculo": "Agência Pública / Mongabay",
+    "tipo": "noticia",
+    "data": "2026-12-29"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "vice-cacica"
+ },
+ {
   "id": "urubu-branco-invasao-2025",
   "titulo": "Invasores desmatam e ocupam a TI Urubu Branco, dos Apyãwa",
   "data_inicio": "2025",
@@ -28452,7 +29036,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "A Justiça Federal determinou de novo a retirada dos invasores em outubro de 2025, sem cumprimento até o fim do ano. Em outubro de 2026, mandou desocupar a área de imediato e autorizou força policial; a operação estava prevista para começar em 28/10/2026. Sem informação sobre a conclusão.",
+  "situacao": "A Justiça Federal determinou de novo a retirada dos invasores em outubro de 2025, sem cumprimento até o fim do ano. Em outubro de 2026, mandou desocupar a área de imediato e autorizou força policial; a operação estava prevista para começar em 28/10/2026. Segundo a Agência da Notícia (05/11/2026), uma decisão judicial suspendeu a retirada, e as equipes ficaram restritas ao levantamento dos ocupantes.",
   "resumo": "Ocupantes não indígenas, madeireiros e garimpeiros mantêm parte da terra dos Apyãwa sob invasão, com desmatamento acelerado que atinge lugares sagrados, como a Cachoeira do Urubu Branco.",
   "imagem": null,
   "fontes": [
@@ -28467,6 +29051,12 @@
     "veiculo": "Relatório Cimi 2025",
     "tipo": "relatorio",
     "data": "2026-08"
+   },
+   {
+    "url": "https://radioagenciadanoticia.com.br/post/54211/justica-trava-no-ultimo-minuto-megas-operacoes-e-impede-despejo-em-terra-indigena-em-confresa-mt",
+    "veiculo": "Rádio Agência da Notícia",
+    "tipo": "midia_local",
+    "data": "2026-11-05"
    }
   ],
   "status": "aprovado",
@@ -29433,6 +30023,63 @@
   "origem": "manual"
  },
  {
+  "id": "areme-eia-noroeste-spray-2025",
+  "titulo": "Polícia lança spray de pimenta em idosos, crianças e grávidas em operação da Terracap no Noroeste",
+  "data_inicio": "2025-02-27",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Brasília",
+   "uf": "DF",
+   "regiao": null,
+   "terra_indigena": "Aldeia Areme Eia (Setor Noroeste, quadra 308)"
+  },
+  "povos": [
+   "Fulni-ô",
+   "Boe (Bororo)",
+   "Xukuru"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 6,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Mínimo lógico: as moradoras falam em idosos, crianças e grávidas atingidos por spray, sem número (dois de cada grupo)."
+  },
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 15,
+    "max": 15,
+    "unidade": "familias",
+    "observacao": "Quinze famílias na área derrubada para a abertura da via."
+   }
+  ],
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "A Defensoria Pública da União criticou a falta de esclarecimento prévio às famílias. A Terracap diz que a ocupação é irregular, que as famílias não fazem parte do acordo de 2018 e que há decisões judiciais contra elas. Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Mais de 50 policiais e quatro tratores entraram na área sem aviso, segundo as moradoras, para a Terracap abrir uma via. A Agência Pública também registra o uso de spray contra idosos e gestantes.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.brasildefato.com.br/2025/02/28/indigenas-denunciam-acao-violenta-da-terracap-em-operacao-no-df",
+    "veiculo": "Brasil de Fato",
+    "tipo": "noticia",
+    "data": "2025-02-28"
+   },
+   {
+    "url": "https://apublica.org/2026/11/apos-viajarem-para-ritual-indigenas-tem-casas-demolidas-em-area-nobre-sob-disputa-no-df/",
+    "veiculo": "Agência Pública",
+    "tipo": "noticia",
+    "data": "2026-11-30"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "ava-guarani-parana-2025",
   "titulo": "Indígena Ava-Guarani encontrado morto no oeste do Paraná",
   "data_inicio": "2025-03",
@@ -29618,65 +30265,6 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
- },
- {
-  "id": "vitor-braz-pataxo-2025",
-  "titulo": "Assassinato de Vitor Braz Pataxó na retomada Terra à Vista",
-  "data_inicio": "2025-03",
-  "data_fim": null,
-  "precisao_data": "mes",
-  "local": {
-   "municipio": null,
-   "uf": "BA",
-   "regiao": "Extremo sul da Bahia",
-   "terra_indigena": "TI Barra Velha — retomada Terra à Vista"
-  },
-  "povos": [
-   "Pataxó"
-  ],
-  "tipo": "morte",
-  "vitimas": {
-   "min": 1,
-   "max": 1,
-   "observacao": "Outra pessoa ficou ferida."
-  },
-  "natureza_contagem": "documentada",
-  "grau_confirmacao": "apurado",
-  "escala": "caso",
-  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
-  "resumo": "O indígena foi morto a tiros na véspera de uma audiência pública em Brasília sobre a demarcação das terras Tupinambá e Pataxó.",
-  "imagem": null,
-  "fontes": [
-   {
-    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2025-03/indigena-pataxo-e-assassinado-em-comunidade-na-bahia",
-    "veiculo": "Agência Brasil",
-    "tipo": "noticia",
-    "data": "2025-03"
-   },
-   {
-    "url": "https://www.brasildefato.com.br/2025/03/11/em-meio-a-luta-por-demarcacao-em-brasilia-indigena-pataxo-e-morto-no-extremo-sul-da-bahia/",
-    "veiculo": "Brasil de Fato",
-    "tipo": "noticia",
-    "data": "2025-03-11"
-   },
-   {
-    "url": "https://midiaindigena.com.br/destaques/13/08/2026/assassinatos-suicidios-e-mortes-de-criancas-crescem-entre-indigenas-em-2025-aponta-relatorio-do-cimi/",
-    "veiculo": "Mídia Indígena",
-    "tipo": "midia_indigena",
-    "data": "2026-08-13"
-   }
-  ],
-  "status": "aprovado",
-  "origem": "manual",
-  "lideranca": null,
-  "outras_violencias": [
-   {
-    "tipo": "agressao_fisica",
-    "min": 1,
-    "max": 1,
-    "observacao": "Outra pessoa ferida no ataque."
-   }
-  ]
  },
  {
   "id": "brumadinho-carnaval-pm-2025",
@@ -29891,6 +30479,77 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "vitor-braz-pataxo-2025",
+  "titulo": "Assassinato de Vitor Braz Pataxó na retomada Terra à Vista",
+  "data_inicio": "2025-03-10",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "BA",
+   "regiao": "Extremo sul da Bahia",
+   "terra_indigena": "TI Barra Velha — retomada Terra à Vista"
+  },
+  "povos": [
+   "Pataxó"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "observacao": "Outra pessoa ficou ferida."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "A Polícia Federal investiga o homicídio e a tentativa de homicídio contra Roniele Pereira, na Justiça Federal. Em 15/04/2026, a Operação Santa Hermandad cumpriu oito mandados de busca e apreendeu 813 munições e sete armas; um investigado foi preso em flagrante por posse ilegal de arma. Sem informação sobre denúncia.",
+  "resumo": "O indígena foi morto a tiros na véspera de uma audiência pública em Brasília sobre a demarcação das terras Tupinambá e Pataxó.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2025-03/indigena-pataxo-e-assassinado-em-comunidade-na-bahia",
+    "veiculo": "Agência Brasil",
+    "tipo": "noticia",
+    "data": "2025-03"
+   },
+   {
+    "url": "https://www.brasildefato.com.br/2025/03/11/em-meio-a-luta-por-demarcacao-em-brasilia-indigena-pataxo-e-morto-no-extremo-sul-da-bahia/",
+    "veiculo": "Brasil de Fato",
+    "tipo": "noticia",
+    "data": "2025-03-11"
+   },
+   {
+    "url": "https://midiaindigena.com.br/destaques/13/08/2026/assassinatos-suicidios-e-mortes-de-criancas-crescem-entre-indigenas-em-2025-aponta-relatorio-do-cimi/",
+    "veiculo": "Mídia Indígena",
+    "tipo": "midia_indigena",
+    "data": "2026-08-13"
+   },
+   {
+    "url": "https://www.bahianoticias.com.br/municipios/noticia/50382-pf-cumpre-mandados-em-salvador-e-no-extremo-sul-baiano-em-investigacao-sobre-morte-de-indigena",
+    "veiculo": "Bahia Notícias",
+    "tipo": "midia_local",
+    "data": "2026-04-15"
+   },
+   {
+    "url": "https://www.correio24horas.com.br/bahia/pf-faz-operacao-por-morte-de-indigena-e-mira-criminosos-no-sul-da-bahia-0426",
+    "veiculo": "Correio",
+    "tipo": "midia_local",
+    "data": "2026-04-15"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 1,
+    "max": 1,
+    "observacao": "Outra pessoa ferida no ataque."
+   }
+  ]
  },
  {
   "id": "oercio-hara-pirajui-2025",
@@ -30317,7 +30976,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "A Polícia Civil trata o caso como triplo homicídio com uso de líquido inflamável; uma suspeita foi presa e outros dois eram procurados. A polícia descartou ligação com o conflito fundiário; organizações indígenas e o Ministério dos Povos Indígenas acompanham o caso, e a área sofre ataques recorrentes de fazendeiros.",
+  "situacao": "A Polícia Civil trata o caso como triplo homicídio com uso de líquido inflamável. Em 02/04/2025, a Justiça decretou a prisão preventiva de uma suspeita. A polícia descartou ligação com o conflito fundiário; organizações indígenas e o Ministério dos Povos Indígenas acompanham o caso, e a área sofre ataques recorrentes de fazendeiros.",
   "lideranca": null,
   "resumo": "Durante a madrugada, a casa onde dormiam três mulheres indígenas foi incendiada na retomada, área disputada com proprietários rurais. A aldeia foi descrita por parte da imprensa como Bororó.",
   "fontes": [
@@ -30344,6 +31003,12 @@
     "veiculo": "Diario de Pernambuco",
     "tipo": "noticia",
     "data": "2025-04"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/mulher-que-matou-idosa-e-bebe-em-incendio-tem-prisao-decretada",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2025-04-02"
    }
   ],
   "imagem": null,
@@ -30965,7 +31630,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "A PF abriu cinco procedimentos (homicídio, tentativa de homicídio, incêndio, constituição de milícia privada e outros). Segundo a PF, apoiadores de um cacique dissidente atacaram e expulsaram adeptos do cacique oficial. Força Nacional e Batalhão de Choque foram para a terra indígena.",
+  "situacao": "A PF abriu cinco procedimentos (homicídio, tentativa de homicídio, incêndio, constituição de milícia privada e outros). Segundo a PF, apoiadores de um cacique dissidente atacaram e expulsaram adeptos do cacique oficial. Força Nacional e Batalhão de Choque foram para a terra indígena. Em dezembro de 2026, foi noticiada sentença da Justiça Federal que manda União e Estado fazerem um plano integrado de segurança para a TI Nonoai; cabe recurso.",
   "lideranca": null,
   "resumo": "Em meio à disputa pela liderança da terra indígena, um tiroteio na Aldeia Sede matou Décio dos Santos Melo, de 28 anos, filho do vice-prefeito de Nonoai, e feriu duas pessoas. Fonte anônima ouvida pela reportagem liga o conflito a arrendamento de terras e à distribuição de recursos.",
   "imagem": null,
@@ -30975,6 +31640,12 @@
     "veiculo": "Brasil de Fato",
     "tipo": "noticia",
     "data": "2025-05-26"
+   },
+   {
+    "url": "https://carazinhonews.com.br/2026/12/justica-federal-determina-atuacao-conjunta-para-reforcar-seguranca-na-terra-indigena-nonoai-rs/",
+    "veiculo": "Carazinho News",
+    "tipo": "midia_local",
+    "data": "2026-12-24"
    }
   ],
   "status": "aprovado",
@@ -31814,6 +32485,47 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "campo-do-meio-tentativa-feminicidio-2025",
+  "titulo": "Ex-companheiro invade casa e esfaqueia mulher na Reserva Campo do Meio, em Gentil",
+  "data_inicio": "2025-07-06",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Gentil",
+   "uf": "RS",
+   "regiao": null,
+   "terra_indigena": "Reserva Indígena Campo do Meio"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Mulher de 47 anos, ferida no tórax enquanto dormia, com complicações pulmonares. A fonte não diz o povo."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "violencia_interna": true,
+  "situacao": "O ex-companheiro está preso desde 11/07/2025. Em 15/12/2026, o júri o condenou a 24 anos e 8 meses, em regime fechado, por tentativa de feminicídio.",
+  "resumo": "O ex-companheiro invadiu a casa da vítima durante a noite e a atacou com uma arma branca, segundo a denúncia do Ministério Público.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.mprs.mp.br/noticias/criminal/68208/",
+    "veiculo": "MPRS",
+    "tipo": "oficial",
+    "data": "2026-12-15"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "joyce-fernandes-bororo-2025",
@@ -32683,13 +33395,13 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "O CIR estima cerca de 500 invasores. Em março de 2026, o Ibama destruiu 30 acampamentos e prendeu duas pessoas.",
+   "observacao": "O CIR estima cerca de 500 invasores. Em março de 2026, o Ibama destruiu 30 acampamentos e prendeu duas pessoas. Operações detectaram 12 pontos de contaminação por cianeto; as comunidades Napoleão, Raposa I e Parnasio são apontadas como as mais afetadas (Agência Pública/Mongabay).",
    "unidade": "terras"
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "Operação do Ibama, Funai e Exército em março de 2026; os detidos foram entregues à PF. O CIR pede ações urgentes; em 6/04/2026, mais de 500 indígenas protestaram contra as invasões.",
+  "situacao": "Operação do Ibama, Funai e Exército em março de 2026; os detidos foram entregues à PF. O CIR pede ações urgentes; em 6/04/2026, mais de 500 indígenas protestaram contra as invasões. Em julho de 2026, a PF prendeu dois homens com cerca de 375 kg de composto compatível com cianeto. O MPF recomendou a recuperação das áreas contaminadas, e o plano do Ibama estava em análise em dezembro de 2026.",
   "lideranca": null,
   "resumo": "Lideranças denunciam garimpo nas comunidades Napoleão, Tarame, Raposa I e II (Normandia) e Urucá (Uiramutã), com uso de mercúrio e cianeto.",
   "imagem": null,
@@ -32711,6 +33423,12 @@
     "veiculo": "Folha BV",
     "tipo": "midia_local",
     "data": "2026-04-06"
+   },
+   {
+    "url": "https://apublica.org/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/",
+    "veiculo": "Agência Pública / Mongabay",
+    "tipo": "noticia",
+    "data": "2026-12-21"
    }
   ],
   "status": "aprovado",
@@ -33310,6 +34028,49 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "aracruz-agiotagem-extorsao-2025",
+  "titulo": "Agiotas extorquem famílias Tupinikim e Guarani de olho nas indenizações da Samarco, em Aracruz",
+  "data_inicio": "2025-09-25",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "data_estimada": true,
+  "nota_data": "Data da operação. A fonte não data as extorsões; os repasses às associações indígenas são de 2019 a 2022.",
+  "local": {
+   "municipio": "Aracruz",
+   "uf": "ES",
+   "regiao": null,
+   "terra_indigena": "TIs Tupiniquim e Guarani"
+  },
+  "povos": [
+   "Tupinikim",
+   "Guarani"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Mínimo lógico do plural: as fontes falam em famílias extorquidas, sem número."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Operação Pyatã (MPF e PF, 25/09/2025): cinco mandados de prisão e 11 de busca, em Aracruz, Ibiraçu e nas comunidades de Caieiras Velha e Irajá. Sem informação sobre denúncia ou julgamento.",
+  "resumo": "Segundo o MPF, dois grupos cobravam juros abusivos de famílias indígenas, com ameaças e violência, e ficavam com o dinheiro das indenizações pelo rompimento da barragem de Fundão.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-es/noticias/operacao-pyata-mpf-e-policia-federal-apuram-crimes-de-agiotagem-e-extorsao-nas-terras-indigenas-tupiniquim-e-guarani-em-aracruz-es",
+    "veiculo": "MPF-ES",
+    "tipo": "oficial",
+    "data": "2025-09-25"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "carauari-adolescente-tercado-2025",
@@ -35710,6 +36471,67 @@
   "nota_data": "A matéria do Cimi, de 12/11/2026, não dá a data dos episódios; o ano é o da denúncia."
  },
  {
+  "id": "maxakali-crise-humanitaria-2026",
+  "titulo": "Justiça Federal reconhece que falta de água, comida e saúde mata Maxakali em Minas Gerais",
+  "data_inicio": "2026",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Bertópolis / Santa Helena de Minas / Ladainha / Teófilo Otoni",
+   "uf": "MG",
+   "regiao": null,
+   "terra_indigena": "Aldeias Água Boa, Pradinho, Verde e Escola Floresta"
+  },
+  "povos": [
+   "Maxakali (Tikmũ'ũn)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 2500,
+   "max": 2500,
+   "unidade": "atingidos",
+   "observacao": "População Maxakali, de cerca de 2.500 pessoas, que enfrenta desnutrição crônica e consome água imprópria, segundo o MPF. As fontes não trazem o total de mortes."
+  },
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "atingidos",
+    "observacao": "Exploração econômica: retenção de cartões de benefícios e cobranças abusivas relatadas nas audiências. Mínimo lógico do plural; as fontes não descrevem violência física nesses casos."
+   }
+  ],
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "O MPF moveu ação civil pública em julho de 2026. A liminar reconheceu um \"Estado de Coisas Inconstitucional\" e mandou União, Funai, Estado e quatro municípios agirem. Após audiências nas aldeias (30/11 a 03/12), a Justiça homologou acordos sobre saúde, água, moradia e proteção do território, divulgados em 18/12/2026.",
+  "resumo": "O MPF e a Justiça Federal apontam a omissão do poder público numa crise com mortes por causas evitáveis. Estudo da Unifesp citado na ação mostra mortalidade proporcional 10 vezes maior que a de não indígenas da região entre menores de 1 ano, e 30 vezes maior de 1 a 4 anos.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.em.com.br/gerais/2026/12/7558137-mg-justica-homologa-acordos-para-enfrentar-crise-humanitaria-dos-maxakali.html",
+    "veiculo": "Estado de Minas",
+    "tipo": "noticia",
+    "data": "2026-12-21"
+   },
+   {
+    "url": "https://iclnoticias.com.br/justica-acao-urgente-mortes-indigenas/",
+    "veiculo": "ICL Notícias (UOL/Folhapress)",
+    "tipo": "noticia",
+    "data": "2026-08-02"
+   },
+   {
+    "url": "https://www.cedefes.org.br/mpf-aciona-uniao-e-governos-por-crise-humanitaria-dos-maxakali-em-mg-video/",
+    "veiculo": "Cedefes / Metrópoles",
+    "tipo": "noticia",
+    "data": "2026-07-26"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "apyterewa-tatoa-2026",
   "titulo": "Funcionário da associação Parakanã escapa de 15 tiros na TI Apyterewa",
   "data_inicio": "2026-01",
@@ -36171,6 +36993,46 @@
   "lideranca": null
  },
  {
+  "id": "mateus-conceicao-xando-2026",
+  "titulo": "Mateus Conceição da Silva é executado a tiros na Aldeia Xandó, em Caraíva",
+  "data_inicio": "2026-02-05",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Porto Seguro",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "Aldeia Xandó"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Tinha 24 anos e trabalhava como carroceiro. A fonte o chama de indígena, sem dizer o povo."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "A Polícia Civil de Porto Seguro investiga; sem autoria nem motivação conhecidas em 06/02/2026.",
+  "resumo": "Moradores encontraram o corpo num estacionamento da aldeia. Segundo relatos locais, ele já havia sobrevivido a um atentado a tiros cerca de dois anos antes, na Aldeia Corumbalzinho, em Prado.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.bahianoticias.com.br/municipios/noticia/49347-indigena-e-morto-a-tiros-em-estacionamento-na-aldeia-xando-em-caraiva",
+    "veiculo": "Bahia Notícias",
+    "tipo": "midia_local",
+    "data": "2026-02-06"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "nuke-koi-armadilha-arma-2026",
   "titulo": "Armadilha com arma de fogo fere indígena Nuke Koí na TI Campinas-Katukina",
   "data_inicio": "2026-02-08",
@@ -36426,6 +37288,48 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "rosiania-kanela-luciara-2026",
+  "titulo": "Cacica Rosiania Kanela relata ameaças e vigilância por drones em Luciara",
+  "data_inicio": "2026-03",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "data_estimada": true,
+  "nota_data": "Mês da publicação do relato; a fonte não data as ameaças.",
+  "local": {
+   "municipio": "Luciara",
+   "uf": "MT",
+   "regiao": null,
+   "terra_indigena": "TI Kanela do Araguaia"
+  },
+  "povos": [
+   "Kanela do Araguaia"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "Ameaça, sem violência física relatada."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Num encontro de lideranças de onze estados, a cacica contou que vive acompanhada por causa de ameaças, que não pode caminhar no próprio território e que drones sobrevoam a comunidade. \"Eu não estou pronta para morrer agora\", disse.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/2026/03/liderancas-indigenas-de-onze-estados-relatam-a-realidade/",
+    "veiculo": "Cimi",
+    "tipo": "indigenista",
+    "data": "2026-03-15"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "cacica"
  },
  {
   "id": "javari-pescadores-tortura-2026",
@@ -36883,7 +37787,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "denuncia",
   "escala": "caso",
-  "situacao": "A APIB levou o caso à CIDH e pediu apuração independente. Segundo a APIB, o DOF e a Tropa de Choque agiram sem decisão judicial. A Força Nacional chegou no domingo à tarde. Sem informação sobre inquérito. Uma liminar determina o despejo da comunidade da Fazenda Limoeiro (Cimi, 04/12/2026).",
+  "situacao": "A APIB levou o caso à CIDH e pediu apuração independente. Segundo a APIB, o DOF e a Tropa de Choque agiram sem decisão judicial. A Força Nacional chegou no domingo à tarde. Sem informação sobre inquérito. Uma liminar determina o despejo da comunidade da Fazenda Limoeiro (Cimi, 04/12/2026). Em junho de 2026, a 2ª Vara Federal de Ponta Porã proibiu a PM de fazer novas ações de retirada na fazenda sem decisão judicial.",
   "lideranca": null,
   "resumo": "Famílias Guarani e Kaiowá retomaram parte da Fazenda Limoeiro, sobreposta à TI Iguatemipeguá II. Segundo o Cimi, homens armados identificados como jagunços atiraram contra a área; depois, a polícia prendeu seis indígenas.",
   "imagem": null,
@@ -36899,6 +37803,12 @@
     "veiculo": "Cimi",
     "tipo": "indigenista",
     "data": "2026-12-04"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/brasil/cidades/justica-proibe-nova-acao-da-pm-para-retirar-indigenas-de-fazenda",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2026-06-18"
    }
   ],
   "status": "aprovado",
@@ -37753,6 +38663,54 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "cachoeira-seca-invasao-2026",
+  "titulo": "Madeireiros e grileiros mantêm invadida a TI Cachoeira Seca, dos Arara",
+  "data_inicio": "2026-05-31",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "data_estimada": true,
+  "nota_data": "Data da decisão do STF; a invasão é anterior e não tem data de início nas fontes.",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": null,
+   "terra_indigena": "TI Cachoeira Seca"
+  },
+  "povos": [
+   "Arara"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Uma terra indígena, demarcada em 2016 e sem desintrusão."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Em 31/05/2026, o ministro Edson Fachin, do STF, deu 90 dias para a União apresentar um plano de retirada dos não indígenas. Em dezembro de 2026, o Ibama inutilizou duas serrarias móveis e dois acampamentos de exploração madeireira na terra. Sem informação sobre a entrega do plano.",
+  "resumo": "Desmatamento ilegal, grilagem e exploração de madeira seguem na terra dos Arara, povo de recente contato. Para Fachin, o caso é exemplo de violação dos direitos indígenas.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-05/fachin-determina-desintrusao-da-terra-indigena-cachoeira-seca-no-para",
+    "veiculo": "Agência Brasil",
+    "tipo": "noticia",
+    "data": "2026-05-31"
+   },
+   {
+    "url": "https://www.oliberal.com/para/operacao-contra-crimes-ambientais-aplica-r-21-milhoes-em-multas-no-para-1.1206566",
+    "veiculo": "O Liberal",
+    "tipo": "midia_local",
+    "data": "2026-12-22"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "aldeia-manga-oiapoque-agressao-2026",
@@ -39248,7 +40206,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "denuncia",
   "escala": "caso",
-  "situacao": "O Ibama multou infratores em R$ 215 mil e embargou cerca de 60 hectares no Lago Verde. O MPF ajuizou ação para impedir que a prefeitura licencie obras no Lago Verde e nas APPs. A APIB acionou o STF e pediu investigação da PF sobre queimadas no Pará. Sem informação sobre autoria dos incêndios. Em 22/11/2026, durante uma manifestação dos Borari contra as queimadas, uma mulher ligada a um empreendimento turístico tentou avançar sobre o espaço dos manifestantes e, ao ser impedida, agrediu fisicamente um grupo de indígenas, segundo relatos reunidos pela Coiab, que pede investigação e responsabilização; sem informação sobre boletim de ocorrência. Na mesma noite, os Borari bloquearam o acesso à vila em protesto (O Liberal).",
+  "situacao": "O Ibama multou infratores em R$ 215 mil e embargou cerca de 60 hectares no Lago Verde. O MPF ajuizou ação para impedir que a prefeitura licencie obras no Lago Verde e nas APPs. A APIB acionou o STF e pediu investigação da PF sobre queimadas no Pará. Sem informação sobre autoria dos incêndios. Em 22/11/2026, durante uma manifestação dos Borari contra as queimadas, uma mulher ligada a um empreendimento turístico tentou avançar sobre o espaço dos manifestantes e, ao ser impedida, agrediu fisicamente um grupo de indígenas, segundo relatos reunidos pela Coiab, que pede investigação e responsabilização; sem informação sobre boletim de ocorrência. Na mesma noite, os Borari bloquearam o acesso à vila em protesto (O Liberal). Até 18/12/2026, o Ibama somava R$ 13 milhões em multas e 731,39 hectares embargados na região, e a PF tinha 14 procedimentos sobre incêndios no oeste do Pará. A ação do MPF cita estradas, marcos de terrenos e placas de venda em áreas recém-queimadas.",
   "lideranca": null,
   "resumo": "Para a cacica Neca Borari, o incêndio é criminoso e serve ao loteamento: \"Se apaga o fogo desse lado, para ali já tem outro e outro, e já está tudo demarcado para um loteamento.\" O cacique Laudeco fala em \"um fogo programado, planejado e executado\". Brigadistas encontraram estacas recém-fincadas para demarcar área privada em terra indígena.",
   "imagem": null,
@@ -39277,6 +40235,18 @@
     "veiculo": "O Liberal",
     "tipo": "midia_local",
     "data": "2026-11-22"
+   },
+   {
+    "url": "https://www.oliberal.com/policia/pf-investiga-14-casos-de-incendios-florestais-no-oeste-do-para-1.1206508",
+    "veiculo": "O Liberal",
+    "tipo": "midia_local",
+    "data": "2026-12-22"
+   },
+   {
+    "url": "https://www.oliberal.com/para/indigenas-cobram-acao-federal-contra-queimadas-e-grilagem-em-santarem-1.1200265",
+    "veiculo": "O Liberal",
+    "tipo": "midia_local",
+    "data": "2026-12-01"
    }
   ],
   "status": "aprovado",
@@ -39290,6 +40260,46 @@
     "observacao": "Agressão a manifestantes Borari em 22/11/2026, denunciada pela Coiab: \"um grupo de indígenas\", sem número nem nomes; 2 é o menor número que a palavra admite."
    }
   ]
+ },
+ {
+  "id": "guaira-tekoha-mirim-facadas-2026",
+  "titulo": "Homem esfaqueado cerca de 60 vezes sobrevive em aldeia de Guaíra; dois inocentes são presos",
+  "data_inicio": "2026-08-10",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Guaíra",
+   "uf": "PR",
+   "regiao": null,
+   "terra_indigena": "Tekoha Mirim"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Indígena internado em estado grave em Toledo; recuperou-se. A fonte não diz o povo."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "A Polícia Civil prendeu primeiro dois indígenas da comunidade, soltos depois que a própria vítima os inocentou. Em setembro de 2026, prendeu um homem que confessou o crime e teve a prisão preventiva decretada.",
+  "resumo": "A vítima foi encontrada na Estrada da Faixinha, na madrugada de 10/08/2026, e apontou os responsáveis quando teve alta.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.bandab.com.br/seguranca/indigena-sobrevive-facadas-inocenta-suspeitos-agressor-preso/",
+    "veiculo": "Banda B",
+    "tipo": "midia_local",
+    "data": "2026-09-04"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "tarauaca-adolescente-seguranca-2026",
@@ -40147,6 +41157,47 @@
   "lideranca": null
  },
  {
+  "id": "santuario-dos-pajes-demolicao-2026",
+  "titulo": "Terracap demole casas de famílias indígenas no Santuário dos Pajés durante viagem para ritual",
+  "data_inicio": "2026-09-24",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Brasília",
+   "uf": "DF",
+   "regiao": null,
+   "terra_indigena": "Santuário dos Pajés (Setor Noroeste)"
+  },
+  "povos": [
+   "Xukuru do Ororubá",
+   "Fulni-ô"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 10,
+   "max": 10,
+   "unidade": "deslocados",
+   "observacao": "Dez pessoas de três famílias, com crianças, perderam as casas; três casas demolidas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "A Justiça autorizou em junho de 2026 a remoção das famílias para casas provisórias de madeira. A certidão do oficial de justiça, de 28/09, fala em \"sinais de abandono\"; a moradora Cícera Patira nega. A Terracap não respondeu à reportagem.",
+  "resumo": "A Terracap, com escolta policial, derrubou as casas quando as famílias estavam fora, em viagem para um ritual. Pertences e cães foram levados.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://apublica.org/2026/11/apos-viajarem-para-ritual-indigenas-tem-casas-demolidas-em-area-nobre-sob-disputa-no-df/",
+    "veiculo": "Agência Pública",
+    "tipo": "noticia",
+    "data": "2026-11-30"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "atropelamentos-mulheres-ms-2026",
   "titulo": "Atropelamentos de mulheres indígenas denunciados após a eleição",
   "data_inicio": "2026-10",
@@ -40457,7 +41508,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "denuncia",
   "escala": "caso",
-  "situacao": "O MPF em Altamira conduz inquérito civil, cobrou água e assistência de vários órgãos e reuniu Norte Energia, Funai e DSEI em novembro de 2026. A Norte Energia diz ter cumprido as obrigações com as dez aldeias originais; o MPF contesta. Um laudo do Lacen achou cianobactérias cerca de 4,3 vezes acima do limite na água do rio Bacajá.",
+  "situacao": "O MPF em Altamira conduz inquérito civil, cobrou água e assistência de vários órgãos e reuniu Norte Energia, Funai e DSEI em novembro de 2026. A Norte Energia diz ter cumprido as obrigações com as dez aldeias originais; o MPF contesta. Um laudo do Lacen achou cianobactérias cerca de 4,3 vezes acima do limite na água do rio Bacajá. Em 21/12/2026, o MPF deu 72 horas para o DSEI-Altamira e a Norte Energia entregarem o diagnóstico da falta de água. Em decisão divulgada em 29/12/2026, o STJ mandou a Norte Energia fornecer água potável em 48 horas e cestas de alimentos em até cinco dias, além de compensação mensal de um salário mínimo por indígena, sob multa de R$ 100 mil por dia.",
   "resumo": "Com poços secos e o rio Bacajá impróprio para consumo, a Associação Berê Xikrin pediu providências em ofício de 10/10/2026. A associação liga a crise à usina de Belo Monte e diz que os caminhões-pipa prometidos não levaram água às aldeias.",
   "imagem": null,
   "fontes": [
@@ -40467,6 +41518,18 @@
     "tipo": "noticia",
     "data": "2026-11-30",
     "verificado_navegador": "2026-12-16"
+   },
+   {
+    "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-recomenda-medidas-contra-escassez-hidrica-na-terra-indigena-trincheira-bacaja",
+    "veiculo": "MPF-PA",
+    "tipo": "oficial",
+    "data": "2026-12-21"
+   },
+   {
+    "url": "https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/apos-recursos-do-mpf-e-de-indigenas-stj-determina-que-norte-energia-forneca-agua-e-alimentos-a-aldeias-no-para",
+    "veiculo": "MPF — PGR",
+    "tipo": "oficial",
+    "data": "2026-12-29"
    }
   ],
   "status": "aprovado",
@@ -41924,6 +42987,133 @@
   "lideranca": null
  },
  {
+  "id": "brejo-do-burgo-desintrusao-2026",
+  "titulo": "União e Funai deixam a TI Brejo do Burgo, dos Pankararé, ocupada mais de duas décadas após a homologação",
+  "data_inicio": "2026-12",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "data_estimada": true,
+  "nota_data": "Mês da divulgação da decisão do TRF1; a ocupação é anterior.",
+  "local": {
+   "municipio": "Glória",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "TI Brejo do Burgo"
+  },
+  "povos": [
+   "Pankararé"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Uma terra indígena de cerca de 17,7 mil hectares, com 16 ocupações de não indígenas pendentes de indenização."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Em dezembro de 2026, o TRF1 deu 90 dias para concluir a retirada dos não indígenas e manteve a condenação da União e da Funai a pagar R$ 500 mil por dano moral coletivo; afastou a multa acumulada de R$ 23,25 milhões.",
+  "resumo": "A terra foi homologada em 2001, mas os Pankararé seguem sem a posse plena. O TRF1 reconheceu que a demora injustificada do Estado atingiu a dignidade e a cultura do povo.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-atende-mpf-e-fixa-prazo-de-90-dias-para-concluir-desintrusao-de-terra-indigena-na-bahia",
+    "veiculo": "MPF — PRR1",
+    "tipo": "oficial",
+    "data": "2026-12-11"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "mura-potassio-ameacas-2026-12",
+  "titulo": "Lideranças Mura contrárias à mina de potássio relatam ameaças de morte em Autazes",
+  "data_inicio": "2026-12",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "data_estimada": true,
+  "nota_data": "Mês da denúncia pública (coletiva de 12/12/2026). A fonte não data as ameaças.",
+  "local": {
+   "municipio": "Autazes",
+   "uf": "AM",
+   "regiao": null,
+   "terra_indigena": "TI Lago do Soares e Urucurituba"
+  },
+  "povos": [
+   "Mura"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Leide Lane Prado Mura, vice-coordenadora da OIRMA, relata ameaças diretas de morte e teve de sair da aldeia; um jovem de 19 anos relata ameaça e pressão para deixar o território. Outras lideranças falam em ameaças, sem número."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Leide Lane levou a denúncia ao MPF e instalou câmeras em casa. A fonte não informa investigação concluída nem identifica os autores.",
+  "resumo": "Lideranças da Organização Indígena da Resistência Mura de Autazes (OIRMA) denunciaram, em entrevista coletiva em Manaus e em Brasília, ameaças de morte, deslocamento forçado e pressão para aceitar a mina da Potássio do Brasil sobre o seu território.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/2026/12/ameacas-cooptacao-mura-resistencia-luta-demarcacao-nao-mineracao/",
+    "veiculo": "Cimi",
+    "tipo": "indigenista",
+    "data": "2026-12-18"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "vice-coordenadora da OIRMA"
+ },
+ {
+  "id": "uru-eu-wau-wau-saude-agua-2026",
+  "titulo": "União deixa quatro aldeias da TI Uru-Eu-Wau-Wau sem posto de saúde e sem água na estiagem",
+  "data_inicio": "2026-12",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "data_estimada": true,
+  "nota_data": "Mês do recurso do MPF. A fonte não diz desde quando a situação existe.",
+  "local": {
+   "municipio": "Guajará-Mirim",
+   "uf": "RO",
+   "regiao": null,
+   "terra_indigena": "TI Uru-Eu-Wau-Wau"
+  },
+  "povos": [
+   "Cabixi",
+   "Oro Win"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 4,
+   "max": 4,
+   "unidade": "aldeias",
+   "observacao": "Aldeias Pedreira, Cristo Rei/Marina, Laranjal e São Luiz. O número de moradores não consta da fonte."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "A Justiça Federal mandou a União apresentar um plano em 180 dias. Em dezembro de 2026, o MPF recorreu ao TRF1 e pediu medidas provisórias em 30 dias e plano em 90.",
+  "resumo": "Segundo o MPF, consultas e exames ginecológicos são feitos em residências, casas de farinha e numa escola, sem estrutura, e falta água na estiagem.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ro/noticias/mpf-requer-antecipacao-de-medidas-de-saude-e-abastecimento-de-agua-na-terra-indigena-uru-eu-wau-wau-ro",
+    "veiculo": "MPF-RO",
+    "tipo": "oficial",
+    "data": "2026-12-18"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "angela-rocha-guasuti-2026",
   "titulo": "Ângela Rocha, de 69 anos, é assassinada na aldeia Guassuty, em Aral Moreira",
   "data_inicio": "2026-12-01",
@@ -42032,6 +43222,60 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "cacique"
+ },
+ {
+  "id": "roosevelt-aripuana-garimpo-madeira-2026",
+  "titulo": "Garimpeiros e madeireiros invadem as TIs Roosevelt e Parque do Aripuanã",
+  "data_inicio": "2026-12-02",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "data_estimada": true,
+  "nota_data": "Data da primeira operação; as fontes não dizem quando as invasões começaram.",
+  "local": {
+   "municipio": "Espigão d'Oeste",
+   "uf": "RO",
+   "regiao": null,
+   "terra_indigena": "TI Roosevelt e Parque Indígena do Aripuanã"
+  },
+  "povos": [
+   "Cinta Larga"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 2,
+   "max": 2,
+   "unidade": "terras",
+   "observacao": "Duas terras indígenas invadidas. As notícias das operações não citam o povo; o registro segue o verbete do ISA sobre os Cinta Larga."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Em 2 e 3/12/2026, PF e Ibama inutilizaram duas escavadeiras, quatro motores, um gerador e dois acampamentos (Operação Escudo Amazônico). Em 8/12, a PF cumpriu quatro mandados de busca contra a extração de madeira (Operação Carga Organizada). Sem informação sobre denúncia.",
+  "resumo": "Garimpeiros exploravam minério com escavadeiras dentro das terras indígenas, e outro grupo abriu estradas e pontes para retirar madeira e revendê-la em serraria, segundo a Polícia Federal.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-ibama-realizam-acao-de-combate-ao-garimpo-ilegal-em-terra-indigena-em-rondonia",
+    "veiculo": "Polícia Federal",
+    "tipo": "oficial",
+    "data": "2026-12-04"
+   },
+   {
+    "url": "https://www.rondoniaovivo.com/noticia/policia/2026/12/09/operacao-carga-organizada-policia-federal-investiga-extracao-ilegal-de-madeira-em-terras-indigenas-de-ro.html",
+    "veiculo": "Rondônia ao Vivo",
+    "tipo": "midia_local",
+    "data": "2026-12-09"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Cinta_larga",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Cinta Larga",
+    "tipo": "indigenista",
+    "data": null
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "terra-roxa-yakaju-despejo-2026",
@@ -42181,6 +43425,52 @@
   "lideranca": "liderança da TI Guyraroká"
  },
  {
+  "id": "aguas-brancas-trator-arambare-2026",
+  "titulo": "Trator derruba casa de famílias Mbya Guarani na TI Águas Brancas; Cimi aponta produtores de arroz",
+  "data_inicio": "2026-12-06",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Arambaré",
+   "uf": "RS",
+   "regiao": null,
+   "terra_indigena": "TI Águas Brancas"
+  },
+  "povos": [
+   "Guarani Mbya"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 2,
+   "unidade": "estruturas",
+   "observacao": "O cacique Sandro Benites fala em ao menos uma casa derrubada; a servidora da Funai que acompanha o caso, em duas. Oito famílias vivem na retomada."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "As famílias registraram boletim de ocorrência em Camaquã, e a Procuradoria Federal foi acionada. A Funai confirmou o ataque (SulTV). Sem informação sobre identificação dos autores.",
+  "resumo": "Um trator entrou no acampamento e voltou para derrubar moradia na manhã de 06/12/2026. O Cimi Sul atribui o ataque a produtores que cultivam arroz na área, declarada de posse Mbya Guarani em 1996 e ainda sem homologação. As famílias voltaram ao território em 08/08/2026.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.brasildefato.com.br/2026/12/07/cimi-denuncia-ataque-com-trator-a-retomada-mbya-guarani-em-arambare-rs/",
+    "veiculo": "Brasil de Fato",
+    "tipo": "noticia",
+    "data": "2026-12-07"
+   },
+   {
+    "url": "https://www.sultv.com.br/post/familias-mbya-guarani-sofrem-ataque-com-tratores-na-terra-indigena-aguas-brancas/",
+    "veiculo": "SulTV",
+    "tipo": "midia_local",
+    "data": "2026-12-11"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "nova-olinda-laranjal-agressao-2026",
   "titulo": "Homem agride a companheira na comunidade indígena Laranjal, em Nova Olinda do Norte",
   "data_inicio": "2026-12-11",
@@ -42285,7 +43575,7 @@
    "min": 1,
    "max": 1,
    "unidade": "pessoas",
-   "observacao": "Jefferson Viana Pereira Guajajara, morador da aldeia Novo Planeta, em Bom Jardim. A idade não consta das fontes."
+   "observacao": "Jefferson Viana Pereira Guajajara, morador da aldeia Novo Planeta, em Bom Jardim. A idade não consta das fontes. Outro homem, Lauandir Ribeiro da Silva, foi ferido no pé; a fonte não diz se é indígena."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -42305,6 +43595,257 @@
     "veiculo": "Imirante",
     "tipo": "midia_local",
     "data": "2026-12-14"
+   },
+   {
+    "url": "https://m.imirante.com/mirantenews/noticias/sao-luis/2026/12/14/motorista-saude-indigena-morto-tiros-santa-ines",
+    "veiculo": "Imirante",
+    "tipo": "midia_local",
+    "data": "2026-12-14"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "adolescente-bororo-esfaqueado-2026-12",
+  "titulo": "Adolescente de 13 anos é atraído e esfaqueado na aldeia Bororó, em Dourados",
+  "data_inicio": "2026-12-17",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Dourados",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "Reserva Indígena de Dourados — aldeia Bororó"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Atingido por vários golpes e levado ao Hospital da Vida em estado grave. As fontes não dizem o povo."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "A Polícia Militar, com apoio de lideranças indígenas, apreendeu quatro adolescentes, de 13, 14, 15 e 17 anos. A Polícia Civil investiga como tentativa de homicídio. Sem notícia posterior sobre o estado de saúde da vítima.",
+  "resumo": "O adolescente foi atraído para perto de uma escola e atacado por um grupo na noite de 17/12/2026.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.douradosnews.com.br/dourados/2026/12/18/adolescente-de-13-anos-e-esfaqueado-e-quatro-menores-sao-apreendidos.html",
+    "veiculo": "Dourados News",
+    "tipo": "midia_local",
+    "data": "2026-12-18"
+   },
+   {
+    "url": "https://midiamax.com.br/policia/2026/adolescente-13-anos-atraido-emboscada-esfaqueado-aldeia-dourados/",
+    "veiculo": "Midiamax",
+    "tipo": "midia_local",
+    "data": "2026-12-18",
+    "verificado_navegador": "2026-12-29"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "mura-liderancas-ameacadas-autazes-2026-12",
+  "titulo": "Quatorze lideranças Mura são ameaçadas em Autazes, e saúde indígena perde viaturas",
+  "data_inicio": "2026-12-19",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "data_estimada": true,
+  "nota_data": "O acidente foi na noite de 19/12/2026; as ameaças vieram depois dele, sem data exata nas fontes. O MPF já tratava delas em 22/12.",
+  "local": {
+   "municipio": "Autazes",
+   "uf": "AM",
+   "regiao": null,
+   "terra_indigena": "TIs Baixo Madeira e Murutinga"
+  },
+  "povos": [
+   "Mura"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 14,
+   "max": 14,
+   "unidade": "atingidos",
+   "observacao": "Quatorze lideranças com a segurança ameaçada, entre elas a tuxaua Rosiney Rodrigues Mota, da aldeia Tauary. As fontes não descrevem violência física contra elas nem falam em ameaça de morte."
+  },
+  "outras_violencias": [
+   {
+    "tipo": "indireta",
+    "min": null,
+    "max": null,
+    "unidade": "atingidos",
+    "observacao": "A Sesai recolheu as viaturas que atendiam a região, o que comprometeu o atendimento nas aldeias. As fontes não dizem quantas pessoas ficaram sem atendimento."
+   }
+  ],
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Em 22/12/2026, o MPF enviou ofícios urgentes à Polícia Federal, ao DSEI Manaus e à Secretaria de Segurança do Amazonas; a Funai pediu avaliação de risco e inquérito. O DSEI afastou a tuxaua da função de condutora.",
+  "resumo": "Depois de um acidente de trânsito com morte na AM-254, na noite de 19/12, moradores da região depredaram a viatura da saúde indígena e passaram a ameaçar a tuxaua que a dirigia e lideranças das TIs Baixo Madeira e Murutinga.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://amazonas1.com.br/mpf-apura-morte-na-am-254-depredacao-de-viatura-e-ameacas-a-indigenas-em-autazes/",
+    "veiculo": "Portal AM1",
+    "tipo": "midia_local",
+    "data": "2026-12-28"
+   },
+   {
+    "url": "https://www.riosdenoticias.com.br/mpf-investiga-acidente-com-morte-em-autazes-e-ameacas-contra-14-liderancas-indigenas-mura/",
+    "veiculo": "Rios de Notícias",
+    "tipo": "midia_local",
+    "data": "2026-12-28"
+   },
+   {
+    "url": "https://segundoasegundo.com.br/2026/12/quatorze-liderancas-mura-sao/",
+    "veiculo": "Segundo a Segundo",
+    "tipo": "midia_local",
+    "data": "2026-12-29"
+   },
+   {
+    "url": "https://bncamazonas.com.br/municipios/motorista-e-afastada-e-mpf-apura-ameacas-a-indigenas-muras-no-am/",
+    "veiculo": "BNC Amazonas",
+    "tipo": "midia_local",
+    "data": "2026-12-29"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "tuxaua e lideranças Mura"
+ },
+ {
+  "id": "cridieli-lopes-japora-2026",
+  "titulo": "Companheiro mata Cridiéli Lopes, de 16 anos, em Japorã",
+  "data_inicio": "2026-12-25",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Japorã",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "TI Yvy Katu"
+  },
+  "povos": [
+   "Guarani Nhandeva"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Adolescente indígena de 16 anos; deixou um filho pequeno (as fontes divergem: 2 ou 3 anos). As matérias do crime não dizem o povo: o registro segue a TI Yvy Katu, dos Guarani Nhandeva (Campo Grande News, 18/09/2025). As fontes divergem sobre como o ferimento foi causado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "violencia_interna": true,
+  "situacao": "O companheiro, Richar Javier Taboada Farina, de 19 anos, foi detido por seguranças da comunidade e preso em flagrante por feminicídio; a prisão virou preventiva na audiência de custódia. Ele alega acidente durante uma briga, depois de ela tentar esfaqueá-lo; ao cacique, admitiu ter usado um canivete. Familiares relataram ameaças anteriores, que não tinham sido levadas às autoridades.",
+  "resumo": "O companheiro de Cridiéli Lopes a matou no dia de Natal, na área da Yvy Katu, perto da aldeia Porto Lindo. A Polícia Civil trata o caso como feminicídio.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://correiodoestado.com.br/cidades/2026/12/28/suspeito-acidente-morte-adolescente-indigena.html",
+    "veiculo": "Correio do Estado",
+    "tipo": "midia_local",
+    "data": "2026-12-28"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/rapaz-diz-que-matou-garota-de-16-anos-por-acidente-durante-briga",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2026-12-28"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/suspeito-de-feminicidio-procurou-ajuda-de-vizinhos-apos-matar-adolescente",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2026-12-26"
+   },
+   {
+    "url": "https://www.voxms.com.br/policia/ms-chega-a-35-feminicidios-em-2026-com-morte-de-adolescente-indigena",
+    "veiculo": "VoxMS",
+    "tipo": "midia_local",
+    "data": "2026-12-27"
+   },
+   {
+    "url": "https://acritica.net/policia/adolescente-morta-aldeia-japora-companheiro-preso/",
+    "veiculo": "A Crítica",
+    "tipo": "midia_local",
+    "data": "2026-12-27"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/operacao-combate-uso-irregular-de-agrotoxicos-em-terra-indigena-de-ms",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2025-09-18"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "gabriel-oliveira-nu-pora-2026",
+  "titulo": "Gabriel da Silva Oliveira é morto a facadas na área Ñu Porã, em Dourados",
+  "data_inicio": "2026-12-25",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Dourados",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "TI Dourados-Amambaipeguá III — aldeia Ñu Porã"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Tinha 34 anos. Duas das fontes o chamam de indígena, sem dizer o povo."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "A companheira, de 34 anos, foi presa em flagrante. Ela nega e fala em invasores, hipótese sem respaldo, segundo a polícia; duas testemunhas a contradizem. A faca não foi encontrada.",
+  "resumo": "Gabriel foi atingido no pescoço, socorrido pelo Samu e morreu na UPA. A Polícia Civil aponta a companheira como autora.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/homem-e-morto-com-2-facadas-no-pescoco-e-companheira-e-suspeita",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2026-12-25"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/mulher-que-alegou-ter-saido-para-comprar-bebida-e-presa-por-matar-companheiro",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2026-12-25"
+   },
+   {
+    "url": "https://acritica.net/policia/esposa-presa-morte-indigena-dourados/",
+    "veiculo": "A Crítica",
+    "tipo": "midia_local",
+    "data": "2026-12-25"
+   },
+   {
+    "url": "https://www.douranews.com.br/policia/2026/12/25/indigena-morre-a-facadas-em-area-de-ocupacao.html",
+    "veiculo": "Douranews",
+    "tipo": "midia_local",
+    "data": "2026-12-25"
    }
   ],
   "status": "aprovado",
