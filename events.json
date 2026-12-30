@@ -122,6 +122,48 @@
   ]
  },
  {
+  "id": "epidemias-piratininga-1554",
+  "titulo": "Epidemias matam indígenas reunidos pelos jesuítas em São Paulo",
+  "data_inicio": "1554",
+  "data_fim": "1563",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "SP",
+   "regiao": "Planalto de Piratininga e litoral da capitania de São Vicente",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupiniquim"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número total. Na epidemia de 1554 morreram três chefes e muitos outros homens e mulheres já cristianizados (carta jesuítica citada por Monteiro). Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "A primeira grande epidemia se espalhou pelo interior da capitania em 1554, ano da fundação do colégio jesuíta de São Paulo de Piratininga. No começo dos anos 1560, durante a guerra dos colonos contra os Tupiniquim, surtos de varíola e sarampo atingiram São Vicente. Monteiro liga as mortandades à concentração dos indígenas nos aldeamentos. A fonte lida não aponta transmissão intencional.",
+  "fontes": [
+   {
+    "url": "https://www.cambridge.org/core/books/blacks-of-the-land/transformation-of-indigenous-sao-paulo-in-the-sixteenth-century/82FD65E00BE21FE1DB47244BF742530F",
+    "veiculo": "John M. Monteiro, Blacks of the Land (edição em inglês de Negros da Terra), cap. 1, Cambridge University Press",
+    "tipo": "artigo",
+    "data": "2018"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "Monteiro data a primeira epidemia de 1554 e os surtos de varíola e sarampo do começo dos anos 1560; o ano final segue os conflitos de 1560 a 1563 descritos por ele."
+ },
+ {
   "id": "guerra-dos-aimores",
   "titulo": "Guerra contra os Aimorés",
   "data_inicio": "1555",
@@ -492,6 +534,52 @@
   ]
  },
  {
+  "id": "guerra-justa-carijo-1585",
+  "titulo": "Colonos de São Vicente aprovam guerra aos Carijó para obter escravizados",
+  "data_inicio": "1585",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": null,
+   "regiao": "Capitania de São Vicente (SP); a expedição foi por mar até Paranaguá (atual PR)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Guarani (Carijó)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Sem número de capturados. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Moradores de São Vicente, Santos e São Paulo pediram ao capitão-mor Jerônimo Leitão uma guerra contra os Carijó. Antes de acusar os indígenas da morte de mais de 150 brancos em quarenta anos, a petição expunha a falta de escravizados: 2.000 tinham morrido de doenças em seis anos. A reunião das câmaras decidiu repartir os capturados entre as três vilas. Para Monteiro, os colonos queriam uma situação que lhes permitisse capturar sem restrição. Leitão já tinha atacado os Temiminó em 1581.",
+  "fontes": [
+   {
+    "url": "https://www.cambridge.org/core/books/blacks-of-the-land/transformation-of-indigenous-sao-paulo-in-the-sixteenth-century/82FD65E00BE21FE1DB47244BF742530F",
+    "veiculo": "John M. Monteiro, Blacks of the Land (edição em inglês de Negros da Terra), cap. 1, Cambridge University Press",
+    "tipo": "artigo",
+    "data": "2018"
+   },
+   {
+    "url": "https://seer.ufrgs.br/index.php/EspacoAmerindio/article/download/19732/13847/88875",
+    "veiculo": "Glória Kok, \"A presença indígena nas capelas da capitania de São Vicente (século XVII)\", Espaço Ameríndio 5(2), 2011",
+    "tipo": "artigo",
+    "data": "2011"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "santidade-jaguaripe-destruicao",
   "titulo": "Governo da Bahia manda destruir a Santidade de Jaguaripe e devolver os seguidores aos senhores",
   "data_inicio": "1585",
@@ -532,6 +620,57 @@
   "lideranca": null,
   "nota_data": "O artigo situa a Santidade entre 1585 e 1595 e não dá a data das expedições; adotou-se 1585.",
   "data_estimada": true
+ },
+ {
+  "id": "planalto-paulista-colonos-1590",
+  "titulo": "Colonos de São Paulo destroem ou escravizam a população indígena em volta da vila",
+  "data_inicio": "1590",
+  "data_fim": "1595",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "SP",
+   "regiao": "Raio de ao menos 60 km em torno da vila de São Paulo",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupiniquim",
+   "Guaianá",
+   "Guarulhos"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. Segundo Monteiro, as expedições destruíram ou escravizaram a população nativa num raio de ao menos 60 km da vila. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Entre 1590 e 1595, expedições punitivas dos colonos destruíram ou escravizaram a população indígena num raio de ao menos 60 km de São Paulo. As principais vítimas foram os Tupiniquim, antigos aliados dos portugueses; os Guaianá e os Guarulhos se retiraram para o vale do Paraíba ou para além da serra da Cantareira. Os ataques vieram depois que aldeias do sertão e do aldeamento de Pinheiros se uniram contra as expedições de captura e a presença dos colonos.",
+  "fontes": [
+   {
+    "url": "https://www.cambridge.org/core/books/blacks-of-the-land/transformation-of-indigenous-sao-paulo-in-the-sixteenth-century/82FD65E00BE21FE1DB47244BF742530F",
+    "veiculo": "John M. Monteiro, Blacks of the Land (edição em inglês de Negros da Terra), cap. 1, Cambridge University Press",
+    "tipo": "artigo",
+    "data": "2018"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO. Parte da população foi escravizada, sem número na fonte."
+   }
+  ]
  },
  {
   "id": "repressao-tupinamba-maranhao-1617",
@@ -687,9 +826,9 @@
   "tipo": "agressao_fisica",
   "vitimas": {
    "min": 4000,
-   "max": 30000,
+   "max": null,
    "unidade": "escravizados",
-   "observacao": "ESCRAVIZAÇÃO (captura e venda em São Paulo). ESTIMATIVA. Piso documental: no ataque à redução de San Antonio (30/01/1629), os bandeirantes levaram o cacique \"e mais 4 mil índios\" (informe de Manuel Juan de Morales, 1636, citado por Mana, 2022). Donato (1996), citado pela Wikipedia em espanhol, calcula cerca de 5.000 capturados em 1628–1629, dos quais só cerca de 1.200 chegaram a São Paulo. Máximo: cerca de 30.000 escravizados de 1590 a 1630 nas ofensivas às reduções (Balhana, Machado e Westphalen, 1969, citados por Gutiérrez, 2006). Romário Martins fala em 60.000 vendidos e 15.000 mortos, números que Gutiérrez chama de \"evidente exagero\"; ele conclui que \"não há estimativas confiáveis\"."
+   "observacao": "ESCRAVIZAÇÃO (captura e venda em São Paulo). ESTIMATIVA. Piso documental: no ataque à redução de San Antonio (30/01/1629), os bandeirantes levaram o cacique \"e mais 4 mil índios\" (informe de Manuel Juan de Morales, 1636, citado por Mana, 2022). Donato (1996), citado pela Wikipedia em espanhol, calcula cerca de 5.000 capturados em 1628–1629, dos quais só cerca de 1.200 chegaram a São Paulo. Não há total confiável para 1628–1632: a estimativa de cerca de 30.000 escravizados (Balhana, Machado e Westphalen, 1969, citados por Gutiérrez, 2006) cobre um período maior, de 1590 a 1630. Romário Martins fala em 60.000 vendidos e 15.000 mortos, números que Gutiérrez chama de \"evidente exagero\"; ele conclui que \"não há estimativas confiáveis\". O jesuíta Ruiz de Montoya estimou de 33.000 a 55.000 capturados no Guairá, no Tape e no Itatim somados, entre 1628 e 1641 (Monteiro, 1994, citado por Kok, 2011), sem separar as regiões."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
@@ -720,6 +859,12 @@
     "veiculo": "Wikipedia (es) — Historia de las misiones jesuíticas del Paraguay",
     "tipo": "wikipedia",
     "data": null
+   },
+   {
+    "url": "https://seer.ufrgs.br/index.php/EspacoAmerindio/article/download/19732/13847/88875",
+    "veiculo": "Glória Kok, \"A presença indígena nas capelas da capitania de São Vicente (século XVII)\", Espaço Ameríndio 5(2), 2011",
+    "tipo": "artigo",
+    "data": "2011"
    }
   ],
   "imagem": null,
@@ -818,7 +963,7 @@
    "min": 10000,
    "max": 20000,
    "unidade": "escravizados",
-   "observacao": "ESCRAVIZAÇÃO. ESTIMATIVA: a expedição de 1636 (160 mamelucos e 1.000 tupis) teria capturado 10.000 indígenas (Donato, 1996, citado pela Wikipedia em espanhol); Raposo Tavares levou a São Paulo \"cerca de 20 mil\" Guarani (Décio Freitas, citado pelo Brasil de Fato). As duas são estimativas de segunda mão."
+   "observacao": "ESCRAVIZAÇÃO. ESTIMATIVA: a expedição de 1636 (160 mamelucos e 1.000 tupis) teria capturado 10.000 indígenas (Donato, 1996, citado pela Wikipedia em espanhol); Raposo Tavares levou a São Paulo \"cerca de 20 mil\" Guarani (Décio Freitas, citado pelo Brasil de Fato). As duas são estimativas de segunda mão. Nenhum trabalho acadêmico lido confirma esses totais para o Tape; Strassburger (2025) diz que a bandeira escravizou \"grande parte\" da população das reduções, sem número. O jesuíta Ruiz de Montoya estimou de 33.000 a 55.000 capturados no Guairá, no Tape e no Itatim somados, entre 1628 e 1641 (Monteiro, 1994, citado por Kok, 2011), sem separar as regiões."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
@@ -826,6 +971,12 @@
   "situacao": "Processo histórico, sem responsabilização.",
   "resumo": "A partir de dezembro de 1636, a bandeira de Antônio Raposo Tavares atacou a redução de Jesus Maria e outras reduções jesuíticas do Tape, \"mutilando e matando homens, mulheres e crianças\", e ficou quatro meses na região capturando Guarani para escravizar em São Paulo.",
   "fontes": [
+   {
+    "url": "https://repositorio.unipampa.edu.br/bitstreams/78977e0b-dcdd-4cc3-891f-666d8bd4905c/download",
+    "veiculo": "Ricardo C. Strassburger, \"Reduções jesuíticas do Vale do Rio Pardo\", trabalho de conclusão de curso, Unipampa, 2025 (cita Cortesão, 1969, e Porto, 1943)",
+    "tipo": "artigo",
+    "data": "2025"
+   },
    {
     "url": "https://es.wikipedia.org/wiki/Batalla_de_Mboror%C3%A9",
     "veiculo": "Wikipedia (es) — Batalla de Mbororé (cita Donato, 1996)",
@@ -843,6 +994,12 @@
     "veiculo": "Wikipedia (es) — Historia de las misiones jesuíticas del Paraguay",
     "tipo": "wikipedia",
     "data": null
+   },
+   {
+    "url": "https://seer.ufrgs.br/index.php/EspacoAmerindio/article/download/19732/13847/88875",
+    "veiculo": "Glória Kok, \"A presença indígena nas capelas da capitania de São Vicente (século XVII)\", Espaço Ameríndio 5(2), 2011",
+    "tipo": "artigo",
+    "data": "2011"
    }
   ],
   "imagem": null,
@@ -859,13 +1016,13 @@
    },
    {
     "tipo": "territorio",
-    "min": null,
+    "min": 3,
     "max": null,
     "unidade": "aldeias",
-    "observacao": "Jesus Maria, San Cristóbal e outras reduções do Tape foram destruídas ou abandonadas (Wikipedia em espanhol), sem contagem consolidada."
+    "observacao": "Ao menos três reduções atacadas e destruídas: Jesus Maria, São Joaquim e São Cristóvão, esta invadida no Natal e incendiada depois de mais de quatro horas de resistência (Strassburger, 2025). Outras foram destruídas ou abandonadas, sem contagem consolidada."
    }
   ],
-  "nota_data": "As fontes divergem quanto ao ano do ataque a Jesus Maria: dezembro de 1636 (Brasil de Fato) ou 3 de dezembro de 1637 (Wikipedia em espanhol).",
+  "nota_data": "As fontes divergem quanto ao ano do ataque a Jesus Maria: dezembro de 1636 (Strassburger, 2025, e Brasil de Fato) ou 3 de dezembro de 1637 (Wikipedia em espanhol).",
   "data_estimada": false
  },
  {
@@ -928,9 +1085,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 400,
+   "min": 900,
    "max": null,
-   "observacao": "ESTIMATIVA MÍNIMA (piso documental): só no massacre dos Paiacu no rio Jaguaribe (agosto de 1699), a tropa de Morais Navarro \"liquidou de uma só vez mais de 400 índios\", segundo Maia (Tempo, 2013), que cita Puntoni (A Guerra dos Bárbaros, 2002, p. 245). O total da guerra, que durou cerca de 70 anos, é desconhecido e muito maior; não foram encontrados números acadêmicos para outros episódios (Açu, Orobó, Aporá)."
+   "observacao": "ESTIMATIVA MÍNIMA (piso documental): soma de dois massacres com card próprio, o dos Anaió no São Francisco (c. 1676, cerca de 500 mortos) e o dos Paiacu no Jaguaribe (1699, mais de 400). O total da guerra, que durou cerca de 70 anos, é desconhecido e muito maior."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
@@ -968,6 +1125,18 @@
     "veiculo": "Lígio de Oliveira Maia, Tempo 19(35), 2013 (SciELO)",
     "tipo": "artigo",
     "data": "2013"
+   },
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   },
+   {
+    "url": "https://seer.assis.unesp.br/index.php/facesdahistoria/article/download/1938/1794/",
+    "veiculo": "Paulo Robério Ferreira Silva, artigo sobre a guerra contra os Anaió no rio São Francisco, Faces da História (Unesp), 2021",
+    "tipo": "artigo",
+    "data": "2021"
    }
   ],
   "status": "aprovado",
@@ -976,12 +1145,256 @@
   "outras_violencias": [
    {
     "tipo": "agressao_fisica",
-    "min": 300,
+    "min": 1750,
     "max": null,
-    "observacao": "ESCRAVIZAÇÃO (captura e trabalho forçado). ESTIMATIVA MÍNIMA (piso documental): 300 Paiacu aprisionados no massacre do Jaguaribe (1699), segundo Maia (Tempo, 2013), citando Puntoni (2002, p. 245). O número total de escravizados na guerra é desconhecido.",
+    "observacao": "ESCRAVIZAÇÃO (captura e trabalho forçado). ESTIMATIVA MÍNIMA (piso documental): cerca de 1.500 Maracá enviados para venda em Salvador (1672) e mais de 250 Paiacu capturados no Jaguaribe (1699), ambos com card próprio. O total é desconhecido.",
     "unidade": "escravizados"
    }
-  ]
+  ],
+  "fora_do_placar": "os números deste card são a soma de episódios da guerra que têm card próprio e já entram no placar."
+ },
+ {
+  "id": "jandui-filhos-principal-presos-1662",
+  "titulo": "João Fernandes Vieira manda prender a ferros dois filhos do principal dos Janduí",
+  "data_inicio": "1662",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": null,
+   "regiao": "Sertões da Paraíba e do Rio Grande (atual RN)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Janduí"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": 2,
+   "unidade": "presos",
+   "observacao": "Dois filhos do principal, presos a ferros e mandados para Portugal (Medeiros, 2009, p. 339). A fonte não descreve outra violência física."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Quando governou a Paraíba, João Fernandes Vieira mandou prender a ferros dois filhos do principal dos Janduí e os enviou a Portugal. Os Janduí romperam com os portugueses. Em 1662, o capitão-mor da Paraíba defendia fazer-lhes guerra para que \"se extinguissem de uma vez por todas\", e a rainha prometeu pólvora, armas e munições.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A fonte não data a prisão; 1662 é o ano das cartas da rainha que a mencionam. A prisão é anterior."
+ },
+ {
+  "id": "maraca-cativos-salvador-1672",
+  "titulo": "Cerca de 1.500 Maracá são escravizados e enviados para venda em Salvador",
+  "data_inicio": "1672",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "BA",
+   "regiao": "Sertão do Recôncavo baiano",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Maracá"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1500,
+   "max": 1500,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. \"Cerca de mil e quinhentos\" (Medeiros, 2009, p. 333)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Nas jornadas ao sertão do Recôncavo, comandadas principalmente por paulistas, cerca de 1.500 Maracá foram capturados em 1672 e enviados a Salvador para serem vendidos. Os colonos justificavam as expedições pelos ataques a vilas como Cairu, Camamu e Boipeba.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "anaio-massacre-sao-francisco-1676",
+  "titulo": "Tropa da Casa da Torre mata cerca de 500 Anaió que tinham se rendido",
+  "data_inicio": "1676",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": null,
+   "regiao": "Interior ao norte do rio São Francisco, a seis ou sete jornadas da região do rio Salitre (BA)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Anaió"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 500,
+   "max": 550,
+   "unidade": "pessoas",
+   "observacao": "Número aproximado: \"quase quinhentos\" homens mortos depois de se renderem, segundo o padre Martinho de Nantes, que acompanhou a tropa mas não assistiu à matança. O máximo soma os \"cerca de cinqüenta\" mortos no combate anterior, no rio Salitre. Silva (2021) fala em \"mais de quinhentos\"."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Depois de um combate no rio Salitre, a tropa do coronel Francisco Dias de Ávila, senhor da Casa da Torre, perseguiu os Anaió até um lago ao norte do rio São Francisco. Quase sem armas e com fome, eles se renderam com a condição de que lhes poupassem a vida. Os portugueses os amarraram e \"dois dias depois mataram, a sangue frio, todos os homens de arma, em número de quase quinhentos, e fizeram escravos seus filhos e mulheres\", escreveu o padre Martinho de Nantes, que acompanhou a expedição e chamou a matança de \"injusta e cruel\".",
+  "fontes": [
+   {
+    "url": "https://bdor.sibi.ufrj.br/bitstream/doc/417/1/368%20PDF%20-%20OCR%20-%20RED.pdf",
+    "veiculo": "Martinho de Nantes, \"Relação de uma missão no rio São Francisco\", tradução e comentários de Barbosa Lima Sobrinho, Ed. Nacional (Brasiliana 368), 1979 (original de 1706)",
+    "tipo": "artigo",
+    "data": "1979"
+   },
+   {
+    "url": "https://seer.assis.unesp.br/index.php/facesdahistoria/article/download/1938/1794/",
+    "veiculo": "Paulo Robério Ferreira Silva, artigo sobre a guerra contra os Anaió no rio São Francisco, Faces da História (Unesp), 2021",
+    "tipo": "artigo",
+    "data": "2021"
+   },
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO. Os filhos e as mulheres dos mortos, sem número em Nantes. A patente de Domingos Rodrigues de Carvalho fala em 600 prisioneiros, \"entre homens, mulheres e meninos\", e Medeiros, em cerca de quinhentos cativos numa expedição de 1677. Como esses números podem incluir os homens mortos depois, não entram na soma."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "Nantes não dá o ano, mas conta que, logo depois, encontrou em Salvador o governo provisório que durou de novembro de 1675 a março de 1678. A patente de Domingos Rodrigues de Carvalho data de 1676 o combate no Salitre, e o envio de pólvora e balas é de 18 de junho de 1676. Medeiros cita expedições em 1676 e 1677; Silva situa a matança no fim da guerra, em 1679, o que não combina com o relato de Nantes."
+ },
+ {
+  "id": "cariri-canabrava-massacre-1678",
+  "titulo": "Tropa portuguesa mata de 100 a 180 Cariri que tinham se rendido em Canabrava",
+  "data_inicio": "1678",
+  "data_fim": "1679",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "BA",
+   "regiao": "Canabrava, a cerca de setenta léguas de Salvador",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Cariri"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 100,
+   "max": 180,
+   "unidade": "pessoas",
+   "observacao": "O padre Martinho de Nantes dá dois números: \"cerca de cem de seus homens de armas\" (p. 3) e \"cerca de cento e oitenta homens de guerra\" (p. 55)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O tribunal da Relação, na Bahia, mandou libertar os capturados, defendidos pelo padre Anastácio e por jesuítas. Nantes conta que o comandante e outros portugueses ainda levaram algumas mulheres. Não há registro de punição pelas mortes.",
+  "resumo": "Com autorização do governador, obtida com acusações que Nantes considerou exageradas, uma tropa portuguesa atacou os Cariri de Canabrava por motivo \"muito pouco justo\". Eles entregaram as armas \"sob palavra dos portugueses\", que \"os mataram a sangue-frio\" e levaram mulheres e filhos a Salvador para repartir como escravizados.",
+  "fontes": [
+   {
+    "url": "https://bdor.sibi.ufrj.br/bitstream/doc/417/1/368%20PDF%20-%20OCR%20-%20RED.pdf",
+    "veiculo": "Martinho de Nantes, \"Relação de uma missão no rio São Francisco\", tradução e comentários de Barbosa Lima Sobrinho, Ed. Nacional (Brasiliana 368), 1979 (original de 1706)",
+    "tipo": "artigo",
+    "data": "1979"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 500,
+    "max": 500,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO. Mulheres e filhos dos mortos, \"em número de cerca de quinhentos\". Foram libertados pela Relação da Bahia e reconduzidos às aldeias."
+   },
+   {
+    "tipo": "territorio",
+    "min": null,
+    "max": null,
+    "unidade": "aldeias",
+    "observacao": "As aldeias foram incendiadas, sem número na fonte."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "Nantes não dá o ano; Frederico Edelweiss, citado nas notas da edição de 1979, calcula que a guerra foi de 1678 para 1679."
+ },
+ {
+  "id": "anaio-matias-cardoso-1684",
+  "titulo": "Tropas de Matias Cardoso e Marcelino Coelho fazem guerra aos Anaió no São Francisco",
+  "data_inicio": "1684",
+  "data_fim": "1688",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MG",
+   "regiao": "Rio São Francisco, entre os rios Verde e Carinhanha (norte de MG e sul da BA)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Anaió"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. O filho de Matias Cardoso escreveu em 1721 que o pai \"destruiu e extinguiu\" os indígenas que impediam o povoamento; três aldeias Anaió ainda aparecem em mapa posterior. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Contratado por Antônio Guedes de Brito, dono de imensas terras no sertão, e autorizado por carta patente de 12 de maio de 1684, o paulista Matias Cardoso fez guerra aos Anaió por cerca de quatro anos, com o baiano Marcelino Coelho. Em 1690, vinte paulistas liderados por ele receberam sesmarias na região.",
+  "fontes": [
+   {
+    "url": "https://seer.assis.unesp.br/index.php/facesdahistoria/article/download/1938/1794/",
+    "veiculo": "Paulo Robério Ferreira Silva, artigo sobre a guerra contra os Anaió no rio São Francisco, Faces da História (Unesp), 2021",
+    "tipo": "artigo",
+    "data": "2021"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "hilario-souza-guerras-1686",
@@ -1076,6 +1489,46 @@
   ]
  },
  {
+  "id": "jandui-guerra-acu-1687",
+  "titulo": "Governo-geral manda degolar os Janduí \"até os extinguir\" na guerra do Açu",
+  "data_inicio": "1687",
+  "data_fim": "1692-04-10",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RN",
+   "regiao": "Ribeira do Açu e sertões do Rio Grande, da Paraíba e do Ceará",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Janduí"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número de mortos. Em 1692, os Janduí disseram ter 22 aldeias, com 13 a 14 mil pessoas. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Em março de 1688, o governador-geral do Brasil mandou o capitão-mor dos paulistas, Manuel de Abreu Soares, fazer guerra aos indígenas do Rio Grande, \"degolando-os, e seguindo-os até os extinguir\". O governo alegava a morte de 46 vaqueiros. A guerra durou até 10 de abril de 1692, quando enviados do principal Canindé negociaram em Salvador um tratado de paz, com liberdade e dez léguas de terra em volta de cada aldeia.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "guerra-justa-caicai-guarati-1691",
   "titulo": "\"Guerra justa\" contra os Caicai e os Guarati",
   "data_inicio": "1691",
@@ -1124,6 +1577,48 @@
     "observacao": "Mortes na guerra, sem número."
    }
   ]
+ },
+ {
+  "id": "anace-guerra-cativeiro-1695",
+  "titulo": "Guerra no Ceará termina com venda e cativeiro dos Anacé",
+  "data_inicio": "1695",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "CE",
+   "regiao": "Capitania do Ceará",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Anacé"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O rei pediu pareceres em 1695 e 1696 para julgar se a guerra tinha sido justa. A fonte não informa a decisão.",
+  "resumo": "Moradores quiseram expulsar os Anacé do lugar onde tinham sido assentados, ao norte de Fortaleza, embora eles tivessem lutado ao lado dos portugueses, contou o ex-capitão-mor Fernão Carrilho. Na guerra que se seguiu, indígenas foram capturados e vendidos. Em 12 de dezembro de 1695, o rei ordenou que, se a guerra tivesse sido injusta, lhes devolvessem a liberdade.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "1695 é o ano da carta do rei que trata da guerra; ela pode ter começado antes."
  },
  {
   "id": "caicai-itapecuru-1695",
@@ -1211,6 +1706,121 @@
     "max": null,
     "unidade": "escravizados",
     "observacao": "ESCRAVIZAÇÃO: cativos levados à ilha de Joanes e crianças repartidas entre os soldados, sem número. A fonte não deixa claro se todos eram Guanaré."
+   }
+  ]
+ },
+ {
+  "id": "paxicu-mulher-paulistas-1696",
+  "titulo": "Paulistas capturam a mulher do capitão indígena Paxicú e outras pessoas",
+  "data_inicio": "1696",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PE",
+   "regiao": "Riacho dos Cabaços, sertão de Pernambuco",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Mínimo lógico: a mulher de Paxicú e ao menos mais uma pessoa (\"entre outros\")."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Em dezembro de 1696, o governador-geral mandou Domingos Jorge Velho apresentar a ordem alegada ou devolver a mulher de Paxicú. A fonte não informa se ela foi devolvida.",
+  "resumo": "Paulistas do terço de Domingos Jorge Velho atacaram o rancho do capitão indígena Paxicú, que estava em paz, e capturaram sua mulher e outras pessoas. Disseram ter ordem do rei para escravizar todos os que não fossem batizados e aldeados.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "Dezembro de 1696 é a data da carta do governador-geral que relata o ataque."
+ },
+ {
+  "id": "paiacu-massacre-jaguaribe-1699",
+  "titulo": "Terço dos paulistas mata mais de 400 Paiacu no massacre do Jaguaribe",
+  "data_inicio": "1699-08-04",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "CE",
+   "regiao": "Ribeira do Jaguaribe",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Paiacu"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 400,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "\"Mais de quatrocentos\" mortos, número repetido na devassa de 1699 (Medeiros, 2009), por Maia (2013), por Silva (2015) e por Oliveira e Carvalho (2025)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O vigário do Ceará abriu devassa, e Navarro foi excomungado em 23/09/1699. Em dezembro de 1700, o rei mandou prendê-lo e libertar os Paiacu capturados. As fontes lidas não informam se ele foi punido.",
+  "resumo": "O mestre de campo Manuel Álvares de Morais Navarro chamou os Paiacu, que viviam em paz numa aldeia missionária, para uma suposta expedição conjunta e pediu que levassem mulheres e filhos. Recebido com festa, matou a tiro o principal Jenipapoaçu, sinal para a tropa atacar. Mais de 400 pessoas morreram e centenas foram capturadas. Navarro alegou que os Paiacu preparavam uma cilada; missionários e testemunhas da devassa disseram que estavam em paz.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   },
+   {
+    "url": "https://www.scielo.br/j/tem/a/mxP65FjW7mY5SGRDptjmN6f/?lang=pt",
+    "veiculo": "Lígio de Oliveira Maia, Tempo 19(35), 2013 (SciELO)",
+    "tipo": "artigo",
+    "data": "2013"
+   },
+   {
+    "url": "https://repositorio.ufrn.br/server/api/core/bitstreams/af1dcb7b-1e9c-4ed6-b459-757dc48c1723/content",
+    "veiculo": "Tyego Franklim da Silva, \"A ribeira da discórdia: terras, homens e relações de poder na territorialização do Assu colonial (1680-1720)\", dissertação, UFRN, 2015",
+    "tipo": "artigo",
+    "data": "2015"
+   },
+   {
+    "url": "https://repositorio.ufc.br/ri/bitstream/riufc/21866/1/2016_tese_rrsilva.pdf",
+    "veiculo": "Rafael Ricarte da Silva, \"A capitania do Siará Grande nas dinâmicas do Império português\", tese, UFC, 2016",
+    "tipo": "artigo",
+    "data": "2016"
+   },
+   {
+    "url": "https://periodicos.ufrn.br/espacialidades/article/download/38831/21006/147787",
+    "veiculo": "Almir Leal de Oliveira e Reinaldo Forte Carvalho, \"Deslocamentos e conflitos\", Revista Espacialidades (UFRN) 21(1), 2025",
+    "tipo": "artigo",
+    "data": "2025"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Jenipapoaçu, principal dos Paiacu",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 250,
+    "max": 400,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO. As fontes divergem: mais de 250 (Silva, 2015), 300 (Maia, 2013) e \"outros tantos\" além dos 400 mortos (devassa de 1699, citada por Medeiros). Uma carta do rei de 15/12/1700 atribui aos Icó 400 mortos e 300 presos, com o mesmo comandante e a mesma cilada. O projeto trata como provável referência a este massacre, mas nenhuma fonte lida confirma, e por isso o episódio dos Icó não tem card próprio."
    }
   ]
  },
@@ -1367,6 +1977,229 @@
     "observacao": "Mortes sem número na mesma ação (Melo, 2011, p. 92)."
    }
   ]
+ },
+ {
+  "id": "guerra-geral-corso-1708",
+  "titulo": "Rei de Portugal ordena guerra geral aos indígenas do sertão, com morte ou venda em praça",
+  "data_inicio": "1708",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": null,
+   "regiao": "Sertões da Bahia, do Rio Grande (atual RN) e do Ceará",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos do sertão nordestino"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Ordem da Coroa, sem número de vítimas na fonte. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Política oficial da Coroa, sem responsabilização.",
+  "resumo": "No início de 1708, o rei mandou fazer guerra a todos os povos indígenas \"de corso\" (não aldeados) dos sertões da Bahia, do Rio Grande e do Ceará. O parecer do Conselho Ultramarino, de 14 de dezembro de 1707, dizia que se havia de \"matar a todos os que lhes resistirem\" e escravizar os que se rendessem, \"os quais se venderão em praça pública\", com parte do dinheiro para a Fazenda Real. A Coroa atendia a uma queixa do governador de Pernambuco sobre ataques a moradores.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO. A ordem previa vender em praça os que se rendessem; sem número."
+   }
+  ]
+ },
+ {
+  "id": "ico-bandeira-apodi-1711",
+  "titulo": "Bandeira do Apodi captura mulheres e meninos Icó aldeados em paz",
+  "data_inicio": "1711",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PB",
+   "regiao": "Rio do Peixe",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Icó"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 4,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Mínimo lógico de \"as mulheres e alguns meninos\" (ao menos duas pessoas de cada); o número não consta da fonte."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Em 1711, o rei mandou punir os responsáveis e devolver os capturados; em 1713 e 1716, ainda cobrava o resultado da devassa. A fonte não informa o desfecho.",
+  "resumo": "Uma bandeira vinda do Apodi atacou os Icó, que estavam aldeados e em paz no rio do Peixe, e levou como cativos as mulheres e alguns meninos.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "1711 é o ano da carta do rei que trata do ataque."
+ },
+ {
+  "id": "cabore-mulheres-acu-1712",
+  "titulo": "Moradores do Açu capturam mulheres Caboré e as levam para as minas",
+  "data_inicio": "1712",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RN",
+   "regiao": "Ribeira do Açu",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Janduí (Caboré-Açu)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Mínimo lógico do plural; a fonte fala no \"mulherio\" de um rancho, sem número."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Moradores da ribeira do Açu atacaram os Caboré, da nação Janduí, e capturaram as mulheres de um rancho, \"que levaram para as minas\". Os indígenas se levantaram, e os portugueses responderam com guerra e novas capturas. Em setembro de 1712, a Junta das Missões de Pernambuco reconheceu que o cativeiro das mulheres tinha sido a causa do levante, mas decidiu que os prisioneiros não podiam ficar na terra.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A captura é anterior a abril de 1712, data das cartas do rei sobre o levante."
+ },
+ {
+  "id": "anace-guerra-ceara-1713",
+  "titulo": "Capitão-mor do Ceará faz guerra aos Anacé, da qual só quarenta escapam",
+  "data_inicio": "1713",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "CE",
+   "regiao": "Ribeira do Acaraú",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Anacé"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número de mortos ou presos: \"só quarenta puderam livrar-se\" (carta do capitão-mor, citada por Medeiros, 2009, p. 351, e transcrita por Ricarte da Silva, 2016, p. 139). Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O capitão-mor do Ceará acusou os Anacé da morte do mestre de campo Antônio da Cunha Souto Maior e mandou fazer guerra aos que considerou culpados, já aldeados. Ele mesmo contou ter tido \"tão feliz sucesso que só quarenta puderam livrar-se\". A fonte não separa mortos de capturados.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   },
+   {
+    "url": "https://repositorio.ufc.br/ri/bitstream/riufc/21866/1/2016_tese_rrsilva.pdf",
+    "veiculo": "Rafael Ricarte da Silva, \"A capitania do Siará Grande nas dinâmicas do Império português\", tese, UFC, 2016",
+    "tipo": "artigo",
+    "data": "2016"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A carta do capitão-mor foi discutida em 3 de abril de 1713; a guerra é anterior, depois do fim de 1712."
+ },
+ {
+  "id": "jaguaribara-guerra-ceara-1714",
+  "titulo": "Moradores e oficiais matam muitos Jaguaribara que estavam em paz no Ceará",
+  "data_inicio": "1714",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "CE",
+   "regiao": "Capitania do Ceará",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Jaguaribara"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "\"Grande mortandade\", sem número (Medeiros, 2009, p. 347). Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Em 27 de julho de 1714, o governador de Pernambuco mandou abrir devassa sobre a guerra. A fonte não informa o resultado.",
+  "resumo": "Moradores e oficiais do Ceará resolveram prender os Jaguaribara, acusados de participar do levante de 1713, embora eles estivessem em paz. Os indígenas não se deixaram prender, e houve \"grande mortandade\".",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A guerra é anterior a 21 de abril de 1714, quando foi tratada na Junta das Missões; pode ter começado em 1713."
  },
  {
   "id": "jahico-carvalho-aguiar-1714",
@@ -1677,6 +2510,48 @@
   ],
   "nota_data": "Data de saída da tropa (16/09/1719). O fim, por volta de 1720, é estimado pela duração da campanha e pela carta do ouvidor de 13/06/1720.",
   "data_estimada": true
+ },
+ {
+  "id": "jenipapoacu-igreja-jaguaribe-1721",
+  "titulo": "Tropa escraviza os Jenipapoaçu refugiados numa igreja no Jaguaribe",
+  "data_inicio": "1721",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "CE",
+   "regiao": "Ribeira do Jaguaribe",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Jenipapoaçu"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Todo o grupo refugiado na igreja, sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O governador de Pernambuco considerou a guerra injusta e mandou soltar os presos, e o vigário-geral ameaçou os captores de excomunhão. Em 1722, os indígenas continuavam cativos.",
+  "resumo": "Por ordem do capitão-mor do Ceará, uma tropa atacou os Jenipapoaçu e capturou algumas mulheres. O resto do grupo se abrigou na igreja de São João, com o missionário Antônio de Caldas Lobato. A tropa entrou, capturou todos, \"tirando debaixo do altar alguns meninos\", e repartiu os presos entre si.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A carta do rei, de 1722, situa a guerra \"no ano anterior\"."
  },
  {
   "id": "guerra-manaus-ajuricaba",
@@ -2005,6 +2880,57 @@
   "data_estimada": true
  },
  {
+  "id": "akroa-ouvidor-piaui-1745",
+  "titulo": "Tropa reunida pelo ouvidor do Piauí mata 32 Akroá e prende outros tantos",
+  "data_inicio": "1745",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PI",
+   "regiao": "Sertão do Piauí",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 32,
+   "max": 32,
+   "unidade": "pessoas",
+   "observacao": "32 mortos, segundo o próprio ouvidor-geral, que chamou os feridos de \"inumeráveis\" (Medeiros, 2009, p. 353)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O ouvidor-geral do Piauí reuniu moradores e indígenas Gueguê já aldeados para atacar os Akroá, que ocupavam terras onde havia fazendas de gado. Morreram 32 Akroá, outros 32 foram presos e muitos ficaram feridos. Depois do ataque, os Akroá aceitaram um acordo de paz.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 32,
+    "max": 32,
+    "unidade": "presos",
+    "observacao": "\"Se aprisionaram outros tantos\"; houve também feridos \"inumeráveis\", sem contagem."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "A carta do ouvidor é de agosto de 1745; o ataque é pouco anterior."
+ },
+ {
   "id": "resgate-rio-negro-1745",
   "titulo": "Tropa de resgate do rio Negro registra 1.400 escravizados",
   "data_inicio": "1745-06",
@@ -2043,6 +2969,55 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "guegue-ouvidor-piaui-1746",
+  "titulo": "Tropa do ouvidor do Piauí mata 33 Gueguê e captura 23 crianças",
+  "data_inicio": "1746",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PI",
+   "regiao": "Sertão do Piauí",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Gueguê"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 33,
+   "max": 33,
+   "unidade": "pessoas",
+   "observacao": "\"Trinta e três homens de guerra\" (carta do ouvidor-geral, citada por Medeiros, 2009, p. 354)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Enquanto esperava a decisão da Junta das Missões sobre a guerra aos Gueguê, que tinham deixado o aldeamento, o ouvidor-geral do Piauí mandou uma tropa contra eles. Ela matou 33 homens e capturou \"vinte e três pequenos\". O ouvidor propunha enforcar dez ou doze líderes no arraial, para servir de exemplo aos Akroá.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 23,
+    "max": 23,
+    "unidade": "presos",
+    "observacao": "\"Vinte e três pequenos\" capturados; a fonte não diz o destino das crianças."
+   }
+  ]
  },
  {
   "id": "guegue-abreu-bacelar-1747",
@@ -2094,6 +3069,55 @@
   ],
   "nota_data": "Ano da carta que relata a ação (06/11/1747); a data da ação não é dada. O card gomes-leite-guegue-1743 trata da bandeira anterior.",
   "data_estimada": true
+ },
+ {
+  "id": "guegue-tregua-1747",
+  "titulo": "Soldados matam Gueguê durante uma trégua no Piauí e repartem os prisioneiros",
+  "data_inicio": "1747",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PI",
+   "regiao": "Sertão do Piauí",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Gueguê"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 32,
+   "max": 36,
+   "unidade": "pessoas",
+   "observacao": "27 homens, 4 mulheres e 1 criança de peito (32). O máximo soma os 4 mortos do choque anterior, porque a fonte não diz se já estão nessa conta (Medeiros, 2009, p. 354)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Depois de um primeiro ataque, com quatro mortos, os Gueguê pediram paz, e houve trégua. Os soldados disseram ter descoberto um levante e atacaram: morreram 27 homens, quatro mulheres e uma criança de peito. Os prisioneiros foram repartidos entre a Coroa, os oficiais, os soldados e o governador, relatou o ouvidor em novembro de 1747.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 29,
+    "max": 29,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO. 29 prisioneiros; a carta descreve a partilha dos 26 restantes, incluindo a parte do rei."
+   }
+  ]
  },
  {
   "id": "pires-de-campos-bananal-1750",
@@ -2256,6 +3280,105 @@
   "lideranca": null
  },
  {
+  "id": "paraquio-prisoes-pernambuco-1759",
+  "titulo": "Tropas matam 17 Paraquió em Pernambuco e enviam prisioneiros para as galés",
+  "data_inicio": "1759",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PE",
+   "regiao": "Ribeira do Moxotó e sertão do Buíque",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Paraquió"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 17,
+   "max": 17,
+   "unidade": "pessoas",
+   "observacao": "Mortos \"no momento da prisão\" (Medeiros, 2009, p. 337)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "As prisões foram ordenadas em sentença de 22 de outubro de 1759; os autores das mortes não foram responsabilizados, até onde a fonte informa.",
+  "resumo": "Uma devassa aberta depois de um ataque na ribeira do Moxotó mandou prender os Pipipã, Xocó, Oé-Oé e Paraquió. Dezessete Paraquió foram mortos na hora da prisão. Outros 165, entre homens e mulheres, foram enviados para a aldeia dos Xukuru, e 17 considerados mais culpados foram enviados às galés e a Fernando de Noronha.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 182,
+    "max": 182,
+    "unidade": "presos",
+    "observacao": "165 levados para a aldeia de Nossa Senhora das Montanhas e 17 para as galés e Fernando de Noronha."
+   }
+  ]
+ },
+ {
+  "id": "bandeiras-jeronimo-paz-1760",
+  "titulo": "Bandeiras de Jerônimo Mendes da Paz capturam indígenas no sertão de Pernambuco",
+  "data_inicio": "1760-05",
+  "data_fim": "1760-12",
+  "precisao_data": "mes",
+  "local": {
+   "municipio": null,
+   "uf": "PE",
+   "regiao": "Ribeiras do Pajeú e do Moxotó, até o rio São Francisco",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Paraquió",
+   "Oé-Oé"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Antônio Preto, governador de um grupo que a fonte chama de \"Oaês\" (o projeto entende que são os Oé-Oé). A fonte não informa outras mortes."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Encarregado pelo governo de Pernambuco de submeter os povos que viviam fora dos aldeamentos, o sargento-mor Jerônimo Mendes da Paz mandou bandeiras contra eles. Uma \"colheu\" 170 Paraquió. Outra atacou uma maloca Oé-Oé, matou o líder Antônio Preto e prendeu 17 mulheres e crianças, usadas depois para convencer os demais a se aldear. Atraídos com presentes, eles também foram presos.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Antônio Preto, governador dos Oé-Oé",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 187,
+    "max": null,
+    "unidade": "presos",
+    "observacao": "170 Paraquió e 17 mulheres e crianças Oé-Oé; houve mais presos, sem contagem consolidada."
+   }
+  ]
+ },
+ {
   "id": "kayapo-do-sul-bandeira-santa-luzia-1767",
   "titulo": "Bandeira de mineradores de Santa Luzia ataca aldeia Kayapó do Sul e escraviza jovens",
   "data_inicio": "1767",
@@ -2305,6 +3428,48 @@
   ],
   "nota_data": "Mori (2023) não dá a data do ataque, só a do ofício que o relata (governador João Manuel de Melo, Vila Boa, 22/06/1767). O ano é inferido do ofício. O card guerra-kayapo-do-sul cobre 1742–1751.",
   "data_estimada": true
+ },
+ {
+  "id": "bandeiras-pajeu-matancas-1802",
+  "titulo": "Bandeiras fazem matanças de indígenas no Pajeú, denuncia morador",
+  "data_inicio": "1770",
+  "data_fim": "1802",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PE",
+   "regiao": "Ribeira do Pajeú e Riacho do Navio",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Em carta de 26 de fevereiro de 1802, escrita em Flores, Francisco Barbosa Nogueira denunciou que as bandeiras feitas depois das de Jerônimo da Paz tinham praticado \"somente carniçarias e desumanas matanças de índios, grandes e pequenos, machos e fêmeas, velhos e moços\". Uma delas foi confiada ao capitão Luiz da Costa Agra em 1770. Em 1801, Manuel Dias da Silva pediu licença para outra, segundo Nogueira para vingar a morte do irmão.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE) 27(1), 2009",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O período vai da bandeira de 1770, a primeira que Medeiros cita depois das de Jerônimo da Paz (1760), à carta de 1802."
  },
  {
   "id": "nova-beira-mossamedes-1780",
