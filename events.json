@@ -8899,48 +8899,6 @@
   "nota_data": "As fontes situam o caso nos anos 1930, até a extinção do posto em 1937."
  },
  {
-  "id": "pankara-tore-perseguicao-1930",
-  "titulo": "Fazendeiros proíbem o toré, expulsam famílias Pankará e queimam casa",
-  "data_inicio": "1930",
-  "data_fim": null,
-  "precisao_data": "decada",
-  "local": {
-   "municipio": null,
-   "uf": "PE",
-   "regiao": "Serra do Arapuá, Floresta",
-   "terra_indigena": "Pankará da Serra do Arapuá"
-  },
-  "povos": [
-   "Pankará"
-  ],
-  "tipo": "territorio",
-  "vitimas": {
-   "min": 1,
-   "max": 1,
-   "unidade": "estruturas",
-   "observacao": "Uma casa queimada; expulsões de três lugares, sem número de pessoas."
-  },
-  "natureza_contagem": "documentada",
-  "grau_confirmacao": "apurado",
-  "escala": "caso",
-  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
-  "resumo": "\"Nós batemos aqui em três lugares e expulsaram\", contou Pedro Limeira. Ele diz que puseram fogo na casa e que as pessoas ficaram só com a roupa do corpo, mas não deixaram de dançar.",
-  "fontes": [
-   {
-    "url": "https://pib.socioambiental.org/pt/Povo:Pankar%C3%A1",
-    "veiculo": "ISA — Povos Indígenas no Brasil, Pankará",
-    "tipo": "artigo",
-    "data": null
-   }
-  ],
-  "imagem": null,
-  "status": "aprovado",
-  "origem": "manual",
-  "lideranca": null,
-  "data_estimada": true,
-  "nota_data": "O relato não tem data; o ISA o situa antes da mobilização da década de 1940. A década de 1930 é estimativa do projeto."
- },
- {
   "id": "xoko-caicara-expulsao-1930",
   "titulo": "Polícia expulsa os Xokó da Caiçara, e metade do povo migra para Alagoas",
   "data_inicio": "1930",
@@ -10016,6 +9974,49 @@
   "nota_data": "Data da chegada à aldeia São João segundo o ISA; a CNV fala em \"início dos anos 1940\"."
  },
  {
+  "id": "panelao-trabalho-forcado-spi-rs",
+  "titulo": "SPI impõe trabalho coletivo obrigatório e sem pagamento aos Kaingang nos postos do Rio Grande do Sul",
+  "data_inicio": "1941",
+  "data_fim": "1967",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Postos Ligeiro, Cacique Doble, Nonoai e Guarita",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO (trabalho forçado), sem número de pessoas nas fontes consultadas. Casos com data e local têm card próprio."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em turmas vigiadas pela polícia do posto, só comia do \"panelão\" quem trabalhasse. O chefe vendia a colheita sem prestar contas. Um encarregado escreveu em 1965 que muitos fugiam para não \"viverem como escravo em suas terras\". Os Kaingang lembram o período como o \"tempo da escravidão\".",
+  "fontes": [
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O intervalo vai da instalação dos chefes do SPI nos quatro postos, entre dezembro de 1940 e janeiro de 1941, à extinção do órgão, em 1967."
+ },
+ {
   "id": "passo-grande-remocao-1941",
   "titulo": "Encarregado do SPI esvazia o Toldo do Passo Grande e arrenda as terras a particulares",
   "data_inicio": "1941",
@@ -10145,6 +10146,47 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "ligeiro-serraria-deportados-1943",
+  "titulo": "Chefe do SPI manda levar sob escolta para Curitiba três Kaingang que se opunham à serraria no Ligeiro",
+  "data_inicio": "1943-01",
+  "data_fim": "1943-03",
+  "precisao_data": "mes",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Norte do Rio Grande do Sul",
+   "terra_indigena": "Ligeiro"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 3,
+   "max": 3,
+   "unidade": "presos",
+   "observacao": "João Silvério, Francisco Rodrigues e Manoel Félix. A fonte não descreve violência física nem diz quanto tempo ficaram em Curitiba."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Eles se diziam donos da área e contestavam a construção da primeira serraria do posto. O encarregado Walderico Costa Lima alegou evitar que o posto fosse levado \"à anarquia\". João Silvério e Manoel Félix já tinham ido a Porto Alegre em 1941 protestar contra a gestão do SPI.",
+  "fontes": [
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "apinaje-arrendamento-spi-1944",
@@ -10839,6 +10881,49 @@
   ]
  },
  {
+  "id": "joao-atanasio-braga-ligeiro-1947",
+  "titulo": "Chefe do SPI expulsa João Atanasio Braga do Ligeiro por se opor à retirada de madeira",
+  "data_inicio": "1947",
+  "data_fim": "1950",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Norte do Rio Grande do Sul",
+   "terra_indigena": "Ligeiro"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "deslocados",
+   "observacao": "Uma pessoa, segundo o filho, Avelino Braga. A fonte não diz se a família saiu junto."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Uma comissão de sindicância ouviu o filho dele em 1968. Sem informação sobre responsabilização nas fontes consultadas.",
+  "resumo": "Avelino Braga, Kaingang do posto, contou que o encarregado Iridiano Amarinho de Oliveira baniu seu pai do lugar.",
+  "fontes": [
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O depoimento citado não traz a data. O intervalo é o período em que documentos citados na mesma tese mostram Iridiano de Oliveira à frente do Ligeiro (1947 a 1950)."
+ },
+ {
   "id": "nambikwara-epidemias-1948",
   "titulo": "Epidemias trazidas pelos postos do SPI, pela linha telegráfica e pelas missões reduzem os Nambikwara",
   "data_inicio": "1948",
@@ -10894,6 +10979,49 @@
   ]
  },
  {
+  "id": "carreteiro-correntes-chibata-1949",
+  "titulo": "Chefe de posto acorrenta e manda açoitar Kaingang que fugiram do trabalho de sol a sol",
+  "data_inicio": "1949",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Norte do Rio Grande do Sul",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Número de pessoas não informado; mínimo lógico do plural. A fonte não nomeia o posto nem o chefe. Pode haver sobreposição com as surras no Ligeiro denunciadas no mesmo jornal em março de 1950."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Eles tinham ido para o toldo do Carreteiro porque trabalhavam por \"um punhado de trigo e outro de arroz para toda a semana\". O chefe foi buscá-los. Fugiram outra vez, arrebentando as correntes, e contaram ao jornal O Nacional que viviam num \"regime de escravatura\".",
+  "fontes": [
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O ano é o da reportagem de O Nacional (10/12/1949); a data dos fatos não é informada."
+ },
+ {
   "id": "kaingang-rs-reducao-terras-1959",
   "titulo": "Governo do RS reduz e extingue terras kaingang e guarani para assentar agricultores",
   "data_inicio": "1949",
@@ -10914,7 +11042,7 @@
    "min": 8,
    "max": 8,
    "unidade": "terras",
-   "observacao": "Oito terras: três extintas (Monte Caseiros, Serrinha e Ventarra) e cinco reduzidas entre 1949 e 1963: Inhacorá (82%), Votouro Guarani (62%), Nonoai (57%), Votouro Kaingang (33%) e Cacique Doble (22%), segundo Carini (2005). A expulsão de pessoas em Nonoai e na Serrinha tem card próprio."
+   "observacao": "Oito terras: três extintas (Monte Caseiros, Serrinha e Ventarra) e cinco reduzidas entre 1949 e 1963: Inhacorá (82%), Votouro Guarani (62%), Nonoai (57%), Votouro Kaingang (33%) e Cacique Doble (22%), segundo Carini (2005). A expulsão de pessoas em Nonoai e na Serrinha tem card próprio. Em Cacique Doble foram 1.250 de 5.675 hectares; Vanin liga essa redução à disputa que o estado abriu contra o SPI em 1941."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -10933,6 +11061,13 @@
     "veiculo": "Artigo na Oficina do Historiador (PUCRS), pp. 2093–2108, citando Carini (2005)",
     "tipo": "artigo",
     "data": "2014"
+   },
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
    }
   ],
   "imagem": null,
@@ -11710,25 +11845,58 @@
    "min": 1,
    "max": 1,
    "unidade": "familias",
-   "observacao": "Uma família: Luiz Limeira, a mulher grávida, Luiza, e os filhos menores."
+   "observacao": "Uma família: Luiz Limeira, a mulher, Luiza, e os filhos menores. As fontes divergem: o antropólogo Hohenthal, que viu as ruínas da casa, escreveu em 1952 que a mulher estava grávida de seis meses e que a ação foi em 1951; Pedro Limeira lembra que ela tinha dado à luz três dias antes; Mendonça e Gomes situam o banimento de Luiz, que morreu na Bahia, na década de 1970."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
   "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
-  "resumo": "Ficaram sem abrigo e sem comida. Os invasores tomaram o sítio e confiscaram 300 cuias de farinha. O antropólogo Hohenthal, que denunciou o caso ao SPI, atribuiu a perseguição à resistência de Luiz à escravização e ao seu papel nos rituais.",
+  "resumo": "Os invasores confiscaram 300 cuias de farinha e deixaram a família sem abrigo e sem comida. A mesma família Leite já o obrigara a abandonar dois sítios. O filho dele, o pajé Pedro Limeira, conta que também puseram fogo na casa e que ficaram \"só com a roupa do corpo\". Era perseguição ao toré: fazendeiros temiam que os Pankará retomassem a terra.",
   "fontes": [
    {
     "url": "https://www.teses.usp.br/teses/disponiveis/8/8138/tde-04102022-153000/publico/2022_EdivaniaGranjaDaSilvaOliveira_VCorrig.pdf",
     "veiculo": "Oliveira, tese de doutorado (USP), pp. 108–109, com o relatório de Hohenthal ao SPI (1952)",
     "tipo": "artigo",
     "data": "2022"
+   },
+   {
+    "url": "https://repositorio.ufpe.br/bitstream/123456789/12098/1/TESE%20Caroline%20Farias%20Leal%20Mendon%C3%A7a.pdf",
+    "veiculo": "Mendonça, tese de doutorado (UFPE), pp. 102–103 e 107, com o relatório de Hohenthal e depoimentos dos filhos",
+    "tipo": "artigo",
+    "data": "2013"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Pankar%C3%A1",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Pankará",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://editorarealize.com.br/editora/anais/enanpege/2021/TRABALHO_COMPLETO_EV154_MD1_SA145_ID271509102021123925.pdf",
+    "veiculo": "Gomes, \"Índios Pankará da Serra do Arapuá\" (ENANPEGE), com entrevista do pajé Pedro Limeira",
+    "tipo": "artigo",
+    "data": "2021"
+   },
+   {
+    "url": "https://cimi.org.br/2016/05/38366/",
+    "veiculo": "Cimi, \"Incêndio criminoso destrói casa sagrada do povo Pankará na Serra do Arapuá\"",
+    "tipo": "indigenista",
+    "data": "2016-05-03"
    }
   ],
   "imagem": null,
   "status": "aprovado",
   "origem": "manual",
-  "lideranca": "Liderança religiosa Pankará, segundo Hohenthal"
+  "lideranca": "Liderança religiosa Pankará, segundo Hohenthal",
+  "outras_violencias": [
+   {
+    "tipo": "indireta",
+    "min": 1,
+    "max": 1,
+    "unidade": "familias",
+    "observacao": "Invasores proibiram a família de beber dos caldeirões de água da serra e quebraram o que Luiz tinha feito; ele foi ao Recife pedir providências ao SPI. Relato do filho Manoel Limeira, sem data."
+   }
+  ]
  },
  {
   "id": "rodelas-encarregado-spi-tiros-1951",
@@ -13689,6 +13857,13 @@
     "veiculo": "Ações e práticas do Serviço de Proteção aos Índios descritos no Relatório Figueiredo (TCC, UEL), com citações do relatório de 1967",
     "tipo": "artigo",
     "data": null
+   },
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
    }
   ],
   "imagem": null,
@@ -13696,7 +13871,7 @@
   "origem": "manual",
   "lideranca": null,
   "data_estimada": true,
-  "nota_data": "O depoimento, colhido para o Relatório Figueiredo (1967), não traz a data nos trechos consultados; o projeto situa o caso na década de 1960, como limite mais recente."
+  "nota_data": "O depoimento, colhido para o Relatório Figueiredo (1967), não traz a data nos trechos consultados. Um relatório do posto de 2/09/1965, citado por Vanin, já trata a gestão de Álvaro de Carvalho como passada; por isso o projeto situa o caso na década de 1960, antes de setembro de 1965, como limite mais recente."
  },
  {
   "id": "tronco-rio-das-cobras-spi",
@@ -21408,6 +21583,63 @@
   "lideranca": "cacique"
  },
  {
+  "id": "massape-pankara-expulsao-1998",
+  "titulo": "Homens armados com roupas de polícia atacam a comunidade Massapê e expulsam 96 famílias",
+  "data_inicio": "1998-06",
+  "data_fim": "1998-07",
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Carnaubeira da Penha",
+   "uf": "PE",
+   "regiao": "Serra do Arapuá",
+   "terra_indigena": "Pankará da Serra do Arapuá"
+  },
+  "povos": [
+   "Pankará"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 96,
+   "max": 96,
+   "unidade": "familias",
+   "observacao": "96 famílias, mais de trezentas pessoas. A tese fala também em assassinatos, sem dizer quantos nem quem morreu."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Nenhuma investigação policial foi feita, segundo a tese de Mendonça (2013).",
+  "resumo": "Mascarados, chegaram atirando enquanto a comunidade via um jogo da Copa. Depois de uma semana de violência, as famílias andaram 35 quilômetros até Floresta, com crianças, idosos e grávidas. Moradores reconheceram um dos atacantes como segurança do então prefeito e ligaram o grupo ao tráfico. Casas e comércio foram destruídos.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/bitstream/123456789/12098/1/TESE%20Caroline%20Farias%20Leal%20Mendon%C3%A7a.pdf",
+    "veiculo": "Mendonça, tese de doutorado (UFPE), pp. 33–34 e 177–183, com depoimentos de moradores e lideranças",
+    "tipo": "artigo",
+    "data": "2013"
+   },
+   {
+    "url": "https://editorarealize.com.br/editora/anais/enanpege/2021/TRABALHO_COMPLETO_EV154_MD1_SA145_ID271509102021123925.pdf",
+    "veiculo": "Gomes, \"Índios Pankará da Serra do Arapuá\" (ENANPEGE), com entrevista do pajé Pedro Limeira",
+    "tipo": "artigo",
+    "data": "2021"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A fonte diz que o ataque ocorreu durante os jogos da Copa do Mundo de 1998, disputada em junho e julho.",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 1,
+    "max": null,
+    "unidade": "pessoas",
+    "observacao": "Um rapaz com deficiência foi torturado, segundo depoimento; a tese fala em torturas, no plural, sem número."
+   }
+  ]
+ },
+ {
   "id": "cimi-assassinatos-1999",
   "titulo": "Assassinatos de indígenas em 1999 (Cimi)",
   "data_inicio": "1999",
@@ -23755,7 +23987,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
-  "situacao": "Em dezembro de 2006, a Justiça Federal de Linhares mandou, em decisão liminar, retirar os trechos do site e proibiu a cartilha, com multa de R$ 100 mil por dia ou por evento. O MPF pedia R$ 1 milhão por danos morais coletivos; não encontramos a sentença final.",
+  "situacao": "Em dezembro de 2006, a Justiça Federal de Linhares mandou, em decisão liminar, retirar os trechos do site e proibiu a cartilha, com multa de R$ 100 mil por dia ou por evento. O MPF pedia R$ 1 milhão por danos morais coletivos (processo 2006.50.04.000458-0); não encontramos a sentença final.",
   "resumo": "A empresa, que disputava 11 mil hectares com os dois povos, chamava as comunidades de \"supostos índios\" nas cartilhas e em seu site e espalhou outdoors contra elas e a Funai. Para o Ministério Público Federal, a propaganda induzia ao preconceito e criava ambiente para discórdia étnico-racial.",
   "fontes": [
    {
@@ -23781,6 +24013,12 @@
     "veiculo": "Cimi, Informe nº 746",
     "tipo": "indigenista",
     "data": "2006-12-21"
+   },
+   {
+    "url": "https://fbes.org.br/2006/12/27/aracruz-e-condenada-por-causar-danos-morais-coletivos-a-indigenas/",
+    "veiculo": "FBES, com reportagem da Carta Maior sobre a decisão liminar",
+    "tipo": "noticia",
+    "data": "2006-12-27"
    }
   ],
   "imagem": null,
@@ -29418,6 +29656,48 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "marrape-casa-sagrada-incendio-2016",
+  "titulo": "Incêndio criminoso destrói casa sagrada Pankará na aldeia Marrapé",
+  "data_inicio": "2016-05-01",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Carnaubeira da Penha",
+   "uf": "PE",
+   "regiao": "Serra do Arapuá, aldeia Marrapé",
+   "terra_indigena": "Pankará da Serra do Arapuá"
+  },
+  "povos": [
+   "Pankará"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "estruturas",
+   "observacao": "Uma casa de rituais, com maracás, cachimbos, indumentárias e outras peças."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Lideranças registraram a ocorrência na Polícia Federal de Salgueiro. Sem informação sobre o resultado.",
+  "resumo": "Os autores fugiram. A cacica Dorinha Pankará liga o ataque a famílias não indígenas que não aceitam a demarcação e cujos antepassados já impediam os rituais. Havia também pedradas contra pajés durante as cerimônias.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/2016/05/38366/",
+    "veiculo": "Cimi, \"Incêndio criminoso destrói casa sagrada do povo Pankará na Serra do Arapuá\"",
+    "tipo": "indigenista",
+    "data": "2016-05-03"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A notícia, de terça-feira, 3/05/2016, diz \"último domingo, 1º de abril\"; o domingo anterior foi 1º de maio."
  },
  {
   "id": "massacre-caarapo",
