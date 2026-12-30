@@ -692,7 +692,7 @@
    "min": 2,
    "max": null,
    "unidade": "pessoas",
-   "observacao": "Mínimo documentado: os líderes Caroata Pirangua, executado \"na boca de um canhão\" por ordem de Bento Maciel Parente, e Amaro, morto \"na horrorosa boca de uma bombarda\" (Berredo, citado por Ibáñez Bonillo, 2015). Os contemporâneos calcularam \"30.000 cativos e mortos no rio Pará\" e até \"500.000 presos e mortos\" na região, cifras que o autor chama de espetaculares; ele fala em \"centenas ou milhares\" de mortos. Sem piso documental para o total."
+   "observacao": "Mínimo documentado: os líderes Caroata Pirangua, executado \"na boca de um canhão\" por ordem de Bento Maciel Parente, e Amaro, morto \"na horrorosa boca de uma bombarda\" (Berredo, citado por Ibáñez Bonillo, 2015). Os contemporâneos calcularam \"30.000 cativos e mortos no rio Pará\" e até \"500.000 presos e mortos\" na região, cifras que o autor chama de espetaculares; ele fala em \"centenas ou milhares\" de mortos. Sem piso documental para o total. O ouvidor Heriarte escreveu, em 1662, que havia mais de 600 povoações na região antes da guerra e que restavam 15 (Lima, 2004)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -711,12 +711,67 @@
     "veiculo": "Wikipedia (en) — Tupinambás Uprising",
     "tipo": "wikipedia",
     "data": null
+   },
+   {
+    "url": "https://archive.org/details/annaeshistorico01berrgoog",
+    "veiculo": "Bernardo Pereira de Berredo, Annaes historicos do Estado do Maranhão, vol. 1 (reedição do século XIX), §§ 451-479",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://pphist.propesp.ufpa.br/ARQUIVOS/dissertacoes/MS%202004%20ANDR%C3%89%20DA%20SILVA%20LIMA.pdf",
+    "veiculo": "André da Silva Lima, A guerra pelas almas, dissertação, UFPA, pp. 102-103",
+    "tipo": "artigo",
+    "data": "2004"
    }
   ],
   "imagem": null,
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "Caroata Pirangua, \"um dos principais chefes de Cumã\", e Amaro, apontados como líderes da resistência"
+ },
+ {
+  "id": "vieira-dois-milhoes-maranhao-1657",
+  "titulo": "Vieira calcula mais de dois milhões de indígenas mortos na conquista do Maranhão e do Pará",
+  "data_inicio": "1617",
+  "data_fim": "1657",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Costa e sertões do Maranhão e do Pará",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos do Maranhão e do Pará"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2000000,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "ESTIMATIVA do padre Antônio Vieira em carta de 20/04/1657: \"mais de dois milhões de índios\" em quarenta anos. É uma cifra de denúncia, sem contagem por trás, e Vieira a repetiu em 1678 como cálculo dos próprios conquistadores."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "agregado",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Em 1657, o padre Antônio Vieira escreveu que, em quarenta anos, \"se mataram e se destruíram por esta costa e sertões mais de dois milhões de índios, e mais de quinhentas povoações\", e que \"disto nunca se viu castigo\". O número reúne guerras, escravização e doenças.",
+  "fontes": [
+   {
+    "url": "https://teses.usp.br/teses/disponiveis/8/8138/tde-10072024-185421/publico/2023_UmbertoRibeiroReisSamoginVieira_VCorr.pdf",
+    "veiculo": "Umberto Ribeiro Reis Samogin Vieira, A conquista da Amazônia e o padre Antônio Vieira, dissertação, USP, pp. 84-85, nota 198",
+    "tipo": "artigo",
+    "data": "2023"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O início resulta da conta de Vieira: quarenta anos antes da carta de 1657.",
+  "fora_do_placar": "É uma cifra de denúncia, sem contagem documental, e cobre o mesmo período dos cards de cada guerra e das estimativas gerais de perda de população."
  },
  {
   "id": "baia-da-traicao-potiguara-1625",
@@ -1066,6 +1121,106 @@
   "lideranca": null
  },
  {
+  "id": "nheengaiba-velho-do-vale-1640",
+  "titulo": "João Velho do Vale ataca e escraviza os Nheengaíba do Marajó",
+  "data_inicio": "1640",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Ilha do Marajó",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Nheengaíba"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Sem número: a denúncia fala em cativar a maior parte deles. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O capitão João Velho do Vale, sobrinho do governador Bento Maciel Parente, atacou os Nheengaíba \"de rapina, com soldados e outros índios\", depois de ter feito a paz com eles, e escravizou a maior parte. Antes, já havia escravizado moradores das \"aldeias de paz\" do rio Amazonas. A denúncia é de um chefe indígena do Grão-Pará, em carta ao rei dom João IV.",
+  "fontes": [
+   {
+    "url": "https://cemaa.webhostusp.sti.usp.br/wp-content/uploads/2024/02/O-ESTRONDO-DAS-ARMASViolncia-guerra-e-trabalho-indgena-na-Amaznia-sculos-XVII-e-XVIII.pdf",
+    "veiculo": "Chambouleyron, Melo e Bombardi, \"O 'estrondo das armas'\", Projeto História 39, p. 116",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A carta de denúncia é do início dos anos 1640 e conta fatos anteriores, sem data. O ano é aproximado."
+ },
+ {
+  "id": "cabo-norte-lucena-azevedo-1647",
+  "titulo": "Capitão-mor do Pará manda atacar indígenas do Cabo do Norte e do Gurupá",
+  "data_inicio": "1647",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Sertões do Cabo do Norte e do Gurupá (Pará e Amapá)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos não identificados (a fonte não os nomeia)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. O governador escreveu ao rei que o capitão-mor \"matou muitos\". Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Lucena de Azevedo foi afastado do cargo por fazer guerra e escravizar indígenas sem autorização do governador (Ibáñez-Bonillo).",
+  "resumo": "O capitão-mor Sebastião Lucena de Azevedo ordenou um ataque a indígenas \"sem lhe ter feito ofensa alguma\", segundo a carta em que o governador Francisco Coelho de Carvalho o denunciou ao rei. Muitos foram mortos e outros, escravizados.",
+  "fontes": [
+   {
+    "url": "https://www.historia.uff.br/stricto/td/1485.pdf",
+    "veiculo": "Rafael Ale Rocha, A elite militar no Estado do Maranhão, tese, UFF, p. 206",
+    "tipo": "artigo",
+    "data": "2013"
+   },
+   {
+    "url": "https://run.unl.pt/bitstreams/c69e3d83-b4f9-45ab-9409-bb42c3932f50/download",
+    "veiculo": "Pablo Ibáñez-Bonillo, \"Procesos de guerra justa en la Amazonía portuguesa (siglo XVII)\", nota 22",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": "2026-11-12"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO, sem número. O governador disse ter posto em liberdade os indígenas levados pelo capitão-mor."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "O ano é o da denúncia do governador ao rei. O ataque pode ter ocorrido em 1646 ou 1647."
+ },
+ {
   "id": "guerra-dos-barbaros",
   "titulo": "Guerra dos \"Bárbaros\"",
   "data_inicio": "1650",
@@ -1154,6 +1309,503 @@
   "fora_do_placar": "os números deste card são a soma de episódios da guerra que têm card próprio e já entram no placar."
  },
  {
+  "id": "jari-bitencourt-moniz-1654",
+  "titulo": "Tropa portuguesa escraviza o povo do chefe Aníbal no rio Jari",
+  "data_inicio": "1654",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Rio Jari, afluente do Amazonas",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo do chefe Aníbal (nome do povo não informado)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Sem número: a fonte fala em \"muitos cativos\" levados a Belém. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O sargento-mor João de Bitencourt Moniz, enviado pelo capitão-mor do Pará, mandou um subordinado com 50 soldados contra o povo de um chefe a quem os portugueses chamavam Aníbal. A tropa se valeu de uma aliança com os Aruaqui, inimigos dele, e voltou a Belém com \"muitos cativos\".",
+  "fontes": [
+   {
+    "url": "https://www.historia.uff.br/stricto/td/1485.pdf",
+    "veiculo": "Rafael Ale Rocha, A elite militar no Estado do Maranhão, tese, UFF, p. 238 (com base em Berredo)",
+    "tipo": "artigo",
+    "data": "2013"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "marajo-tropa-vidal-negreiros-1655",
+  "titulo": "Tropa do governo ataca aldeias da ilha do Marajó durante três meses",
+  "data_inicio": "1655",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Ilha do Marajó",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Nheengaíba",
+   "Anajá"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Sem número: Vieira escreveu que \"foram poucos os escravos que se fizeram\". As fontes lidas não contam os indígenas mortos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O governador pediu ao rei uma guerra contra os povos da ilha; o Conselho Ultramarino recusou em 1657 (Samogin).",
+  "resumo": "O governo de André Vidal de Negreiros enviou contra a ilha uma tropa de 110 portugueses e muitos indígenas das aldeias. Várias aldeias foram assaltadas, e os moradores de uma aldeia Anajá fugiram. Segundo Vieira, os portugueses iam \"mais prevenidos de cadeias e grilhões para os escravos do que de ataduras\". Os povos da ilha resistiram, e a tropa se retirou.",
+  "fontes": [
+   {
+    "url": "https://teses.usp.br/teses/disponiveis/8/8138/tde-10072024-185421/publico/2023_UmbertoRibeiroReisSamoginVieira_VCorr.pdf",
+    "veiculo": "Umberto Ribeiro Reis Samogin Vieira, A conquista da Amazônia e o padre Antônio Vieira, dissertação, USP, p. 154",
+    "tipo": "artigo",
+    "data": "2023"
+   },
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 105-108",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "resgate-bitancourt-amazonas-1655",
+  "titulo": "Tropa de João de Bitancourt escraviza mais de 600 indígenas no Amazonas",
+  "data_inicio": "1655",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Amazonas",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos não identificados (a fonte não os nomeia)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 600,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. ESTIMATIVA de época, em número redondo, de missionários jesuítas que defendiam sua atuação nas tropas. Os quatro totais citados pelos historiadores para 1655, 1657, 1658 e 1660 somam cerca de 2.200; em 1661, Vieira falou em \"mais de mil e oitocentos escravos\" desde 1655 (citado por Samogin, p. 84)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "A tropa comandada por João de Bitancourt passou quase onze meses no sertão e trouxe \"mais de 600 escravos\" do rio Amazonas, segundo o padre Antônio Vieira.",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/pdf/2850/285023499002.pdf",
+    "veiculo": "Chambouleyron, Bonifácio e Melo, \"Pelos sertões 'estão todas as utilidades'\", Revista de História 162, p. 45",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://teses.usp.br/teses/disponiveis/8/8138/tde-10072024-185421/publico/2023_UmbertoRibeiroReisSamoginVieira_VCorr.pdf",
+    "veiculo": "Umberto Ribeiro Reis Samogin Vieira, A conquista da Amazônia e o padre Antônio Vieira, dissertação, USP, p. 84",
+    "tipo": "artigo",
+    "data": "2023"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "resgate-vital-maciel-rio-negro-1657",
+  "titulo": "Tropa de Vital Maciel Parente escraviza cerca de 600 indígenas no Amazonas e no rio Negro",
+  "data_inicio": "1657",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rios Amazonas e Negro",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos não identificados (a fonte não os nomeia)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 600,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. ESTIMATIVA de época, em número redondo, de missionários jesuítas que defendiam sua atuação nas tropas. Os quatro totais citados pelos historiadores para 1655, 1657, 1658 e 1660 somam cerca de 2.200; em 1661, Vieira falou em \"mais de mil e oitocentos escravos\" desde 1655 (citado por Samogin, p. 84)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "A tropa comandada por Vital Maciel Parente subiu o Amazonas até o rio Negro. O padre jesuíta Francisco Veloso, que a acompanhava, declarou legal a escravização de mais de seiscentas pessoas, levadas ao Pará \"a proveito dos particulares\".",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 123-125",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://www.redalyc.org/pdf/2850/285023499002.pdf",
+    "veiculo": "Chambouleyron, Bonifácio e Melo, \"Pelos sertões 'estão todas as utilidades'\", Revista de História 162, p. 45",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://teses.usp.br/teses/disponiveis/8/8138/tde-10072024-185421/publico/2023_UmbertoRibeiroReisSamoginVieira_VCorr.pdf",
+    "veiculo": "Umberto Ribeiro Reis Samogin Vieira, A conquista da Amazônia e o padre Antônio Vieira, dissertação, USP, p. 84",
+    "tipo": "artigo",
+    "data": "2023"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "inheiguara-tocantins-1658",
+  "titulo": "Tropa portuguesa cerca e escraviza os Inheiguara no rio Tocantins",
+  "data_inicio": "1658",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Rio Tocantins, a mais de cinquenta léguas da margem",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Inheiguara"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 240,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. \"Ficaram prisioneiros duzentos e quarenta\", todos julgados escravos e repartidos entre os soldados (Bettendorff, pp. 129 e 131)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Paulo Martins Garro, à frente de 45 soldados portugueses e 450 indígenas, perseguiu os Inheiguara até o interior da mata, cercou-os e prendeu quase todos. O padre Manuel Nunes acompanhava a tropa. Os portugueses justificaram a guerra com a acusação de que os Inheiguara haviam matado cristãos e impedido outros povos de se mudar para as aldeias dos missionários.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 129-131",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "potiguara-tupinamba-tocantins-nunes-1658",
+  "titulo": "Expedição armada leva Potiguara e Tupinambá do Tocantins para aldeias do Pará",
+  "data_inicio": "1658",
+  "data_fim": "1659",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Do sertão do rio Tocantins para aldeias perto de Belém",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Potiguara",
+   "Tupinambá"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 400,
+   "max": 1400,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). ESTIMATIVA de época: \"até mil almas\" Potiguara, número que a fonte dá como teto, e quatrocentos Tupinambá (Bettendorff, p. 131)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Depois de escravizar 240 Inheiguara, a expedição de Paulo Martins Garro e do padre Manuel Nunes, com 45 soldados e 450 indígenas, levou famílias Potiguara e Tupinambá para o Pará. Crianças e doentes andaram cerca de um mês pela mata. Foram postos nas aldeias mais próximas da cidade \"para melhor serviço da república\". O cronista jesuíta não admite o uso de força.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 129-131",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "resgate-francisco-goncalves-rio-negro-1658",
+  "titulo": "Tropa com missionários jesuítas escraviza setecentos indígenas no rio Negro",
+  "data_inicio": "1658",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Negro",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos não identificados (a fonte não os nomeia)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 700,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. ESTIMATIVA de época, em número redondo, de missionários jesuítas que defendiam sua atuação nas tropas. Os quatro totais citados pelos historiadores para 1655, 1657, 1658 e 1660 somam cerca de 2.200; em 1661, Vieira falou em \"mais de mil e oitocentos escravos\" desde 1655 (citado por Samogin, p. 84)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Uma tropa de quarenta soldados e quatrocentos indígenas passou mais de um ano no rio Negro e voltou ao Pará com setecentas pessoas escravizadas. O padre Francisco Gonçalves, da Companhia de Jesus, examinava cada escravização e a declarava legal ou não.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 153-154",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://www.redalyc.org/pdf/2850/285023499002.pdf",
+    "veiculo": "Chambouleyron, Bonifácio e Melo, \"Pelos sertões 'estão todas as utilidades'\", Revista de História 162, p. 45",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://teses.usp.br/teses/disponiveis/8/8138/tde-10072024-185421/publico/2023_UmbertoRibeiroReisSamoginVieira_VCorr.pdf",
+    "veiculo": "Umberto Ribeiro Reis Samogin Vieira, A conquista da Amazônia e o padre Antônio Vieira, dissertação, USP, p. 84",
+    "tipo": "artigo",
+    "data": "2023"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "tupinamba-tocantins-veloso-1658",
+  "titulo": "Jesuítas tiram mais de mil Tupinambá de suas terras no Tocantins",
+  "data_inicio": "1658",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Do rio Tocantins para os arredores de Belém",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupinambá"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1000,
+   "max": 1200,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). Bettendorff fala em \"mais de um milheiro\" (p. 129) e em \"mil e duzentos\" (p. 131)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O padre Francisco Veloso, enviado por Antônio Vieira, levou aldeias Tupinambá inteiras do Tocantins para junto de Belém, onde a colônia dependia do trabalho indígena. Eles deixaram roças e terras férteis. A única versão é a dos jesuítas, que diz que todos foram \"alegremente\" e sem soldados. Quarenta anos depois, o cronista escreveu que os Tupinambá eram \"hoje muito poucos\".",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 125-131",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "Bettendorff data a viagem de 1658, mas adiante a situa três anos antes da expedição daquele ano."
+ },
+ {
+  "id": "resgate-amazonas-1660",
+  "titulo": "Tropa com missionários jesuítas escraviza cerca de 300 indígenas no Amazonas",
+  "data_inicio": "1660",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Amazonas",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos não identificados (a fonte não os nomeia)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 300,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. ESTIMATIVA de época, em número redondo, de missionários jesuítas que defendiam sua atuação nas tropas. Os quatro totais citados pelos historiadores para 1655, 1657, 1658 e 1660 somam cerca de 2.200; em 1661, Vieira falou em \"mais de mil e oitocentos escravos\" desde 1655 (citado por Samogin, p. 84)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Uma tropa acompanhada pelos padres Manuel de Sousa e Manuel Pires escravizou cerca de 300 indígenas no rio Amazonas, segundo o padre Antônio Vieira.",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/pdf/2850/285023499002.pdf",
+    "veiculo": "Chambouleyron, Bonifácio e Melo, \"Pelos sertões 'estão todas as utilidades'\", Revista de História 162, p. 45",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://teses.usp.br/teses/disponiveis/8/8138/tde-10072024-185421/publico/2023_UmbertoRibeiroReisSamoginVieira_VCorr.pdf",
+    "veiculo": "Umberto Ribeiro Reis Samogin Vieira, A conquista da Amazônia e o padre Antônio Vieira, dissertação, USP, p. 84",
+    "tipo": "artigo",
+    "data": "2023"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "lopo-de-sousa-maracana-preso-1661",
+  "titulo": "Jesuítas prendem Lopo de Sousa, chefe da aldeia de Maracanã",
+  "data_inicio": "1661",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Belém",
+   "uf": "PA",
+   "regiao": "Colégio dos jesuítas em Belém; depois, forte do Gurupá",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo da aldeia de Maracanã (a fonte não o nomeia)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "presos",
+   "observacao": "Prisão arbitrária do principal Lopo de Sousa. Houve uso de grilhão nos pés; as fontes não citam outra violência física."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O ouvidor concluiu que não parecia haver culpa de Lopo de Sousa e pediu sua volta imediata. O governador mandou entregá-lo preso ao forte do Pará; o artigo não conta o desfecho.",
+  "resumo": "O padre Antônio Vieira chamou o chefe Lopo de Sousa ao colégio de Belém. Lá, segundo a petição dos moradores de Maracanã, ele foi desarmado e trancado numa cela \"com um grilhão nos pés\", e depois levado para o forte do Gurupá. A comunidade protestou contra as \"injustas afrontas\" e ameaçou deixar a aldeia.",
+  "fontes": [
+   {
+    "url": "https://cemaa.webhostusp.sti.usp.br/wp-content/uploads/2024/02/O-ESTRONDO-DAS-ARMASViolncia-guerra-e-trabalho-indgena-na-Amaznia-sculos-XVII-e-XVIII.pdf",
+    "veiculo": "Chambouleyron, Melo e Bombardi, \"O 'estrondo das armas'\", Projeto História 39, pp. 118-120",
+    "tipo": "artigo",
+    "data": "2009"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Lopo de Sousa, principal da aldeia de Maracanã",
+  "data_estimada": true,
+  "nota_data": "1661 é o ano da petição da comunidade; a prisão foi pouco antes."
+ },
+ {
+  "id": "variola-maranhao-para-1661",
+  "titulo": "Varíola devasta as aldeias do Maranhão e do Pará",
+  "data_inicio": "1661",
+  "data_fim": "1663",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "São Luís, Belém, Cametá, Gurupi e aldeias das duas capitanias (Maranhão e Pará)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupinambá",
+   "Outros povos das aldeias (as fontes não os nomeiam)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número total. Segundo Bettendorff, \"acabou a maior parte\" dos indígenas. O ouvidor Heriarte contou 18 aldeias grandes na ilha de São Luís; com a varíola, \"se consumiram e ficaram três\". Um frade registrou 48 mortos entre os trabalhadores do seu convento. Nenhuma estimativa do total encontrada."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "A epidemia chegou ao Maranhão, passou ao Pará e se espalhou pelas aldeias controladas por colonos e missionários. A Câmara de São Luís escreveu que a doença levou quase todos os indígenas livres das aldeias e os escravizados pelos moradores. As fontes lidas não apontam transmissão intencional.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpa.br/bitstream/2011/6901/1/Artigo_FormidavelContagioEpidemias.pdf",
+    "veiculo": "Chambouleyron, Barbosa, Bombardi e Sousa, \"'Formidável contágio'\", História, Ciências, Saúde – Manguinhos 18(4), pp. 988-989",
+    "tipo": "artigo",
+    "data": "2011"
+   },
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 240-244",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "Um manuscrito de agosto de 1662 já descreve a epidemia, que o artigo situa em 1661; uma carta de abril de 1663 diz que as mortes continuavam."
+ },
+ {
   "id": "jandui-filhos-principal-presos-1662",
   "titulo": "João Fernandes Vieira manda prender a ferros dois filhos do principal dos Janduí",
   "data_inicio": "1662",
@@ -1196,6 +1848,322 @@
   "nota_data": "A fonte não data a prisão; 1662 é o ano das cartas da rainha que a mencionam. A prisão é anterior."
  },
  {
+  "id": "aruaqui-arnau-villela-1663",
+  "titulo": "Tropas de Arnau Villela e Palheta atacam os Aruaqui no rio Urubu",
+  "data_inicio": "1663",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Urubu e lago de Saracá",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Aruaqui",
+   "Caboquena",
+   "Guanevena"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. Segundo Berredo, a tropa de Palheta matou a maior parte dos ocupantes de 45 canoas (§ 1116). Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O sargento-mor Antônio Arnau Villela entrou no rio Urubu em busca de escravos, foi recebido com mantimentos e \"saqueou à traição algumas aldeias\", cercadas à noite. Os indígenas reagiram e o mataram. Depois, soldados comandados por João Rodrigues Palheta atacaram as canoas indígenas no lago de Saracá e mataram a maior parte dos ocupantes.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, p. 233",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://archive.org/details/annaeshistorico00berrgoog",
+    "veiculo": "Bernardo Pereira de Berredo, Annaes historicos do Estado do Maranhão, vol. 2 (reedição do século XIX), §§ 1111-1117",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO: a tropa buscava escravos e já havia levado menos de cinquenta do rio Madeira (Bettendorff). Sem número para o rio Urubu."
+   }
+  ]
+ },
+ {
+  "id": "guerra-rio-urubu-1664",
+  "titulo": "Tropas portuguesas matam setecentos indígenas e queimam trezentas aldeias no rio Urubu",
+  "data_inicio": "1664",
+  "data_fim": "1665",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Urubu",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Aruaqui",
+   "Caboquena",
+   "Guanevena"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 700,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "ESTIMATIVA de cronista: setecentos homens mortos (Berredo, § 1138, escrito no século XVIII). Bettendorff, que vivia no Pará na época, não dá total de mortos em combate, mas diz que a maior parte dos trezentos prisioneiros morreu no caminho."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O governador Rui Vaz de Siqueira mandou Pedro da Costa Favela ao rio Urubu com 34 canoas, quatro companhias de soldados e quinhentos indígenas. A tropa matou centenas de pessoas, queimou as aldeias e levou crianças e velhos presos para Belém. O chefe Caitabuna, cego, foi morto \"a sangue-frio\". Os jesuítas consultados haviam considerado a guerra injusta.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/annaeshistorico00berrgoog",
+    "veiculo": "Bernardo Pereira de Berredo, Annaes historicos do Estado do Maranhão, vol. 2 (reedição do século XIX), §§ 1134-1138",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 246-247 e 264-265",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Caitabuna, \"principal cabeça dos aruaquizes\"",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 300,
+    "max": 400,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO. Bettendorff: \"só prenderam trezentas almas entre crianças e velhos\". Berredo: quatrocentos cativos exibidos com correntes em Belém."
+   },
+   {
+    "tipo": "territorio",
+    "min": null,
+    "max": 300,
+    "unidade": "aldeias",
+    "observacao": "Aldeias queimadas. Berredo fala em trezentas; Bettendorff conta 96 aldeias aruaqui na região e diz que a tropa as queimou, sem número."
+   }
+  ]
+ },
+ {
+  "id": "juruna-xingu-tropa-gurupa-1665",
+  "titulo": "Capitão-mor do Gurupá açoita mulheres Juruna no Xingu",
+  "data_inicio": "1665",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Rio Xingu",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Juruna (Yudjá)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Duas mulheres açoitadas pelo comandante da tropa. O cronista alude a outros abusos dos soldados contra as mulheres, sem número."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O governador Rui Vaz de Siqueira mandou em segredo uma tropa ao Xingu em busca de escravos. Os Juruna receberam bem os soldados, que passaram a abusar das mulheres da aldeia. O comandante açoitou duas delas. Os parentes reagiram e mataram parte da tropa, que voltou sem escravizar ninguém.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 266 e 268",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "Bettendorff não dá o ano. Conta o episódio depois da guerra do rio Urubu (1664-1665), no governo de Rui Vaz de Siqueira."
+ },
+ {
+  "id": "resgate-carmelita-amazonas-1665",
+  "titulo": "Tropa de religioso do Carmo mata e escraviza indígenas no Amazonas",
+  "data_inicio": "1665",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Amazonas (trecho não informado)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos não identificados (a fonte não os nomeia)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Mínimo lógico: Bettendorff fala em \"algumas mortes\", sem número."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Um religioso do Carmo foi ao Amazonas buscar escravos com vinte soldados e duzentos indígenas cedidos pelo governador Rui Vaz de Siqueira, \"para que o lucro fosse de ambos\". A tropa matou algumas pessoas e escravizou quinhentas. Levadas para venda no Pará, elas se levantaram no caminho e fugiram.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 265-266",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 500,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO. ESTIMATIVA de época: \"cativaram quinhentos índios, entre homens e mulheres\". Muitos se libertaram na viagem."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "Bettendorff não dá o ano. Conta o episódio logo depois da guerra do rio Urubu (1664-1665), no governo de Rui Vaz de Siqueira."
+ },
+ {
+  "id": "poquiz-tocantins-1668",
+  "titulo": "Tropa portuguesa tortura e mata indígenas Poquiz na região do Tocantins",
+  "data_inicio": "1668",
+  "data_fim": "1669",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Sertão do rio Tocantins, a cerca de oito dias a pé do rio",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Poquiz"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Um preso, mantido com grilhões, morto pelos soldados (Bettendorff, p. 289)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "A tropa do sargento-mor João de Almeida Freire entrou nas terras dos Poquiz, que temiam os brancos. Os soldados prenderam alguns homens, obrigaram-nos a confessar \"debaixo dos açoites\" um suposto plano de ataque e os escravizaram. Um preso acorrentado foi morto; segundo a tropa, ele havia pegado uma arma.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 287-289",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO de presos açoitados. Mínimo lógico: a fonte fala em mais de um, sem número."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "A tropa partiu no ano anterior à volta ao Pará, em 1669."
+ },
+ {
+  "id": "naimiguara-tocantins-1671",
+  "titulo": "Tropa portuguesa escraviza os Naimiguara no rio Tocantins",
+  "data_inicio": "1671",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Rio Tocantins",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Naimiguara",
+   "Aruaqui",
+   "Coatinga"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Sem número: Bettendorff diz que os Naimiguara vieram \"por escravos, todos julgados por tais pela junta\". Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O governo do Maranhão mandou ao Tocantins a tropa do sargento-mor Francisco Valadares, que escravizou os Naimiguara. Na mesma viagem, o padre Gonçalo de Veras tirou de suas terras mais de quatrocentos Aruaqui e Coatinga. Depois, \"a cobiça e ambição dos brancos\" os dispersou, a ponto de o cronista não saber se restava algum.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, p. 326",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 400,
+    "max": 500,
+    "unidade": "deslocados",
+    "observacao": "DESLOCAMENTO FORÇADO de Aruaqui e Coatinga, pelo critério do projeto (ver METODOLOGIA). \"Mais de quatrocentos para quinhentas almas\", que o cronista jesuíta chama de livres e diz terem ido por vontade própria."
+   }
+  ]
+ },
+ {
   "id": "maraca-cativos-salvador-1672",
   "titulo": "Cerca de 1.500 Maracá são escravizados e enviados para venda em Salvador",
   "data_inicio": "1672",
@@ -1234,6 +2202,100 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "kambeba-francisco-lopes-1675",
+  "titulo": "Tropa de Francisco Lopes escraviza indígenas até as terras dos Kambeba",
+  "data_inicio": "1673",
+  "data_fim": "1678",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Amazonas, até as terras dos Kambeba",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Kambeba",
+   "Outros povos (a fonte não os nomeia)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Sem número: \"grande multidão de escravos\" (Bettendorff, p. 361). Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Francisco Lopes, morador do Pará, subiu o rio Amazonas até as terras dos Kambeba e voltou com \"grande multidão de escravos\". A fonte não diz de quais povos eram.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, p. 361",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "Sem ano na fonte; o período é o do governo de Pero César de Meneses (1673-1678)."
+ },
+ {
+  "id": "urubuquara-vital-maciel-1673",
+  "titulo": "Tropa de Vital Maciel Parente queima casa cheia de indígenas no sertão de Urubuquara",
+  "data_inicio": "1673",
+  "data_fim": "1674",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Sertão de Urubuquara, capitania do Cabo do Norte (margem norte do Amazonas)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos não identificados (a fonte não os nomeia)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número: a fonte diz que muitos morreram queimados. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Vital Maciel Parente encerrou a guerra e se retirou depois de uma carta de Bettendorff. Sem responsabilização.",
+  "resumo": "Vital Maciel Parente, donatário da capitania, pediu uma guerra contra um povo acusado de impedir outro de chegar aos missionários. A junta do governador a aprovou; só o jesuíta Bettendorff a considerou injusta. A tropa tomou uma aldeia de surpresa e pôs fogo à casa onde os moradores se defendiam. Muitos morreram, e outros foram escravizados.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 334-335",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO: \"queimaram-se casas, cativaram-se índios\". Sem número."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "Bettendorff não dá o ano. A guerra foi aprovada no governo de Pero César de Meneses, iniciado em 1673, e antes de o jesuíta deixar o cargo de superior, em 1674."
  },
  {
   "id": "anaio-massacre-sao-francisco-1676",
@@ -1357,6 +2419,67 @@
   "nota_data": "Nantes não dá o ano; Frederico Edelweiss, citado nas notas da edição de 1979, calcula que a guerra foi de 1678 para 1679."
  },
  {
+  "id": "tremembe-vital-maciel-1679",
+  "titulo": "Tropa do governo massacra os Tremembé no litoral do Maranhão",
+  "data_inicio": "1679",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "Praias entre o rio das Preguiças e o rio Parauaçu, na costa entre o Maranhão e o Ceará",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tremembé"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. Bettendorff diz que a tropa matou \"sem perdão a nenhum\", inclusive mulheres e crianças; Berredo, que não houve distinção de idade nem de sexo. O tamanho da tropa também varia: 150 soldados e 500 indígenas (Berredo) ou 140 e 470 (documento do AHU citado por Rocha). Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Guerra ordenada pelo governo colonial, sem responsabilização.",
+  "resumo": "O governador Inácio Coelho da Silva mandou Vital Maciel Parente atacar os Tremembé, com 150 soldados e quinhentos indígenas. A tropa os cercou num mangue e matou homens, mulheres e crianças. O chefe Midinapá, já idoso, morreu lutando. Antes, em São Luís, um grupo de Tremembé havia sido executado à boca de canhões. A justificativa colonial foi a morte de náufragos na costa.",
+  "fontes": [
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 357-361",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://archive.org/details/annaeshistorico00berrgoog",
+    "veiculo": "Bernardo Pereira de Berredo, Annaes historicos do Estado do Maranhão, vol. 2 (reedição do século XIX), §§ 1231-1237",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://www.historia.uff.br/stricto/td/1485.pdf",
+    "veiculo": "Rafael Ale Rocha, A elite militar no Estado do Maranhão, tese, UFF, pp. 118 e 281",
+    "tipo": "artigo",
+    "data": "2013"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Midinapá, \"um principal, já de muita idade\"",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO, com divergência. Bettendorff diz que os sobreviventes foram presos \"por escravos para se venderem em Maranhão\". Berredo diz que não houve cativos, porque a lei os proibia. Sem número."
+   }
+  ]
+ },
+ {
   "id": "anaio-matias-cardoso-1684",
   "titulo": "Tropas de Matias Cardoso e Marcelino Coelho fazem guerra aos Anaió no São Francisco",
   "data_inicio": "1684",
@@ -1413,12 +2536,12 @@
    "Maramumu",
    "Amanajú"
   ],
-  "tipo": "agressao_fisica",
+  "tipo": "morte",
   "vitimas": {
-   "min": 10,
+   "min": null,
    "max": null,
-   "unidade": "escravizados",
-   "observacao": "ESCRAVIZAÇÃO. Piso documental: só o quinto real da guerra dos Amanajú (1689) foram \"diez esclavos (de ambos sexos, mayores y menores de edad)\", vendidos em praça pública por 446.000 réis (Ibáñez-Bonillo, p. 244, citando o Livro Grosso do Maranhão). Como o quinto era a quinta parte dos cativos, o total dessa guerra seria maior; o número não é informado. Nenhum número para as guerras contra Taconhapé e Maramumu."
+   "unidade": "pessoas",
+   "observacao": "Sem número. Na guerra contra os Amanajú (1689), o governador escreveu que \"se aprisionaram pouco e morreram muitos\" e que a tropa não poupou \"sexo ou idade\" (carta de 29/11/1689, AHU). Nenhuma estimativa encontrada nas fontes consultadas."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
@@ -1432,12 +2555,27 @@
     "tipo": "artigo",
     "data": null,
     "verificado_navegador": "2026-11-12"
+   },
+   {
+    "url": "https://www.redalyc.org/pdf/2850/285023499002.pdf",
+    "veiculo": "Chambouleyron, Bonifácio e Melo, \"Pelos sertões 'estão todas as utilidades'\", Revista de História 162, pp. 47-48",
+    "tipo": "artigo",
+    "data": "2010"
    }
   ],
   "imagem": null,
   "status": "aprovado",
   "origem": "manual",
-  "lideranca": null
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 10,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO. Piso documental: só o quinto real da guerra dos Amanajú (1689) foram \"diez esclavos (de ambos sexos, mayores y menores de edad)\", vendidos em praça pública por 446.000 réis (Ibáñez-Bonillo, p. 244, citando o Livro Grosso do Maranhão). Como o quinto era a quinta parte dos cativos, o total dessa guerra seria maior; o número não é informado. Nenhum número para as guerras contra Taconhapé e Maramumu."
+   }
+  ]
  },
  {
   "id": "cabo-norte-tropa-1687",
@@ -1472,6 +2610,12 @@
     "veiculo": "Chambouleyron e Siqueira de Melo, Anais do XIX Encontro Regional da ANPUH-SP, 2008",
     "tipo": "artigo",
     "data": "2008"
+   },
+   {
+    "url": "https://www.redalyc.org/pdf/2850/285023499002.pdf",
+    "veiculo": "Chambouleyron, Bonifácio e Melo, \"Pelos sertões 'estão todas as utilidades'\", Revista de História 162, pp. 39 e 47",
+    "tipo": "artigo",
+    "data": "2010"
    }
   ],
   "imagem": null,
@@ -1484,7 +2628,7 @@
     "min": 35,
     "max": null,
     "unidade": "presos",
-    "observacao": "\"Trinta e cinco, entre homens e mulheres, se prenderam e foram levados ao capitão-mor\"; depois, sete foram degredados para o rio Icatu (Chambouleyron e Melo, 2008)."
+    "observacao": "\"Trinta e cinco, entre homens e mulheres, se prenderam e foram levados ao capitão-mor\"; depois, sete foram degredados para o rio Icatu (Chambouleyron e Melo, 2008). O ouvidor-mor contou 39 cativos (Chambouleyron, Bonifácio e Melo, 2010)."
    }
   ]
  },
@@ -1527,6 +2671,88 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "sao-luis-venda-escravizados-1689",
+  "titulo": "Câmara de São Luís reparte sessenta indígenas escravizados entre moradores",
+  "data_inicio": "1689",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "São Luís",
+   "uf": "MA",
+   "regiao": "São Luís",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos não identificados (a fonte não os nomeia)"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 60,
+   "max": 60,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. Registro da Câmara com nomes e preços: 26 pessoas em julho e 34 em outubro, entre elas duas crianças."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Duas tropas levaram sessenta indígenas a São Luís; uma delas vinha do Pará. A Câmara registrou a venda a moradores da cidade, com o nome e o preço de cada pessoa: Tapianbis custou quatro ferramentas; Tabeemboxa, uma espada. O comércio havia sido liberado de novo pelo alvará de 1688.",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/pdf/2850/285023499002.pdf",
+    "veiculo": "Chambouleyron, Bonifácio e Melo, \"Pelos sertões 'estão todas as utilidades'\", Revista de História 162, pp. 46-47",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "cabo-norte-coelho-carvalho-1690",
+  "titulo": "Governador leva mais de trezentos indígenas do Cabo do Norte para a colônia",
+  "data_inicio": "1690",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AP",
+   "regiao": "Do Cabo do Norte (em parte o atual Amapá) para Belém e arredores",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povos não identificados (a fonte não os nomeia)"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 300,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). \"Mais de trezentas almas\", na conta do próprio governador; \"um lote de cento e tantos\" foi entregue à Câmara de Belém."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Antônio de Albuquerque Coelho de Carvalho escreveu ao rei que trouxe do Cabo do Norte mais de trezentas pessoas, muitas com a família. Ele apresenta a mudança como decisão delas. A região havia sido atacada por tropas portuguesas em 1687 e 1688.",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/pdf/2850/285023499002.pdf",
+    "veiculo": "Chambouleyron, Bonifácio e Melo, \"Pelos sertões 'estão todas as utilidades'\", Revista de História 162, pp. 39 e 48",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O ano é o da carta do governador, de 2 de agosto de 1690; a viagem foi antes."
  },
  {
   "id": "guerra-justa-caicai-guarati-1691",
@@ -1637,28 +2863,49 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": null,
+   "min": 400,
    "max": null,
    "unidade": "pessoas",
-   "observacao": "Sem número. O governador escreveu que \"foram poucos os fugitivos que livraram as vidas\" (carta de 1696, AHU, citada por Chambouleyron e Melo, 2008). Nenhuma estimativa encontrada nas fontes consultadas (Chambouleyron e Melo (2013), Melo (2011, dissertação UFPA) e Bettendorff (citado por eles))."
+   "observacao": "ESTIMATIVA de época: \"se afogaram umas quatrocentas pessoas\" ao fugir pelo rio, além dos mortos a tiro e à espada, sem número (Bettendorff, p. 629). O governador contou cerca de oitocentas pessoas no grupo e escreveu que \"foram poucos os fugitivos que livraram as vidas\" (AHU, citado por Chambouleyron e Melo, 2008)."
   },
-  "natureza_contagem": "documentada",
+  "natureza_contagem": "estimada",
   "grau_confirmacao": "oficial",
   "escala": "caso",
   "situacao": "O rei julgou injustas as guerras de 1695 e mandou libertar os cativos.",
-  "resumo": "Os Caicai foram ao rio Itapecuru dizendo que iam pedir paz. Moradores e o capitão-mor saíram para prendê-los; muitos indígenas se lançaram ao mar, e os moradores mataram os que escaparam de se afogar.",
+  "resumo": "Os Caicai, com mulheres e crianças, foram ao rio Itapecuru convencidos de que fariam as pazes com o governador. Um emissário os fez guardar as armas e os levou a uma emboscada. Os portugueses mataram parte deles a tiro e à espada; cerca de quatrocentos se afogaram ao tentar fugir, e outros foram escravizados.",
   "fontes": [
    {
     "url": "https://www.ifch.unicamp.br/ihb/rafaelevanice.pdf",
     "veiculo": "Chambouleyron e Siqueira de Melo, Anais do XIX Encontro Regional da ANPUH-SP, 2008",
     "tipo": "artigo",
     "data": "2008"
+   },
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 628-630",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://cemaa.webhostusp.sti.usp.br/wp-content/uploads/2024/02/O-ESTRONDO-DAS-ARMASViolncia-guerra-e-trabalho-indgena-na-Amaznia-sculos-XVII-e-XVIII.pdf",
+    "veiculo": "Chambouleyron, Melo e Bombardi, \"O 'estrondo das armas'\", Projeto História 39, pp. 129-130",
+    "tipo": "artigo",
+    "data": "2009"
    }
   ],
   "imagem": null,
   "status": "aprovado",
   "origem": "manual",
-  "lideranca": null
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO: os sobreviventes presos foram levados a São Luís e repartidos. Sem número."
+   }
+  ]
  },
  {
   "id": "guanare-maranhao-1695",
@@ -1686,19 +2933,31 @@
   "grau_confirmacao": "oficial",
   "escala": "caso",
   "situacao": "O rei julgou \"injustas\" as guerras de 1695 e mandou que ficassem livres os cativos enviados à ilha de Joanes e os \"pequenos de menor idade que se repartiram pelos soldados no Maranhão\" (consulta do Conselho Ultramarino e ordem régia, citadas por Chambouleyron e Melo, 2008).",
-  "resumo": "A tropa de Domingos de Matos Leitão e Silva chamou os Guanaré para uma guerra conjunta contra os Caicai. Enquanto eles preparavam a farinha para a expedição, \"saltaram os brancos neles e os mataram\" (padre Bettendorf, citado por Chambouleyron e Melo, 2008).",
+  "resumo": "A tropa de Domingos de Matos Leitão e Silva chamou os Guanaré para uma guerra conjunta contra os Caicai. Enquanto eles preparavam a farinha para a expedição, \"saltaram os brancos neles e os mataram\" (padre Bettendorff). A chefe Moacara também foi morta. O governador apurou que era falsa a acusação de que eles planejavam um ataque.",
   "fontes": [
    {
     "url": "https://www.ifch.unicamp.br/ihb/rafaelevanice.pdf",
     "veiculo": "Chambouleyron e Siqueira de Melo, Anais do XIX Encontro Regional da ANPUH-SP, 2008",
     "tipo": "artigo",
     "data": "2008"
+   },
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 630-631",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://cemaa.webhostusp.sti.usp.br/wp-content/uploads/2024/02/O-ESTRONDO-DAS-ARMASViolncia-guerra-e-trabalho-indgena-na-Amaznia-sculos-XVII-e-XVIII.pdf",
+    "veiculo": "Chambouleyron, Melo e Bombardi, \"O 'estrondo das armas'\", Projeto História 39, pp. 130-131",
+    "tipo": "artigo",
+    "data": "2009"
    }
   ],
   "imagem": null,
   "status": "aprovado",
   "origem": "manual",
-  "lideranca": null,
+  "lideranca": "Moacara, \"principalessa maior\" dos Guanaré",
   "outras_violencias": [
    {
     "tipo": "agressao_fisica",
@@ -1708,6 +2967,61 @@
     "observacao": "ESCRAVIZAÇÃO: cativos levados à ilha de Joanes e crianças repartidas entre os soldados, sem número. A fonte não deixa claro se todos eram Guanaré."
    }
   ]
+ },
+ {
+  "id": "variola-maranhao-para-1695",
+  "titulo": "Varíola trazida em navio negreiro mata milhares no Maranhão e no Pará",
+  "data_inicio": "1695",
+  "data_fim": "1696",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "São Luís, Alcântara (Tapuitapera), Caeté, Marajó, Belém e Cametá (Maranhão e Pará)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupinambá",
+   "Caicai",
+   "Maraguá",
+   "Outros povos das aldeias (as fontes não os nomeiam)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 80,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Mínimo: cerca de oitenta indígenas do colégio jesuíta de São Luís (Bettendorff, citado por Chambouleyron e outros). O total foi muito maior: a Câmara de São Luís falou em 2 mil mortos e um procurador, em perto de 5 mil, \"entre cativos e forros\". Esses números não servem de máximo porque podem incluir africanos escravizados e outros moradores."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Um navio que trazia africanos escravizados levou a varíola a São Luís. O navio estava proibido de atracar por trazer um doente, mas o capitão negou a doença, ameaçou a Câmara com prejuízos e conseguiu entrar. A doença se espalhou pelas aldeias: na ilha de Joanes, no Marajó, \"morreram quase todos os índios\". As fontes lidas não apontam transmissão intencional.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpa.br/bitstream/2011/6901/1/Artigo_FormidavelContagioEpidemias.pdf",
+    "veiculo": "Chambouleyron, Barbosa, Bombardi e Sousa, \"'Formidável contágio'\", História, Ciências, Saúde – Manguinhos 18(4), pp. 989-990",
+    "tipo": "artigo",
+    "data": "2011"
+   },
+   {
+    "url": "https://archive.org/details/cronica-da-missao-dos-padres-da-companhia-de-jesus-no-estado-do-maranhao",
+    "veiculo": "João Filipe Bettendorff, Crônica da missão dos padres da Companhia de Jesus no Estado do Maranhão (escrita até 1698), Senado Federal, 2010, pp. 661-670",
+    "tipo": "artigo",
+    "data": "2010"
+   },
+   {
+    "url": "https://periodicos.ufpa.br/index.php/amazonica/article/download/1497/1907",
+    "veiculo": "Tamyris Monteiro Neves, \"A ira de Deus e o fogo que salta\", Amazônica – Revista de Antropologia 5(2), pp. 344-361",
+    "tipo": "artigo",
+    "data": "2013"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "paxicu-mulher-paulistas-1696",
