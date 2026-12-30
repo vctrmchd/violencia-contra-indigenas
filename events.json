@@ -2538,6 +2538,46 @@
   "data_estimada": true
  },
  {
+  "id": "benevente-invasao-sesmaria-1795",
+  "titulo": "Portugueses tomam as terras dos indígenas de Benevente com proteção do escrivão e do diretor",
+  "data_inicio": "1795",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Anchieta",
+   "uf": "ES",
+   "regiao": "Vila Nova de Benevente",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupinikim"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Sesmaria de seis léguas concedida aos indígenas da vila."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Mais de 40 indígenas assinaram uma representação à rainha D. Maria I contra a invasão, os maus-tratos e o excesso de trabalho nos destacamentos. Saint-Hilaire registrou em 1818 que os governadores davam partes da terra a amigos e que os indígenas reclamavam sem resultado.",
+  "fontes": [
+   {
+    "url": "https://ape.es.gov.br/media/PDF/Livros/Autores_pela_memoria/BR_APEES_02_Livro_Os_Tupinikim.pdf",
+    "veiculo": "Loureiro, livro sobre os Tupinikim (Arquivo Público do Estado do Espírito Santo)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "pimenteiras-capturas-dias-soares",
   "titulo": "Bandeiras de José Dias Soares capturam Pimenteiras no Piauí",
   "data_inicio": "1807",
@@ -2949,6 +2989,55 @@
   "lideranca": null
  },
  {
+  "id": "nova-almeida-trabalho-forcado-1818",
+  "titulo": "Governo do Espírito Santo leva indígenas de Nova Almeida amarrados para trabalhos forçados, e muitos morrem",
+  "data_inicio": "1818",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Serra",
+   "uf": "ES",
+   "regiao": "Aldeia dos Reis Magos (Nova Almeida)",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupinikim"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "\"Muitos sucumbiram\", segundo Saint-Hilaire, sem número; mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Todos os meses o governo tirava homens da aldeia para trabalhar no caminho de Minas, no hospital de Vitória e em Viana, mal alimentados e, por muito tempo, sem salário. Quem tentava escapar era mandado amarrado para Vitória. O relato é do naturalista Auguste de Saint-Hilaire.",
+  "fontes": [
+   {
+    "url": "https://ape.es.gov.br/media/PDF/Livros/Autores_pela_memoria/BR_APEES_02_Livro_Os_Tupinikim.pdf",
+    "veiculo": "Loureiro, livro sobre os Tupinikim (Arquivo Público do Estado do Espírito Santo)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "Trabalho forçado mensal para obras públicas. Número de pessoas não informado; mínimo lógico do plural."
+   }
+  ]
+ },
+ {
   "id": "cimbres-arsenal-marinha-1819",
   "titulo": "Governador de Pernambuco manda 50 indígenas de Cimbres ao Arsenal da Marinha e autoriza a prisão de todos os que recusaram",
   "data_inicio": "1819",
@@ -2987,6 +3076,48 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "canal-maceio-palmeira-mortes",
+  "titulo": "Governo de Alagoas usa indígenas de Palmeira na obra de um canal em Maceió; quatro morrem",
+  "data_inicio": "1820",
+  "data_fim": "1861",
+  "precisao_data": "seculo",
+  "local": {
+   "municipio": "Maceió",
+   "uf": "AL",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Xukuru-Kariri"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 4,
+   "max": 4,
+   "unidade": "pessoas",
+   "observacao": "Quatro mortos, segundo o diretor parcial do aldeamento; os demais voltaram com sezões (febres)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Os trabalhadores saíram do aldeamento de Palmeira dos Índios para prestar serviço público. O diretor escreveu ao presidente da província que os sobreviventes preferiam abandonar a aldeia a retomar o trabalho e pediam dispensa.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/16997/1/39M386c%20Disserta%c3%a7%c3%a3o.pdf",
+    "veiculo": "Martins, dissertação de mestrado (UFPE) sobre os Xucuru-Kariri",
+    "tipo": "artigo",
+    "data": "1993"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A fonte não traz a data da carta. O projeto usa o intervalo dos documentos reunidos por Antunes (1984), de onde ela foi citada."
  },
  {
   "id": "milicia-ligeiros-grao-para-1821",
@@ -4364,6 +4495,48 @@
   "nota_data": "O ataque é citado num documento do juiz municipal de Botucatu ao chefe de polícia de 1861 (APESP, maço de outubro de 1861); a data do ataque não é dada e pode ser anterior."
  },
  {
+  "id": "ilha-santa-maria-expulsao-1861",
+  "titulo": "Fazendeiros invadem a aldeia da Ilha de Santa Maria, no São Francisco, e expulsam os indígenas para as serras",
+  "data_inicio": "1861",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Santa Maria da Boa Vista",
+   "uf": "PE",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "aldeias",
+   "observacao": "Uma aldeia invadida; número de pessoas expulsas não informado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A invasão foi registrada pelo diretor-geral dos Índios de Pernambuco, o Barão de Guararapes. As câmaras de Cabrobó e de Boa Vista disputavam as ilhas indígenas, e em 1863 os moradores reclamaram o direito a elas.",
+  "fontes": [
+   {
+    "url": "https://www.teses.usp.br/teses/disponiveis/8/8138/tde-04102022-153000/publico/2022_EdivaniaGranjaDaSilvaOliveira_VCorrig.pdf",
+    "veiculo": "Oliveira, tese de doutorado (USP) sobre os Pankará, com documentos do SPI",
+    "tipo": "artigo",
+    "data": "2022"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "1861 é o ano do relatório do diretor-geral sobre a tomada das terras na região; a expulsão pode ser anterior."
+ },
+ {
   "id": "mucuri-massacre-quarenta-um-1861",
   "titulo": "\"Amansador de índios\" contratado por fazendeiros comanda massacre de 41 indígenas no Mucuri",
   "data_inicio": "1861",
@@ -4819,6 +4992,57 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "campelo-titulos-monte-mor-1868",
+  "titulo": "Comendador Campelo manda prender indígenas de Monte-Mór e troca a liberdade por títulos de terra",
+  "data_inicio": "1868",
+  "data_fim": "1917",
+  "precisao_data": "seculo",
+  "local": {
+   "municipio": "Rio Tinto",
+   "uf": "PB",
+   "regiao": null,
+   "terra_indigena": "Potiguara de Monte-Mor"
+  },
+  "povos": [
+   "Potiguara"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "presos",
+   "observacao": "Número de presos não informado; mínimo lógico do plural. A fonte não descreve violência física. Cerca de 30 títulos foram tomados."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Morador de Mamanguape, ele mandava perseguir e prender \"por motivos fúteis\", visitava os presos e oferecia a soltura em troca dos títulos dos lotes recebidos em 1868. Mais tarde, os títulos foram vendidos aos Lundgren, donos da Companhia de Tecidos Rio Tinto. O relato é de um ofício do posto do SPI, de 1940.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpb.br/jspui/bitstream/123456789/24800/1/ArthurRamalhoFreire_Dissert.pdf",
+    "veiculo": "Freire, dissertação (UFPB), com base em Amorim (1970)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A fonte diz não saber a época. O projeto usa o intervalo entre a entrega dos títulos (1868) e o início das compras dos Lundgren (1917).",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 1,
+    "max": 1,
+    "unidade": "terras",
+    "observacao": "Lotes do aldeamento de Monte-Mór: cerca de 30 títulos."
+   }
+  ]
  },
  {
   "id": "terena-pos-guerra-esbulho",
@@ -5808,6 +6032,46 @@
   "nota_data": "O levante começou em 24/05/1893; a perseguição e a expedição de Igreja Nova (na festa de São Pedro) vieram depois, sem data exata nas fontes."
  },
  {
+  "id": "serra-negra-expedicao-1894",
+  "titulo": "Moradores de Floresta organizam expedição armada contra indígenas da Serra Negra, em Pernambuco",
+  "data_inicio": "1894",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Floresta",
+   "uf": "PE",
+   "regiao": "Serra Negra",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Número de atingidos, feridos ou mortos não informado. Número de pessoas não informado; mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Fazendeiros e moradores já haviam pedido reforço policial contra os indígenas, que chamavam de \"criminosos\". A expedição foi numerosa, e os indígenas resistiram ao ataque. Depois dela, as notícias sobre eles na região cessam.",
+  "fontes": [
+   {
+    "url": "https://www.teses.usp.br/teses/disponiveis/8/8138/tde-04102022-153000/publico/2022_EdivaniaGranjaDaSilvaOliveira_VCorrig.pdf",
+    "veiculo": "Oliveira, tese de doutorado (USP) sobre os Pankará, com documentos do SPI",
+    "tipo": "artigo",
+    "data": "2022"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "grao-para-expedicao-schreiber-1894",
   "titulo": "Intérprete da Empresa Colonizadora da colônia Grão-Pará comanda expedição que mata ou fere Laklãnõ-Xokleng e captura duas crianças",
   "data_inicio": "1894-10",
@@ -5897,6 +6161,109 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "boca-da-mata-mortes-1900",
+  "titulo": "Doenças trazidas pelo avanço da pecuária e do garimpo matam milhares na região de Boca da Mata, em Roraima",
+  "data_inicio": "1900",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "RR",
+   "regiao": "Aldeia Boca da Mata",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Macuxi",
+   "Wapichana",
+   "Taurepang"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 5000,
+   "max": 5000,
+   "unidade": "pessoas",
+   "observacao": "ESTIMATIVA da memória oral: cinco mil mortos, segundo um morador da aldeia Boca da Mata. Não há contagem documental."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "denuncia",
+  "escala": "agregado",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Um morador da aldeia contou que cinco mil Macuxi, Wapichana e Taurepang morreram ali na primeira década do século XX e atribuiu as mortes a feitiço. O estudo citado na tese aponta outra causa: doenças levadas pelas frentes de criação de gado e de extração de minérios que avançavam sobre as terras indígenas.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O relato situa as mortes na primeira década do século XX.",
+  "fora_do_placar": "o número vem da memória oral da aldeia, sem contagem documental, e o período já é coberto pela estimativa de queda da população indígena no Império e na República."
+ },
+ {
+  "id": "campos-purus-macuxi-wapichana-1900",
+  "titulo": "Fazendeiro engana 36 Macuxi e Wapichana e os manda para seringais do Purus, onde vinte morrem",
+  "data_inicio": "1900",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "RR",
+   "regiao": "Vale do rio Uraricoera",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Macuxi",
+   "Wapichana"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 36,
+   "max": 36,
+   "unidade": "escravizados",
+   "observacao": "O chefe macuxi Pitá e outros 35. A tese de Vieira trata o caso como continuidade da escravidão indígena."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Campos, colono do Uraricoera, prometeu levá-los a Manaus e trazê-los de volta. O vapor desceu o Amazonas, e eles trabalharam seis anos nos seringais. Pitá contou a história ao etnógrafo Koch-Grünberg.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://tellus.ucdb.br/tellus/article/download/240/276/865",
+    "veiculo": "Cavalcante, \"O tempo do capitão Bessa\", revista Tellus (UCDB), n. 21",
+    "tipo": "artigo",
+    "data": "2011"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O relato, colhido na viagem de Koch-Grünberg (1911–1913), só diz que Pitá era jovem. A década de 1900 é estimativa do projeto, como limite mais recente.",
+  "outras_violencias": [
+   {
+    "tipo": "indireta",
+    "min": 20,
+    "max": 20,
+    "unidade": "pessoas",
+    "observacao": "Vinte mortos por febres nos seringais."
+   }
+  ]
  },
  {
   "id": "kaapor-aldeias-aniquiladas-1900",
@@ -6580,6 +6947,130 @@
   "nota_data": "O ISA diz \"por volta de 1910\"."
  },
  {
+  "id": "bessa-uraricoera-maraca-1911",
+  "titulo": "Fazendeiro Bessa mata três Purukotó e um Máku e queima as casas dos povos de Maracá",
+  "data_inicio": "1911",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RR",
+   "regiao": "Ilha de Maracá, rio Uraricoera",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Purukotó",
+   "Máku"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 6,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Quatro assassinados. \"Muitos, especialmente as crianças\", morreram de febre na mata depois da expulsão; o mínimo soma dois pelo plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Foi acusado e logo absolvido, com testemunho de amigos do partido do governo, segundo Koch-Grünberg.",
+  "resumo": "Bessa dizia ser dono da terra e queimou as casas na época das chuvas. Na memória da aldeia Boqueirão, ele acorrentava trabalhadores ao tronco durante a noite e levava à força mulheres e órfãos para as fazendas.",
+  "fontes": [
+   {
+    "url": "https://tellus.ucdb.br/tellus/article/download/240/276/865",
+    "veiculo": "Cavalcante, \"O tempo do capitão Bessa\", revista Tellus (UCDB), n. 21",
+    "tipo": "artigo",
+    "data": "2011"
+   },
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "1911 é o início da viagem de Koch-Grünberg, que registrou os crimes como já ocorridos.",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 2,
+    "max": null,
+    "unidade": "estruturas",
+    "observacao": "Casas queimadas; número não informado."
+   },
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "Trabalho forçado nas fazendas, segundo a memória oral; número não informado."
+   }
+  ]
+ },
+ {
+  "id": "serrinha-manoel-bento-1911",
+  "titulo": "Manoel Bento de Souza força Kaingang a trabalhar em suas lavouras e mata dois na Serrinha",
+  "data_inicio": "1911",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Norte do Rio Grande do Sul",
+   "terra_indigena": "Serrinha"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": 2,
+   "unidade": "pessoas",
+   "observacao": "Dois Kaingang assassinados, segundo o relatório do inspetor do SPILTN."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O inspetor denunciou e afastou os responsáveis por abusos nos toldos, segundo a tese consultada. Sem informação sobre processo pelas mortes.",
+  "resumo": "Os Kaingang do Toldo de Serrinha eram coagidos a trabalhar nas lavouras dele. Depois dos assassinatos, cometidos dentro do toldo, parte do grupo se refugiou em outro lugar e formou o Toldo de Erechim. O caso está no relatório do inspetor Raul Abbott, de 16 de janeiro de 1912.",
+  "fontes": [
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O relatório é de janeiro de 1912 e não data os assassinatos; o projeto usa 1911 como limite mais recente.",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "Trabalho forçado nas lavouras de Manoel Bento de Souza. Número de pessoas não informado; mínimo lógico do plural."
+   },
+   {
+    "tipo": "territorio",
+    "min": null,
+    "max": null,
+    "unidade": "deslocados",
+    "observacao": "Parte do grupo fugiu e formou o Toldo de Erechim; número não informado."
+   }
+  ]
+ },
+ {
   "id": "umutina-epidemias-1911",
   "titulo": "Epidemias reduzem os Umutina de 300 a 15 pessoas depois da \"pacificação\"",
   "data_inicio": "1911",
@@ -6620,6 +7111,49 @@
   "lideranca": null,
   "nota_data": "O fim é inferido: a epidemia que reduziu o grupo a 15 pessoas veio \"em apenas dois anos\" depois de 1943.",
   "data_estimada": true
+ },
+ {
+  "id": "ventarra-engenho-jose-cabral-1911",
+  "titulo": "Fazendeiro José Cabral submete Kaingang a trabalho forçado em engenho de erva-mate no Toldo de Ventarra",
+  "data_inicio": "1911",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Norte do Rio Grande do Sul",
+   "terra_indigena": "Ventarra"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "Número de pessoas não informado; mínimo lógico do plural. Trabalho forçado pago apenas com mantimentos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O inspetor denunciou e afastou os responsáveis por abusos nos toldos, segundo a tese consultada.",
+  "resumo": "Quando o SPILTN chegou ao toldo, os Kaingang eram obrigados a trabalhar parte do ano no engenho do fazendeiro e recebiam em mantimentos. A situação foi descrita pelo inspetor Raul Abbott em relatório de 16 de janeiro de 1912.",
+  "fontes": [
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O relatório de janeiro de 1912 trata da situação encontrada na chegada do SPILTN; o projeto usa 1911."
  },
  {
   "id": "apurina-seruini-seringueiros-1913",
@@ -7027,6 +7561,54 @@
     "observacao": "A \"Vila Kaingang\" foi destruída e a população, transferida."
    }
   ]
+ },
+ {
+  "id": "amarelao-joao-camara-1917",
+  "titulo": "João Câmara e outros fazendeiros tomam as terras dos Mendonça do Amarelão para plantar algodão",
+  "data_inicio": "1917",
+  "data_fim": "1940",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "João Câmara",
+   "uf": "RN",
+   "regiao": null,
+   "terra_indigena": "Mendonça do Amarelão"
+  },
+  "povos": [
+   "Potiguara"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Uma terra. A fonte não informa a área perdida."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O povo do Amarelão ficou sem as terras e passou a trabalhar como boia-fria nas fazendas. João Câmara, empresário e político, dá nome ao município. Um morador conta que a tomada começou ainda no século XIX.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufrn.br/mneme/article/download/172/162/380",
+    "veiculo": "Guerra, \"Os Mendonça do Amarelão\", revista Mneme (UFRN), v. 4, n. 8",
+    "tipo": "artigo",
+    "data": "2003"
+   },
+   {
+    "url": "https://ti.socioambiental.org/en/terras-indigenas/6388",
+    "veiculo": "ISA — Terras Indígenas no Brasil, Mendonça do Amarelão",
+    "tipo": "indigenista",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O período 1917–1940 é o indicado por uma religiosa ouvida pela autora."
  },
  {
   "id": "gripe-1918-norte-de-goias",
@@ -7449,6 +8031,57 @@
     "max": null,
     "unidade": "estruturas",
     "observacao": "Malocas queimadas; número não informado."
+   }
+  ]
+ },
+ {
+  "id": "carijos-aguas-belas-1921",
+  "titulo": "Invasores de terras queimam as casas dos Carijós, hoje Fulni-ô, e assassinam indígenas em Águas Belas",
+  "data_inicio": "1921",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Águas Belas",
+   "uf": "PE",
+   "regiao": null,
+   "terra_indigena": "Fulni-ô"
+  },
+  "povos": [
+   "Fulni-ô"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Número de mortos não informado; mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O padre Alfredo Dâmaso foi ao Rio de Janeiro denunciar a perseguição aos 500 Carijós. A viagem resultou na instalação de um posto do SPI, que funcionava desde 1924.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaanthropologicas/article/download/23719/19374/46875",
+    "veiculo": "Silva, revista Anthropológicas (UFPE), v. 21, n. 2, p. 292",
+    "tipo": "artigo",
+    "data": "2010"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "1921 é o ano da denúncia; os crimes são anteriores ou do mesmo ano.",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 2,
+    "max": null,
+    "unidade": "estruturas",
+    "observacao": "Casas incendiadas; número não informado."
    }
   ]
  },
@@ -8630,6 +9263,89 @@
   "nota_data": "A fonte situa as ações \"especialmente durante gestão ditatorial de Getúlio Vargas\"; o projeto usou o período do Estado Novo (1937–1945)."
  },
  {
+  "id": "gripe-garimpo-cotingo-1939",
+  "titulo": "Gripe mata mais de 150 indígenas na região tomada pelo garimpo do alto Cotingo",
+  "data_inicio": "1939",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Uiramutã",
+   "uf": "RR",
+   "regiao": null,
+   "terra_indigena": "Raposa Serra do Sol"
+  },
+  "povos": [
+   "Povos da região do Cotingo (não identificados na fonte)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 151,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "\"Mais de 150\", segundo um garimpeiro; parte vinha da Guiana Inglesa. Só na maloca Uiramutã morreram mais de 20."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Cerca de 700 pessoas trabalhavam no ouro do Cotingo, atraídas pela propaganda do garimpeiro Severino Pereira da Silva. O monge Alcuíno Meyer registrou as mortes. A fonte não indica transmissão intencional.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A carta de Meyer é de 1º de janeiro de 1940; a epidemia é anterior e não tem data."
+ },
+ {
+  "id": "guarita-jose-ferraz-1939",
+  "titulo": "Administrador do Toldo Guarita impõe \"política de escravidão\" aos Kaingang, denuncia funcionário do SPI",
+  "data_inicio": "1939",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Noroeste do Rio Grande do Sul",
+   "terra_indigena": "Guarita"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "Número de pessoas não informado; mínimo lógico do plural. O termo escravidão é do funcionário do SPI."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "José Ferraz administrava o toldo por nomeação do governo do estado. O funcionário Nedyr Vieira escreveu, em novembro de 1939, que imperava ali \"uma politica de escravidão á vida dos índios\" e que a própria direção os explorava.",
+  "fontes": [
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "kambiwa-cabeca-de-pena-1939",
   "titulo": "Polícia de Inajá prende e tortura Cabeça-de-Pena, líder Kambiwá",
   "data_inicio": "1939",
@@ -8674,6 +9390,52 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "Líder Kambiwá (Fiocruz)"
+ },
+ {
+  "id": "monte-mor-lundgren-1939",
+  "titulo": "Companhia de Tecidos Rio Tinto expulsa as últimas famílias Potiguara da vila da Preguiça",
+  "data_inicio": "1939",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Rio Tinto",
+   "uf": "PB",
+   "regiao": null,
+   "terra_indigena": "Potiguara de Monte-Mor"
+  },
+  "povos": [
+   "Potiguara"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "familias",
+   "observacao": "Número de famílias não informado; mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A empresa dos Lundgren ocupou a vila de Monte-Mór para erguer uma nova fábrica e a vila operária. Em agosto, indígenas foram ao posto do SPI pedir socorro contra as ameaças de expulsão. A companhia também arrancou ou deslocou marcos da reserva.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpb.br/jspui/bitstream/123456789/24800/1/ArthurRamalhoFreire_Dissert.pdf",
+    "veiculo": "Freire, dissertação (UFPB), com base em Amorim (1970)",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://periodicos.ufpe.br/revistas/reia/article/download/230057/28987/112481",
+    "veiculo": "Palitot, \"Os Potiguara de Monte-Mór e a cidade de Rio Tinto\" (UFPE)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "ava-canoeiro-cacadores-cara-preta",
@@ -9254,6 +10016,47 @@
   "nota_data": "Data da chegada à aldeia São João segundo o ISA; a CNV fala em \"início dos anos 1940\"."
  },
  {
+  "id": "passo-grande-remocao-1941",
+  "titulo": "Encarregado do SPI esvazia o Toldo do Passo Grande e arrenda as terras a particulares",
+  "data_inicio": "1941",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Cacique Doble",
+   "uf": "RS",
+   "regiao": null,
+   "terra_indigena": "Passo Grande do Forquilha"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 6,
+   "max": 6,
+   "unidade": "familias",
+   "observacao": "Seis famílias, segundo o próprio encarregado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O toldo não foi reconhecido nem demarcado pelo estado ou pelo SPI.",
+  "resumo": "Mario Arnaud Sampaio levou as famílias para dentro do posto Cacique Doble, a 12 quilômetros, com o argumento de que as terras não serviam para plantar e era difícil fiscalizar os dois lugares. Em seguida arrendou a área por cinco anos.",
+  "fontes": [
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "manoki-seringueiros-1942",
   "titulo": "Seringueiros intensificam os ataques aos Manoki; dizimados, os sobreviventes se refugiam na missão de Utiariti",
   "data_inicio": "1942",
@@ -9384,6 +10187,48 @@
   "lideranca": null,
   "data_estimada": true,
   "nota_data": "O ISA diz \"por volta de 1944\" e \"no final dos anos 50\"."
+ },
+ {
+  "id": "cofavi-carvao-tupinikim-1944",
+  "titulo": "Governo do Espírito Santo entrega 10 mil hectares de terra Tupinikim à Cofavi para fazer carvão",
+  "data_inicio": "1944",
+  "data_fim": "1963",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Aracruz",
+   "uf": "ES",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupinikim"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Área de 10 mil hectares."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A Companhia Ferro e Aço de Vitória desmatou a área entre Aracruz e Barra do Riacho para produzir carvão vegetal. Quando faliu, em 1963, lenhadores e carvoeiros que não receberam indenização se instalaram como posseiros no território indígena.",
+  "fontes": [
+   {
+    "url": "https://ape.es.gov.br/media/PDF/Livros/Autores_pela_memoria/BR_APEES_02_Livro_Os_Tupinikim.pdf",
+    "veiculo": "Loureiro, livro sobre os Tupinikim (Arquivo Público do Estado do Espírito Santo)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O livro situa a chegada da empresa nos anos 1940 e registra a concessão em 1944."
  },
  {
   "id": "xukuru-rituais-delegacia-1944",
@@ -9724,9 +10569,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 6592,
+   "min": 6591,
    "max": null,
-   "observacao": "Total do relatório: 8.350. 1758 vítima(s) de 47 caso(s) de 1946–1988 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Estimativa mínima da Comissão Nacional da Verdade (2014) para apenas 10 povos analisados; o total real é considerado muito maior. Inclui eventos que aparecem como cards separados. Composição da estimativa (nota 2, p. 254): cerca de 1.180 Tapayuna, 118 Parakanã, 72 Araweté, mais de 14 Arara, 176 Panará, 2.650 Waimiri-Atroari, 3.500 Cinta Larga, 192 Xetá, no mínimo 354 Yanomami e 85 Xavante de Marãiwatsédé. A CNV diz não ousar apresentar estimativas para os Guarani e Kaiowá mortos no MS e no PR (nota 3)."
+   "observacao": "Total do relatório: 8.350. 1759 vítima(s) de 47 caso(s) de 1946–1988 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Estimativa mínima da Comissão Nacional da Verdade (2014) para apenas 10 povos analisados; o total real é considerado muito maior. Inclui eventos que aparecem como cards separados. Composição da estimativa (nota 2, p. 254): cerca de 1.180 Tapayuna, 118 Parakanã, 72 Araweté, mais de 14 Arara, 176 Panará, 2.650 Waimiri-Atroari, 3.500 Cinta Larga, 192 Xetá, no mínimo 354 Yanomami e 85 Xavante de Marãiwatsédé. A CNV diz não ousar apresentar estimativas para os Guarani e Kaiowá mortos no MS e no PR (nota 3)."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "oficial",
@@ -10096,6 +10941,49 @@
   "lideranca": null
  },
  {
+  "id": "ligeiro-iridiano-surras-1949",
+  "titulo": "Chefe do SPI manda surrar 22 Kaingang do posto do Ligeiro que faltaram ao trabalho na granja dele",
+  "data_inicio": "1949",
+  "data_fim": "1950",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Norte do Rio Grande do Sul",
+   "terra_indigena": "Ligeiro"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 22,
+   "max": 22,
+   "unidade": "pessoas",
+   "observacao": "22 pessoas citadas pelo nome por João Elias, Kaingang que fugiu do posto; uma delas era um rapaz de 15 anos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Iridiano Amarinho de Oliveira mandou a polícia do posto bater em João Pinto com borracha \"até ele gritar\", por ter visitado o toldo do Carreteiro; João Pinto ficou quatro dias de cama. Os outros foram surrados por atrasos de minutos ou faltas ao serviço, que era \"para a granja do chefe e não do toldo\". A denúncia saiu no jornal O Nacional.",
+  "fontes": [
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "João Elias contou, no início de 1950, que os maus-tratos vinham \"desde o ano passado até agora\"."
+ },
+ {
   "id": "xeta-exterminio",
   "titulo": "Quase extermínio do povo Xetá na frente cafeeira",
   "data_inicio": "1949",
@@ -10240,6 +11128,97 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "sao-marcos-garimpeiros-1949",
+  "titulo": "Garimpeiros submetem indígenas de Roraima a trabalho forçado, relata inspetor da fazenda São Marcos",
+  "data_inicio": "1949-08-05",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "RR",
+   "regiao": "Norte de Roraima",
+   "terra_indigena": "São Marcos"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "Número de pessoas não informado; mínimo lógico do plural. Trabalho forçado: 30 dias de serviço por uma calça, uma camisa, fósforos e fumo."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em memorial ao diretor do SPI, o inspetor da fazenda descreveu a exploração pelos garimpeiros como \"fato notório\". Relatou também a exploração sexual de meninas e mulheres indígenas nas malocas e nos garimpos.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "Data do memorial; a exploração descrita era contínua."
+ },
+ {
+  "id": "kaingang-paulino-almeida-spi",
+  "titulo": "Chefe do SPI prende 12 Kaingang e espanca e deporta o cacique Gervaso Lima",
+  "data_inicio": "1950",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Postos Cacique Doble e Paulino de Almeida",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 12,
+   "max": null,
+   "unidade": "presos",
+   "observacao": "12 presos, segundo depoimento."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Apurado pela comissão do Relatório Figueiredo (1967). Sem informação sobre punição nas fontes consultadas.",
+  "resumo": "Iridiano Amarinho de Oliveira perseguiu o cacique, que pedira parte do pinhal para uso dos indígenas; o pinhal foi todo vendido. Gervaso Lima foi preso e deportado para Curitiba por reclamar da devastação. Outro depoimento conta que o chefe deu três tiros contra Arlindo, que bebia água num cano do posto.",
+  "fontes": [
+   {
+    "url": "https://sites.uel.br/ndph/wp-content/uploads/2022/08/ACOES-E-PRATICAS-DO-SERVICO-DE-PROTECAO-AOS-INDIOS-DESCRITOS-NO-RELATORIO-FIGUEIREDO.pdf",
+    "veiculo": "Ações e práticas do Serviço de Proteção aos Índios descritos no Relatório Figueiredo (TCC, UEL), com citações do relatório de 1967",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Gervaso Lima era cacique",
+  "data_estimada": true,
+  "nota_data": "O depoimento, colhido para o Relatório Figueiredo (1967), não traz a data. Iridiano de Oliveira assinou ofícios como encarregado do Ligeiro em 1947 e 1950 e já estava em Guarita em 1957; o projeto usa a década de 1950."
  },
  {
   "id": "kamaiura-gripe-1950",
@@ -10592,6 +11571,47 @@
   "lideranca": null
  },
  {
+  "id": "cacique-doble-chefe-spi-1950",
+  "titulo": "Chefe do SPI prende, amarra e obriga indígenas a trabalhar para ele no posto Cacique Doble",
+  "data_inicio": "1950-08",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Cacique Doble",
+   "uf": "RS",
+   "regiao": null,
+   "terra_indigena": "Cacique Doble"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "Número de pessoas não informado; mínimo lógico do plural. Trabalho forçado, sem comida nem pagamento, segundo a denúncia."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Uma denúncia anônima enviada à inspetoria do SPI em Curitiba dizia que o diretor do posto estava \"judiando\" dos indígenas, \"prendendo amarrando fasendo trabalhar para elle\", sem alimento nem pagamento. A tese consultada não encontrou registro de responsabilização.",
+  "fontes": [
+   {
+    "url": "https://repositorio.upf.br/items/1a2a2d58-afd4-4bc7-96fc-030aa27734c9",
+    "veiculo": "Vanin, tese de doutorado (UPF), com documentos do SPI e do SPILTN",
+    "tipo": "artigo",
+    "data": null,
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "fogo-de-51-pataxo",
   "titulo": "Fogo de 51: massacre dos Pataxó em Barra Velha",
   "data_inicio": "1951",
@@ -10671,6 +11691,88 @@
   ]
  },
  {
+  "id": "luiz-limeira-pankara-1951",
+  "titulo": "Polícia de Floresta, a serviço da família Leite, expulsa a família de Luiz Limeira e derruba sua casa",
+  "data_inicio": "1951",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Carnaubeira da Penha",
+   "uf": "PE",
+   "regiao": "Serra da Cacaria",
+   "terra_indigena": "Pankará da Serra do Arapuá"
+  },
+  "povos": [
+   "Pankará"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "familias",
+   "observacao": "Uma família: Luiz Limeira, a mulher grávida, Luiza, e os filhos menores."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Ficaram sem abrigo e sem comida. Os invasores tomaram o sítio e confiscaram 300 cuias de farinha. O antropólogo Hohenthal, que denunciou o caso ao SPI, atribuiu a perseguição à resistência de Luiz à escravização e ao seu papel nos rituais.",
+  "fontes": [
+   {
+    "url": "https://www.teses.usp.br/teses/disponiveis/8/8138/tde-04102022-153000/publico/2022_EdivaniaGranjaDaSilvaOliveira_VCorrig.pdf",
+    "veiculo": "Oliveira, tese de doutorado (USP), pp. 108–109, com o relatório de Hohenthal ao SPI (1952)",
+    "tipo": "artigo",
+    "data": "2022"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Liderança religiosa Pankará, segundo Hohenthal"
+ },
+ {
+  "id": "rodelas-encarregado-spi-tiros-1951",
+  "titulo": "Encarregado do SPI atira durante festa indígena em Rodelas e atinge três indígenas",
+  "data_inicio": "1951",
+  "data_fim": "1952",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Rodelas",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tuxá"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 3,
+   "max": 3,
+   "unidade": "pessoas",
+   "observacao": "Três indígenas atingidos por tiros de revólver; um não indígena também foi atingido. A fonte não informa o estado de saúde deles."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O SPI transferiu o encarregado para o posto Alfredo Dâmaso, em Alagoas. Sem informação sobre punição.",
+  "resumo": "Manoel Novaes, encarregado do posto do SPI, disparou depois de uma discussão na festa. O próprio servidor contou o caso ao antropólogo William Hohenthal, que o registrou em relatório de julho de 1952.",
+  "fontes": [
+   {
+    "url": "https://www.teses.usp.br/teses/disponiveis/8/8138/tde-04102022-153000/publico/2022_EdivaniaGranjaDaSilvaOliveira_VCorrig.pdf",
+    "veiculo": "Oliveira, tese de doutorado (USP) sobre os Pankará, com documentos do SPI",
+    "tipo": "artigo",
+    "data": "2022"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "Hohenthal percorreu a região entre outubro de 1951 e março de 1952 e estava em Rodelas quando chegou a ordem de transferência; os tiros foram antes, sem data exata."
+ },
+ {
   "id": "tuxa-roque-rodelas-1951",
   "titulo": "Jagunços de três coronéis atacam os Tuxá que voltavam às suas terras em Rodelas",
   "data_inicio": "1951",
@@ -10709,6 +11811,76 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "Cacique Tuxá"
+ },
+ {
+  "id": "xavante-parabubure-1955",
+  "titulo": "Fazendeiros atacam aldeias Xavante com armas, roupas contaminadas e carne envenenada",
+  "data_inicio": "1951",
+  "data_fim": "1958",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": "Região do rio Couto Magalhães e Culuene",
+   "terra_indigena": "Parabubure"
+  },
+  "povos": [
+   "Xavante"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "No ataque de 1951 a Parabubu, \"vários\" foram mortos (Garfield); mínimo lógico do plural. As mortes dos ataques seguintes não têm número."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Em 1951, fazendeiros e capangas atacaram a aldeia Parabubu, mataram, feriram dezenas e queimaram casas. As investidas seguintes incluíram roupas contaminadas de propósito. Até 1958, toda a população Xavante entre os rios Couto Magalhães e Culuene havia sido expulsa para missões salesianas e postos do SPI.",
+  "fontes": [
+   {
+    "url": "https://periodicos.pucminas.br/cadernoshistoria/article/download/23078/17529/92125",
+    "veiculo": "Artigo nos Cadernos de História (PUC Minas)",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://muse.jhu.edu/article/12433/pdf",
+    "veiculo": "Garfield, Hispanic American Historical Review, v. 80, n. 3, pp. 537–538 (trecho de abertura)",
+    "tipo": "artigo",
+    "data": "2000-08",
+    "verificado_navegador": true
+   },
+   {
+    "url": "https://doi.org/10.5433/2176-6665.2017v22n2p146",
+    "veiculo": "Oliveira, artigo sobre os Xavante, revista Mediações (UEL), v. 22, n. 2",
+    "tipo": "artigo",
+    "data": "2017"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 1,
+    "max": null,
+    "unidade": "aldeias",
+    "observacao": "Aldeias abandonadas; ao menos Parabubure."
+   },
+   {
+    "tipo": "agressao_fisica",
+    "min": 20,
+    "max": null,
+    "unidade": "atingidos",
+    "observacao": "Dezenas de feridos no ataque de 1951 (Garfield)."
+   }
+  ],
+  "nota_data": "Garfield data o ataque a Parabubu de 1951; um entrevistado ouvido em outro artigo fala em 1955. O fim é o exílio, em 1958."
  },
  {
   "id": "costa-do-estrela-milton-correa-1952",
@@ -11151,6 +12323,46 @@
   ]
  },
  {
+  "id": "napoleao-cerca-emiliano-medeiros-1953",
+  "titulo": "Fazendeiro Emiliano Medeiros cerca as terras da comunidade Napoleão, em Roraima",
+  "data_inicio": "1953-03",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": null,
+   "uf": "RR",
+   "regiao": "Comunidade Napoleão",
+   "terra_indigena": "Raposa Serra do Sol"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Terras da comunidade Napoleão."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O tuxaua Candido Adriano da Silva Mota foi à sede da fazenda São Marcos pedir providências imediatas ao SPI. O funcionário Alberto Luz comunicou a queixa por telegrama.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "chimbangue-spi-1954",
   "titulo": "SPI e governo de Santa Catarina fazem acordo para \"limpar\" o Toldo Chimbangue",
   "data_inicio": "1954",
@@ -11483,55 +12695,6 @@
   "lideranca": null
  },
  {
-  "id": "xavante-parabubure-1955",
-  "titulo": "Fazendeiros atacam aldeias Xavante com armas, roupas contaminadas e carne envenenada",
-  "data_inicio": "1955",
-  "data_fim": "1958",
-  "precisao_data": "ano",
-  "local": {
-   "municipio": null,
-   "uf": "MT",
-   "regiao": "Região do rio Couto Magalhães e Culuene",
-   "terra_indigena": "Parabubure"
-  },
-  "povos": [
-   "Xavante"
-  ],
-  "tipo": "morte",
-  "vitimas": {
-   "min": 1,
-   "max": null,
-   "unidade": "pessoas",
-   "observacao": "Sem número: a fonte cita \"assassinato\" entre as violências. Mínimo lógico de um."
-  },
-  "natureza_contagem": "documentada",
-  "grau_confirmacao": "apurado",
-  "escala": "caso",
-  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
-  "resumo": "As investidas, com roupas contaminadas de propósito, levaram ao exílio dos Xavante em 1958 para missões salesianas e postos do SPI. Um entrevistado conta que Parabubure foi atacada em 1955 e que os sobreviventes foram para Sangradouro.",
-  "fontes": [
-   {
-    "url": "https://periodicos.pucminas.br/cadernoshistoria/article/download/23078/17529/92125",
-    "veiculo": "Artigo nos Cadernos de História (PUC Minas)",
-    "tipo": "artigo",
-    "data": null
-   }
-  ],
-  "imagem": null,
-  "status": "aprovado",
-  "origem": "manual",
-  "lideranca": null,
-  "outras_violencias": [
-   {
-    "tipo": "territorio",
-    "min": 1,
-    "max": null,
-    "unidade": "aldeias",
-    "observacao": "Aldeias abandonadas; ao menos Parabubure."
-   }
-  ]
- },
- {
   "id": "antonio-cascorado-1956",
   "titulo": "Assassinato do líder maxakali Antônio Cascorado",
   "data_inicio": "1956",
@@ -11579,6 +12742,46 @@
   "lideranca": "Líder da área do Pradinho",
   "nota_data": "O ISA liga a decisão de 1956 ao assassinato; o ano do crime é inferido dessa frase.",
   "data_estimada": true
+ },
+ {
+  "id": "xavante-xavantina-capitariquara-1956",
+  "titulo": "SPI retira 200 Xavante de Xavantina porque \"incomodavam os colonos\"",
+  "data_inicio": "1956",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Nova Xavantina",
+   "uf": "MT",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Xavante"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 200,
+   "max": 200,
+   "unidade": "deslocados",
+   "observacao": "Grupo de duzentas pessoas, segundo o artigo."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Foram levados para Capitariquara, a 120 km, lugar escolhido para que \"não pudessem retornar com facilidade\", contou um ex-funcionário do SPI. Os Xavante dizem que foram expulsos de uma terra que era sua.",
+  "fontes": [
+   {
+    "url": "https://doi.org/10.5433/2176-6665.2017v22n2p146",
+    "veiculo": "Oliveira, artigo sobre os Xavante, revista Mediações (UEL), v. 22, n. 2",
+    "tipo": "artigo",
+    "data": "2017"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "krenak-aguas-formosas-1957",
@@ -12249,6 +13452,46 @@
   ]
  },
  {
+  "id": "cacaria-fonte-agua-1960",
+  "titulo": "Moradora impede indígenas da Serra da Cacaria de usar a fonte de água comum",
+  "data_inicio": "1960",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Carnaubeira da Penha",
+   "uf": "PE",
+   "regiao": null,
+   "terra_indigena": "Pankará da Serra do Arapuá"
+  },
+  "povos": [
+   "Pankará"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Número de pessoas não informado; mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Luiz Limeira foi a Recife com outros indígenas pedir providências ao SPI contra dona Clarinha. O chefe da inspetoria escreveu ao comissário de polícia de Carnaubeira da Penha, em 25 de agosto, para que o acesso à água fosse permitido.",
+  "fontes": [
+   {
+    "url": "https://www.teses.usp.br/teses/disponiveis/8/8138/tde-04102022-153000/publico/2022_EdivaniaGranjaDaSilvaOliveira_VCorrig.pdf",
+    "veiculo": "Oliveira, tese de doutorado (USP) sobre os Pankará, com documentos do SPI",
+    "tipo": "artigo",
+    "data": "2022"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "ilha-do-bananal-invasao-gado",
   "titulo": "Criadores de gado invadem a Ilha do Bananal, com taxa de pastagem cobrada pela Funai",
   "data_inicio": "1960",
@@ -12328,48 +13571,6 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null,
-  "data_estimada": true,
-  "nota_data": "O depoimento, colhido para o Relatório Figueiredo (1967), não traz a data nos trechos consultados; o projeto situa o caso na década de 1960, como limite mais recente."
- },
- {
-  "id": "kaingang-paulino-almeida-spi",
-  "titulo": "Chefe do SPI prende 12 Kaingang e espanca e deporta o cacique Gervaso Lima",
-  "data_inicio": "1960",
-  "data_fim": null,
-  "precisao_data": "decada",
-  "local": {
-   "municipio": null,
-   "uf": "RS",
-   "regiao": "Postos Cacique Doble e Paulino de Almeida",
-   "terra_indigena": null
-  },
-  "povos": [
-   "Kaingang"
-  ],
-  "tipo": "agressao_fisica",
-  "vitimas": {
-   "min": 12,
-   "max": null,
-   "unidade": "presos",
-   "observacao": "12 presos, segundo depoimento."
-  },
-  "natureza_contagem": "documentada",
-  "grau_confirmacao": "apurado",
-  "escala": "caso",
-  "situacao": "Apurado pela comissão do Relatório Figueiredo (1967). Sem informação sobre punição nas fontes consultadas.",
-  "resumo": "Iridiano Amarinho de Oliveira perseguiu o cacique, que pedira parte do pinhal para uso dos indígenas; o pinhal foi todo vendido. Outro depoimento conta que ele deu três tiros contra Arlindo, que bebia água num cano do posto.",
-  "fontes": [
-   {
-    "url": "https://sites.uel.br/ndph/wp-content/uploads/2022/08/ACOES-E-PRATICAS-DO-SERVICO-DE-PROTECAO-AOS-INDIOS-DESCRITOS-NO-RELATORIO-FIGUEIREDO.pdf",
-    "veiculo": "Ações e práticas do Serviço de Proteção aos Índios descritos no Relatório Figueiredo (TCC, UEL), com citações do relatório de 1967",
-    "tipo": "artigo",
-    "data": null
-   }
-  ],
-  "imagem": null,
-  "status": "aprovado",
-  "origem": "manual",
-  "lideranca": "Gervaso Lima era cacique",
   "data_estimada": true,
   "nota_data": "O depoimento, colhido para o Relatório Figueiredo (1967), não traz a data nos trechos consultados; o projeto situa o caso na década de 1960, como limite mais recente."
  },
@@ -12810,6 +14011,48 @@
   "data_estimada": true
  },
  {
+  "id": "alfredo-celestino-prisao-1962",
+  "titulo": "Chefe do SPI apoia a prisão do cacique Alfredo Celestino e a polícia volta a persegui-lo, em Palmeira dos Índios",
+  "data_inicio": "1962-07",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Palmeira dos Índios",
+   "uf": "AL",
+   "regiao": null,
+   "terra_indigena": "Fazenda Canto"
+  },
+  "povos": [
+   "Xukuru-Kariri"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "presos",
+   "observacao": "O cacique já havia sido preso quando o chefe do posto escreveu, em julho de 1962. As fontes divergem sobre o motivo: o chefe Mário Furtado alega cultivo e venda de maconha; a família e lideranças falam em perseguição a quem denunciava os abusos dele. A fonte não descreve violência física na prisão."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Mário da Silva Furtado escreveu que concordou com a prisão \"correcional\". Naquele mês, soldados da Polinter entraram nas roças, e o cacique teve de fugir. Miguel Celestino contou que o chefe pôs a polícia em cima dele várias vezes. Em 1985, lideranças acusaram Furtado de contratar pessoas para matá-lo.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/16997/1/39M386c%20Disserta%c3%a7%c3%a3o.pdf",
+    "veiculo": "Martins, dissertação de mestrado (UFPE) sobre os Xucuru-Kariri",
+    "tipo": "artigo",
+    "data": "1993"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Alfredo Celestino era cacique",
+  "data_estimada": true,
+  "nota_data": "Data do aviso do posto; a prisão é anterior e não foi datada."
+ },
+ {
   "id": "celas-postos-spi-sul",
   "titulo": "Celas e \"câmara escura\" nos postos do SPI no Sul",
   "data_inicio": "1963",
@@ -12919,6 +14162,48 @@
   ],
   "nota_data": "A Encyclopedia.com atribui o ataque a acusações de roubo de gado, que é a versão dos fazendeiros.",
   "data_estimada": false
+ },
+ {
+  "id": "palmeira-homicidios-1963-1991",
+  "titulo": "Não indígenas matam quatro Xukuru-Kariri em Palmeira dos Índios em quase três décadas",
+  "data_inicio": "1963",
+  "data_fim": "1991",
+  "precisao_data": "decada",
+  "local": {
+   "municipio": "Palmeira dos Índios",
+   "uf": "AL",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Xukuru-Kariri"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 4,
+   "max": 4,
+   "unidade": "pessoas",
+   "observacao": "Leonardo Cosme, Antonio Cosme, J. Belo Feitosa e M. Maranduba, segundo levantamento feito com os próprios indígenas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "agregado",
+  "situacao": "Segundo o quadro: um condenado pela morte de Antonio Cosme; um autor internado em manicômio judicial pela morte de M. Maranduba; os outros dois casos não foram resolvidos.",
+  "resumo": "A lista está num quadro de homicídios da pesquisa de Sílvia Martins, sem as datas nem as circunstâncias de cada morte.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/16997/1/39M386c%20Disserta%c3%a7%c3%a3o.pdf",
+    "veiculo": "Martins, dissertação de mestrado (UFPE) sobre os Xucuru-Kariri",
+    "tipo": "artigo",
+    "data": "1993"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A pesquisa fala em quase três décadas, sem datar cada morte; o projeto usa o intervalo aproximado de 1963 a 1991."
  },
  {
   "id": "xoko-caicara-venda-1963",
@@ -13405,6 +14690,46 @@
   "lideranca": null
  },
  {
+  "id": "atikum-arrendamento-spi-1966",
+  "titulo": "Chefe de posto do SPI entrega terras Atikum a não indígenas e fica com a renda, denuncia abaixo-assinado",
+  "data_inicio": "1966",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Carnaubeira da Penha",
+   "uf": "PE",
+   "regiao": null,
+   "terra_indigena": "Atikum"
+  },
+  "povos": [
+   "Atikum"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Terras da Serra Umã; área não informada."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Segundo os indígenas, Manoel Olímpio Novaes liberava terras desde o ano anterior para plantio no sistema de meia, e a parte do posto iria para ele. Pediram a saída do chefe. Outro relatório da época denunciou fazendeiros que invadiam e cercavam terras na serra.",
+  "fontes": [
+   {
+    "url": "https://www.teses.usp.br/teses/disponiveis/8/8138/tde-04102022-153000/publico/2022_EdivaniaGranjaDaSilvaOliveira_VCorrig.pdf",
+    "veiculo": "Oliveira, tese de doutorado (USP) sobre os Pankará, com documentos do SPI",
+    "tipo": "artigo",
+    "data": "2022"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "operacao-kaiabi-1966",
   "titulo": "\"Operação Kaiabi\": transferência dos Kawaiwete para o Parque do Xingu",
   "data_inicio": "1966",
@@ -13592,11 +14917,17 @@
   "grau_confirmacao": "apurado",
   "escala": "caso",
   "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
-  "resumo": "Com a entrada da Aracruz Florestal, \"no fim dos anos 60\", as roças tupiniquim foram \"cercadas e reduzidas\" e houve a \"progressiva expulsão dos índios\". Antigas aldeias foram destruídas, e os indígenas \"até hoje relatam as cenas de violência e desrespeito que sofreram\" (ISA).",
+  "resumo": "Com a entrada da Aracruz Florestal, \"no fim dos anos 60\", as roças tupiniquim foram \"cercadas e reduzidas\" e houve a \"progressiva expulsão dos índios\". Antigas aldeias foram destruídas, e os indígenas \"até hoje relatam as cenas de violência e desrespeito que sofreram\" (ISA). O cacique Lauro Martins contou à CPI da Aracruz, em 2002, que davam 24 horas para sair e, se a família ficasse, \"botavam fogo com a gente dentro de casa\".",
   "fontes": [
    {
     "url": "https://pib.socioambiental.org/pt/Povo:Tupiniquim",
     "veiculo": "ISA — Povos Indígenas no Brasil, Tupiniquim",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://ape.es.gov.br/media/PDF/Livros/Autores_pela_memoria/BR_APEES_02_Livro_Os_Tupinikim.pdf",
+    "veiculo": "Loureiro, História dos Povos Indígenas no Espírito Santo: os Tupinikim (Arquivo Público do ES)",
     "tipo": "artigo",
     "data": null
    }
@@ -13902,6 +15233,46 @@
     "veiculo": "Comissão Nacional da Verdade, Relatório, vol. II, texto 5, p. 230 (2014; cópia em marxists.org)",
     "tipo": "oficial",
     "data": "2014-12"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "cunha-puca-funai-1969",
+  "titulo": "Funai tira indígenas da área da fazenda Cunha-Pucá para atender o fazendeiro Alcides Lima",
+  "data_inicio": "1969",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RR",
+   "regiao": "Serra da Tábua Lascada",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo não identificado na fonte"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "Número não informado; mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O chefe do escritório da Funai em Boa Vista comunicou ao governador que havia \"resolvido\" a disputa. Os indígenas foram empurrados para as matas da serra da Tábua Lascada.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
    }
   ],
   "imagem": null,
@@ -14536,6 +15907,48 @@
   "data_estimada": true
  },
  {
+  "id": "maloca-barata-despejo-1971",
+  "titulo": "Juiz manda despejar os Wapichana da maloca da Barata a pedido do dono da fazenda Triunfo",
+  "data_inicio": "1971",
+  "data_fim": "1979",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RR",
+   "regiao": "Região do Taiano",
+   "terra_indigena": "Barata/Livramento"
+  },
+  "povos": [
+   "Wapichana"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "O tuxaua e outros indígenas; número não informado. Mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "A maloca foi declarada de posse permanente dos indígenas em 25 de maio de 1982.",
+  "resumo": "Epitácio Lucena dizia ter comprado do tuxaua uma barraca e 700 hectares por cem cruzeiros. O pedido de retirada foi feito pelo filho, promotor público, embora a Funai já reconhecesse a área como indígena.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A tese data o pedido à Justiça de 1971 e o caso de 1979, ano da reportagem do Porantim que cita."
+ },
+ {
   "id": "aikewara-guerrilha-araguaia",
   "titulo": "Exército ocupa aldeias aikewara e força os homens a guiar tropas na Guerrilha do Araguaia",
   "data_inicio": "1972",
@@ -15117,6 +16530,48 @@
   "lideranca": null,
   "nota_data": "A CNV diz \"no segundo semestre de 1974\".",
   "data_estimada": true
+ },
+ {
+  "id": "aracruz-tupinikim-semiescravidao-1975",
+  "titulo": "Aracruz submete trabalhadores Tupinikim a regime de \"semiescravidão\", denuncia médico",
+  "data_inicio": "1975",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Aracruz",
+   "uf": "ES",
+   "regiao": null,
+   "terra_indigena": "Tupiniquim"
+  },
+  "povos": [
+   "Tupinikim"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "A expressão do médico é \"semiescravidão\". Ele não dá número; mínimo lógico do plural. Em 1978, cerca de 500 Tupinikim trabalhavam nas obras da empresa."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Expulsos das terras, os Tupinikim foram empregados no plantio de eucalipto e na construção da fábrica, e depois dispensados. O médico voluntário Sixto atendeu muitos que adoeceram pelo \"tratamento desumano\".",
+  "fontes": [
+   {
+    "url": "https://ape.es.gov.br/media/PDF/Livros/Autores_pela_memoria/BR_APEES_02_Livro_Os_Tupinikim.pdf",
+    "veiculo": "Loureiro, História dos Povos Indígenas no Espírito Santo: os Tupinikim (Arquivo Público do ES)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "1975 é o ano do relatório de viagem da Funai em que a denúncia aparece."
  },
  {
   "id": "itaipu-ava-guarani",
@@ -15841,6 +17296,46 @@
   "lideranca": null
  },
  {
+  "id": "carana-ameaca-escola-1979",
+  "titulo": "Antonio Tataira ameaça atirar em indígenas que construíam escola na maloca do Caranã",
+  "data_inicio": "1979-10-05",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "RR",
+   "regiao": "Maloca do Caranã",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Sem feridos informados. Número de pessoas não informado; mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O tuxaua Olívio contou, em reunião de tuxauas em Normandia, que Tataira dizia ter comprado três caixas de balas para atirar nos indígenas por causa da escola. Em outra ocasião, ele já havia apontado o rifle contra eles.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "angelo-pankarare-1979",
   "titulo": "Ângelo Pankararé é morto em disputa de terra com um agricultor no norte da Bahia",
   "data_inicio": "1979-12",
@@ -15879,6 +17374,46 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "Liderança pankararé (a CNV cita o caso entre as mortes e atentados contra lideranças)"
+ },
+ {
+  "id": "japungu-pedrinhas-gameleira-1980",
+  "titulo": "Usina Japungu remove mais de 125 famílias Potiguara de Pedrinhas e Gameleira para plantar cana",
+  "data_inicio": "1980",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "local": {
+   "municipio": "Rio Tinto",
+   "uf": "PB",
+   "regiao": null,
+   "terra_indigena": "Potiguara de Monte-Mor"
+  },
+  "povos": [
+   "Potiguara"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 126,
+   "max": null,
+   "unidade": "familias",
+   "observacao": "Mais de 40 famílias de Pedrinhas e 85 da Gameleira."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Quase todas foram para Jaraguá, onde os quintais tiveram de ser divididos e o canavial chegava às casas. A família de Júlio Ventura saiu atemorizada pelos 300 búfalos soltos na área.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/reia/article/download/230057/28987/112481",
+    "veiculo": "Palitot, \"Os Potiguara de Monte-Mór e a cidade de Rio Tinto\" (UFPE)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "nelson-xangre-ameaca-1980",
@@ -16511,6 +18046,48 @@
   "data_estimada": true
  },
  {
+  "id": "ti-potiguara-reducao-1983",
+  "titulo": "Grupo interministerial corta 14 mil hectares da terra Potiguara",
+  "data_inicio": "1983",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Baía da Traição",
+   "uf": "PB",
+   "regiao": null,
+   "terra_indigena": "Potiguara"
+  },
+  "povos": [
+   "Potiguara"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Uma terra, reduzida em cerca de 40%: de 34.320 para 20.820 hectares."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A decisão contrariou os estudos da Funai e foi tomada à revelia dos indígenas. Atendia a um projeto agropecuário, a ocupantes do rio Camaratuba e à prefeitura de Baía da Traição. Várias aldeias ficaram de fora.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/reia/article/download/230057/28987/112481",
+    "veiculo": "Palitot, \"Os Potiguara de Monte-Mór e a cidade de Rio Tinto\" (UFPE)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O artigo cita 1983 e 1984 para a mesma demarcação."
+ },
+ {
   "id": "marcal-de-souza",
   "titulo": "Assassinato de Marçal de Souza Tupã'i",
   "data_inicio": "1983-11-25",
@@ -16875,6 +18452,46 @@
     "observacao": "Feridos no mesmo ataque; mínimo pelo plural."
    }
   ]
+ },
+ {
+  "id": "cafurna-pm-expulsao-1986",
+  "titulo": "Polícia Militar expulsa os Xukuru-Kariri de fazenda retomada junto à Mata da Cafurna",
+  "data_inicio": "1986",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Palmeira dos Índios",
+   "uf": "AL",
+   "regiao": null,
+   "terra_indigena": "Xukuru-Kariri"
+  },
+  "povos": [
+   "Xukuru-Kariri"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "Número não informado; mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O grupo obteve na Justiça o direito de voltar à fazenda, segundo a dissertação; o fazendeiro moveu ação de reintegração de posse.",
+  "resumo": "O grupo havia retomado 170 hectares contíguos à aldeia, com apoio dos Kariri-Xokó. Depois da expulsão, ocupou outra área, de 22 hectares, comprada pela Funai em 1988.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/16997/1/39M386c%20Disserta%c3%a7%c3%a3o.pdf",
+    "veiculo": "Martins, dissertação de mestrado (UFPE), \"Os caminhos da aldeia: índios Xucuru-Kariri em diferentes contextos situacionais\"",
+    "tipo": "artigo",
+    "data": "1993"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "sucuriy-despejo-1986",
@@ -17971,10 +19588,10 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 25,
-   "max": 25,
+   "min": 24,
+   "max": 24,
    "unidade": "pessoas",
-   "observacao": "Total do relatório: 27. 2 vítima(s) de 2 caso(s) de 1991 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Segundo o Cimi, citado pela Human Rights Watch: \"166 Indians were assassinated between 1988 and 1991; of these 27 were killed in 1991\". Dos assassinatos de 1991, o Cimi \"knew of only eleven cases in which any investigation was conducted\", com suspeitos presos em só dois. As fontes divergem quanto ao período do acumulado de 166: 1988–1991 no World Report 1993; 1983–1991 no relatório da Americas Watch de maio de 1992."
+   "observacao": "Total do relatório: 27. 3 vítima(s) de 3 caso(s) de 1991 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Segundo o Cimi, citado pela Human Rights Watch: \"166 Indians were assassinated between 1988 and 1991; of these 27 were killed in 1991\". Dos assassinatos de 1991, o Cimi \"knew of only eleven cases in which any investigation was conducted\", com suspeitos presos em só dois. As fontes divergem quanto ao período do acumulado de 166: 1988–1991 no World Report 1993; 1983–1991 no relatório da Americas Watch de maio de 1992."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -17994,6 +19611,52 @@
   "origem": "manual",
   "lideranca": null,
   "descontar_casos_individuais": true
+ },
+ {
+  "id": "hibes-menino-wassu-1991",
+  "titulo": "Hibes Menino, líder Wassu, é assassinado a mando de fazendeiros",
+  "data_inicio": "1991",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Joaquim Gomes",
+   "uf": "AL",
+   "regiao": null,
+   "terra_indigena": "Wassu-Cocal"
+  },
+  "povos": [
+   "Wassu"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Uma vítima."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A dissertação de Martins atribui o crime a fazendeiros locais e o cita entre os assassinatos de indígenas no Nordeste. O antropólogo Ivson Ferreira publicou no mesmo ano o artigo \"Hibes menino: o assassinato do líder Wassu\".",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/16997/1/39M386c%20Disserta%c3%a7%c3%a3o.pdf",
+    "veiculo": "Martins, dissertação de mestrado (UFPE), \"Os caminhos da aldeia: índios Xucuru-Kariri em diferentes contextos situacionais\"",
+    "tipo": "artigo",
+    "data": "1993"
+   },
+   {
+    "url": "https://www.ling.fi/Entradas%20diccionario/Dic=Wassu.pdf",
+    "veiculo": "Dicionário etnolinguístico, verbete Wassu (referência do artigo de Ferreira, 1991)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Líder Wassu, segundo Ferreira (1991)"
  },
  {
   "id": "genildo-kambiwa-tortura-sao-luis-1991",
@@ -18165,6 +19828,48 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "gracindo-funai-xukuru-kariri-1991",
+  "titulo": "Chefe de posto da Funai espanca José Celestino e joga o carro contra dois Xukuru-Kariri",
+  "data_inicio": "1991-04",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Palmeira dos Índios",
+   "uf": "AL",
+   "regiao": null,
+   "terra_indigena": "Xukuru-Kariri"
+  },
+  "povos": [
+   "Xukuru-Kariri"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 3,
+   "max": 3,
+   "unidade": "atingidos",
+   "observacao": "José Celestino, espancado, e duas pessoas contra quem o carro foi jogado; ferimentos não informados."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A denúncia contra o capitão Gracindo foi feita por Graciliana, filha do cacique Manoel Celestino. Ela contou que a família era perseguida desde 1989 e que ele arrombou a porta da casa onde ficava o telefone.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/16997/1/39M386c%20Disserta%c3%a7%c3%a3o.pdf",
+    "veiculo": "Martins, dissertação de mestrado (UFPE), \"Os caminhos da aldeia: índios Xucuru-Kariri em diferentes contextos situacionais\"",
+    "tipo": "artigo",
+    "data": "1993"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "Abril de 1991 é a data das reportagens do Jornal de Alagoas; os fatos ocorreram a partir de 1989."
  },
  {
   "id": "negarote-colonos-tiros-1991",
@@ -18562,6 +20267,52 @@
     "veiculo": "Anistia Internacional, \"Brazil: 'We are the land': Indigenous peoples' struggle for human rights\" (AMR 19/32/92)",
     "tipo": "relatorio",
     "data": "1992-12"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "amarelao-retomada-prisoes-1993",
+  "titulo": "Polícia prende dois Mendonça do Amarelão numa retomada e os amarra a uma cancela",
+  "data_inicio": "1993",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "João Câmara",
+   "uf": "RN",
+   "regiao": null,
+   "terra_indigena": "Mendonça do Amarelão"
+  },
+  "povos": [
+   "Potiguara"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": 2,
+   "unidade": "presos",
+   "observacao": "O cunhado e o sogro de Titinho, que ficaram com as mãos amarradas para trás."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A polícia cumpria ordem judicial contra a ocupação das fazendas. Os dois foram soltos depois de 48 horas, com a ajuda de advogados de Natal. A posse saiu em 1994.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufrn.br/mneme/article/download/172/162/380",
+    "veiculo": "Guerra, \"Os Mendonça do Amarelão\", revista Mneme (UFRN), v. 4, n. 8",
+    "tipo": "artigo",
+    "data": "2003"
+   },
+   {
+    "url": "https://ti.socioambiental.org/en/terras-indigenas/6388",
+    "veiculo": "ISA — Terras Indígenas no Brasil, Mendonça do Amarelão",
+    "tipo": "indigenista",
+    "data": null
    }
   ],
   "imagem": null,
@@ -19704,6 +21455,46 @@
   "descontar_casos_individuais": true
  },
  {
+  "id": "monte-mor-despacho-calheiros-1999",
+  "titulo": "Ministro Renan Calheiros rejeita a identificação da terra Potiguara de Monte-Mór",
+  "data_inicio": "1999-07-14",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Rio Tinto",
+   "uf": "PB",
+   "regiao": null,
+   "terra_indigena": "Potiguara de Monte-Mor"
+  },
+  "povos": [
+   "Potiguara"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Uma terra."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "O STJ anulou o despacho em 7 de novembro de 2006. A portaria declaratória saiu em dezembro de 2007.",
+  "resumo": "O despacho 50/99 aceitou as alegações de empresas e plantadores de cana, já recusadas pela Funai, e mandou refazer o estudo sem as propriedades deles.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/reia/article/download/230057/28987/112481",
+    "veiculo": "Palitot, \"Os Potiguara de Monte-Mór e a cidade de Rio Tinto\" (UFPE)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "cimi-assassinatos-2000",
   "titulo": "Assassinatos de indígenas em 2000 (Cimi)",
   "data_inicio": "2000",
@@ -20427,6 +22218,47 @@
   "lideranca": "Quatro caciques Cinta Larga"
  },
  {
+  "id": "folha-boa-vista-anuncio-yanomami-2002",
+  "titulo": "Folha de Boa Vista publica anúncio que põe crianças Yanomami à venda, como se fossem animais",
+  "data_inicio": "2002-11-01",
+  "data_fim": "2002-11-05",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Boa Vista",
+   "uf": "RR",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Yanomami"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Ofensa coletiva ao povo Yanomami, sem violência física e sem pessoa determinada."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O anúncio saiu durante cinco dias nos classificados do jornal de maior circulação de Roraima, com idade, preço e telefone para contato. A tese que o registra vê nele a força do preconceito contra os povos indígenas no estado.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "racismo": true
+ },
+ {
   "id": "cimi-assassinatos-2003",
   "titulo": "Assassinatos de indígenas em 2003 (Cimi)",
   "data_inicio": "2003",
@@ -20754,6 +22586,46 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "aningal-crianca-baleada-2003",
+  "titulo": "Dois encapuzados atiram em criança indígena que caçava junto à TI Aningal, em Roraima",
+  "data_inicio": "2003-05-07",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Amajari",
+   "uf": "RR",
+   "regiao": null,
+   "terra_indigena": "Aningal"
+  },
+  "povos": [
+   "Povo não identificado nas fontes"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Criança de 12 anos, baleada; a fonte não informa o estado de saúde."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A criança caçava nos limites da terra indígena, perto de uma fazenda, quando foi atingida.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7322/1/arquivo7679_1.pdf",
+    "veiculo": "Vieira, tese de doutorado (UFPE), \"Missionários, fazendeiros e índios em Roraima: 1777 a 1980\"",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "lucila-nawa-pms-2003",
@@ -21858,6 +23730,66 @@
   "origem": "manual"
  },
  {
+  "id": "aracruz-campanha-racista-2006",
+  "titulo": "Aracruz Celulose faz campanha com outdoors e cartilhas em escolas para negar que os Tupinikim e Guarani sejam indígenas",
+  "data_inicio": "2006-08",
+  "data_fim": "2006-12",
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Aracruz",
+   "uf": "ES",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupinikim",
+   "Guarani Mbya"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Ofensa coletiva aos dois povos, sem violência física. As cartilhas também circularam nas escolas onde estudavam crianças indígenas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "oficial",
+  "escala": "caso",
+  "situacao": "Em dezembro de 2006, a Justiça Federal de Linhares mandou, em decisão liminar, retirar os trechos do site e proibiu a cartilha, com multa de R$ 100 mil por dia ou por evento. O MPF pedia R$ 1 milhão por danos morais coletivos; não encontramos a sentença final.",
+  "resumo": "A empresa, que disputava 11 mil hectares com os dois povos, chamava as comunidades de \"supostos índios\" nas cartilhas e em seu site e espalhou outdoors contra elas e a Funai. Para o Ministério Público Federal, a propaganda induzia ao preconceito e criava ambiente para discórdia étnico-racial.",
+  "fontes": [
+   {
+    "url": "https://ape.es.gov.br/media/PDF/Livros/Autores_pela_memoria/BR_APEES_02_Livro_Os_Tupinikim.pdf",
+    "veiculo": "Loureiro, livro sobre os Tupinikim (Arquivo Público do Estado do Espírito Santo)",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://cimi.org.br/2006/10/25370/",
+    "veiculo": "Cimi, com informações do MPF/ES",
+    "tipo": "indigenista",
+    "data": "2006-10-24"
+   },
+   {
+    "url": "https://cimi.org.br/2006/12/25614/",
+    "veiculo": "Cimi, com a decisão da Justiça Federal de Linhares",
+    "tipo": "indigenista",
+    "data": "2006-12-21"
+   },
+   {
+    "url": "https://cimi.org.br/2006/12/25620/",
+    "veiculo": "Cimi, Informe nº 746",
+    "tipo": "indigenista",
+    "data": "2006-12-21"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "racismo": true
+ },
+ {
   "id": "sebastiao-apurina-pm-2006",
   "titulo": "Policiais militares perseguem Sebastião da Silva Oliveira Apurinã até a morte",
   "data_inicio": "2006-09-03",
@@ -21945,6 +23877,47 @@
     "observacao": "Retirados da área retomada."
    }
   ]
+ },
+ {
+  "id": "aracruz-porto-ataque-2006",
+  "titulo": "Cerca de mil pessoas ligadas à Aracruz Celulose invadem o porto para expulsar indígenas que protestavam",
+  "data_inicio": "2006-12-13",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Aracruz",
+   "uf": "ES",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupinikim",
+   "Guarani Mbya"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Sem número de atingidos nem de feridos na fonte; cerca de 300 indígenas ocupavam o porto. O mínimo é o lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Homens, mulheres, idosos e crianças ocupavam o porto de exportação da empresa para cobrar a demarcação de suas terras. No dia seguinte, os funcionários entraram para tirá-los, e a polícia interveio. Os indígenas saíram depois que a Funai prometeu uma reunião com o ministro da Justiça.",
+  "fontes": [
+   {
+    "url": "https://ape.es.gov.br/media/PDF/Livros/Autores_pela_memoria/BR_APEES_02_Livro_Os_Tupinikim.pdf",
+    "veiculo": "Loureiro, livro sobre os Tupinikim (Arquivo Público do Estado do Espírito Santo)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "cimi-assassinatos-2007",
@@ -22478,7 +24451,8 @@
   "imagem": null,
   "status": "aprovado",
   "origem": "manual",
-  "lideranca": null
+  "lideranca": null,
+  "racismo": true
  },
  {
   "id": "tome-guajajara-lagoa-comprida-2007",
@@ -22887,9 +24861,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 56,
-   "max": 56,
-   "observacao": "Total do relatório: 60. 4 vítima(s) de 3 caso(s) de 2009 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 33 das vítimas registradas pelo Cimi em Mato Grosso do Sul."
+   "min": 54,
+   "max": 54,
+   "observacao": "Total do relatório: 60. 6 vítima(s) de 5 caso(s) de 2009 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 33 das vítimas registradas pelo Cimi em Mato Grosso do Sul."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -22932,7 +24906,7 @@
     "AC": 1,
     "BA": 7,
     "MA": 3,
-    "MS": 31,
+    "MS": 29,
     "MT": 0,
     "PE": 3,
     "PR": 2,
@@ -23111,6 +25085,65 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "Cacique da aldeia Jaraguá"
+ },
+ {
+  "id": "oswaldo-lopes-kurusu-amba-2009",
+  "titulo": "Oswaldo Pereira Lopes, Guarani Kaiowá de Kurusu Ambá, é levado de casa e morto",
+  "data_inicio": "2009-05",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Coronel Sapucaia",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "Kurusu Ambá"
+  },
+  "povos": [
+   "Guarani Kaiowá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Uma vítima."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Investigação sem conclusão em novembro de 2009 (Cimi).",
+  "resumo": "O corpo tinha marcas de tiros e facadas, mas a polícia registrou o caso como acidente de trânsito. A Polícia Federal e a Funai levaram um dia para chegar. O Cimi o conta entre os integrantes da comunidade mortos por pistoleiros desde 2007.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2009-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2009",
+    "tipo": "relatorio",
+    "data": null
+   },
+   {
+    "url": "https://cimi.org.br/2009/12/29702/",
+    "veiculo": "Cimi, boletim 894 (em inglês)",
+    "tipo": "indigenista",
+    "data": "2009-12-18"
+   },
+   {
+    "url": "https://cimi.org.br/2009/12/29650/",
+    "veiculo": "Cimi, boletim 891 (em inglês)",
+    "tipo": "indigenista",
+    "data": "2009-12-10"
+   },
+   {
+    "url": "https://diplomatique.org.br/fazendeiros-incendeiam-acampamento-indigena-no-mato-grosso-do-sul/",
+    "veiculo": "Le Monde Diplomatique Brasil",
+    "tipo": "noticia",
+    "data": "2015-06-26",
+    "verificado_navegador": true
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Liderança de Kurusu Ambá, segundo o Le Monde Diplomatique Brasil"
  },
  {
   "id": "tupinamba-tortura-pf-2009",
@@ -23340,6 +25373,46 @@
   ]
  },
  {
+  "id": "kurusu-amba-tiros-retomada-2009",
+  "titulo": "Fazendeiros e seguranças atiram para o alto e soltam cães contra a retomada de Kurusu Ambá",
+  "data_inicio": "2009-11-25",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Coronel Sapucaia",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "Kurusu Ambá"
+  },
+  "povos": [
+   "Guarani Kaiowá"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 250,
+   "max": 250,
+   "unidade": "atingidos",
+   "observacao": "Cerca de 250 pessoas ameaçadas; sem feridos informados."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Uns dez carros chegaram à noite, horas depois da retomada. A comunidade se escondeu na mata, e no dia seguinte ainda procurava os perdidos. Indígenas viram uma viatura do Departamento de Operações de Fronteira.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/2009/12/29650/",
+    "veiculo": "Cimi, boletim 891 (em inglês)",
+    "tipo": "indigenista",
+    "data": "2009-12-10"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "pyelito-kue-despejo-2009",
   "titulo": "Seguranças de fazendeiros espancam e expulsam grupo Guarani Kaiowá de Pyelito Kue",
   "data_inicio": "2009-12",
@@ -23378,6 +25451,52 @@
     "veiculo": "IHU On-Line (reportagem do Brasil de Fato)",
     "tipo": "noticia",
     "data": "2011-08"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "osmair-ximenes-kurusu-amba-2009",
+  "titulo": "Osmair Martins Ximenes, de 15 anos, é espancado e morto depois da retomada de Kurusu Ambá",
+  "data_inicio": "2009-12-16",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Coronel Sapucaia",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "Kurusu Ambá"
+  },
+  "povos": [
+   "Guarani Kaiowá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Uma vítima, encontrada com sinais de tortura perto da escola da aldeia Taquapery."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Autoria não identificada nas fontes consultadas.",
+  "resumo": "Osmair tinha ido buscar roupas. Testemunhas viram um carro desconhecido parar perto da escola e sair em disparada. Ele foi enterrado sem exame do Instituto Médico Legal.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2009-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2009",
+    "tipo": "relatorio",
+    "data": null
+   },
+   {
+    "url": "https://cimi.org.br/2009/12/29702/",
+    "veiculo": "Cimi, boletim 894 (em inglês)",
+    "tipo": "indigenista",
+    "data": "2009-12-18"
    }
   ],
   "imagem": null,
@@ -26423,7 +28542,7 @@
    "min": 21,
    "max": 60,
    "unidade": "atingidos",
-   "observacao": "Cerca de 21 pessoas na área retomada (Cimi) ou cerca de 60 dispersadas; sem feridos registrados pela Agência Brasil. Duas crianças ficaram nove dias desaparecidas."
+   "observacao": "Cerca de 21 pessoas na área retomada (Cimi) ou cerca de 60 dispersadas. O Le Monde Diplomatique Brasil fala em dezenas de feridos; a Agência Brasil não registrou feridos. Duas crianças ficaram nove dias desaparecidas."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -26448,6 +28567,13 @@
     "veiculo": "Agência Pública",
     "tipo": "noticia",
     "data": "2015-11"
+   },
+   {
+    "url": "https://diplomatique.org.br/fazendeiros-incendeiam-acampamento-indigena-no-mato-grosso-do-sul/",
+    "veiculo": "Le Monde Diplomatique Brasil",
+    "tipo": "noticia",
+    "data": "2015-06-26",
+    "verificado_navegador": true
    }
   ],
   "imagem": null,
@@ -27632,6 +29758,48 @@
   }
  },
  {
+  "id": "dorinha-pankara-ameacas-2017",
+  "titulo": "Posseiros ameaçam a cacica Dorinha Pankará depois do avanço da demarcação da Serra do Arapuá",
+  "data_inicio": "2017",
+  "data_fim": "2019",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Carnaubeira da Penha",
+   "uf": "PE",
+   "regiao": null,
+   "terra_indigena": "Pankará da Serra do Arapuá"
+  },
+  "povos": [
+   "Pankará"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Ao menos uma: a cacica. Ela fala em ameaças de morte constantes, sem dizer quantas pessoas foram ameaçadas. Sem violência física na fonte."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Maria das Dores dos Santos contou que as ameaças de morte cresceram com a publicação do relatório de identificação da terra. Disse que posseiros também pressionam as famílias a comprar terras onde elas sempre viveram.",
+  "fontes": [
+   {
+    "url": "https://www.teses.usp.br/teses/disponiveis/8/8138/tde-04102022-153000/publico/2022_EdivaniaGranjaDaSilvaOliveira_VCorrig.pdf",
+    "veiculo": "Oliveira, tese de doutorado (USP) sobre os Pankará, com documentos do SPI",
+    "tipo": "artigo",
+    "data": "2022"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Dorinha Pankará é cacica",
+  "data_estimada": true,
+  "nota_data": "O relatório de identificação é de 2017, segundo a tese; a entrevista é de maio de 2019."
+ },
+ {
   "id": "compaj-bare-2017",
   "titulo": "Presos indígenas são assassinados em rebelião no Complexo Anísio Jobim, em Manaus",
   "data_inicio": "2017-01",
@@ -27669,7 +29837,8 @@
   "imagem": null,
   "status": "aprovado",
   "origem": "manual",
-  "lideranca": null
+  "lideranca": null,
+  "racismo": true
  },
  {
   "id": "damiao-lima-xukuru-kariri-2017",
@@ -28320,7 +30489,8 @@
   ],
   "status": "aprovado",
   "origem": "manual",
-  "lideranca": null
+  "lideranca": null,
+  "racismo": true
  },
  {
   "id": "dodo-javae-pm-2018",
@@ -28361,6 +30531,48 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "lucelia-pankara-ameacas-2018",
+  "titulo": "Cacica Lucélia Pankará é ameaçada de morte e vive sob proteção em Itacuruba",
+  "data_inicio": "2018-06",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Itacuruba",
+   "uf": "PE",
+   "regiao": null,
+   "terra_indigena": "Pankará de Serrote dos Campos"
+  },
+  "povos": [
+   "Pankará"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "A cacica. A fonte não diz quem faz as ameaças nem descreve violência física."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "Incluída no programa de defesa dos direitos humanos de Pernambuco. Sem informação sobre investigação.",
+  "resumo": "Lucélia Leal Cabral falou das ameaças e das perseguições que sofreu desde que assumiu a liderança do território, em entrevista de junho de 2018. O povo reivindica a demarcação e se mobiliza contra a instalação de uma usina nuclear no município.",
+  "fontes": [
+   {
+    "url": "https://www.teses.usp.br/teses/disponiveis/8/8138/tde-04102022-153000/publico/2022_EdivaniaGranjaDaSilvaOliveira_VCorrig.pdf",
+    "veiculo": "Oliveira, tese de doutorado (USP) sobre os Pankará, com documentos do SPI",
+    "tipo": "artigo",
+    "data": "2022"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Lucélia Pankará é cacica",
+  "data_estimada": true,
+  "nota_data": "Data da entrevista; as ameaças são anteriores e não foram datadas."
  },
  {
   "id": "moxihatetema-garimpeiros-2018",
@@ -32000,7 +34212,8 @@
    }
   ],
   "status": "aprovado",
-  "origem": "manual"
+  "origem": "manual",
+  "racismo": true
  },
  {
   "id": "massacre-guapoy",
@@ -38961,7 +41174,8 @@
    }
   ],
   "status": "aprovado",
-  "origem": "manual"
+  "origem": "manual",
+  "racismo": true
  },
  {
   "id": "reserva-pinhalzinho-ipuacu-2025",
@@ -39902,7 +42116,8 @@
    }
   ],
   "status": "aprovado",
-  "origem": "manual"
+  "origem": "manual",
+  "racismo": true
  },
  {
   "id": "mateus-kulina-baleado-rio-branco-2025",
@@ -43667,7 +45882,8 @@
    }
   ],
   "status": "aprovado",
-  "origem": "manual"
+  "origem": "manual",
+  "racismo": true
  },
  {
   "id": "guyraroka-jovem-sequestrada-2025",
@@ -44721,7 +46937,8 @@
    }
   ],
   "status": "aprovado",
-  "origem": "manual"
+  "origem": "manual",
+  "racismo": true
  },
  {
   "id": "jovem-esfaqueada-jaguapiru-2025",
@@ -45943,7 +48160,8 @@
    }
   ],
   "status": "aprovado",
-  "origem": "manual"
+  "origem": "manual",
+  "racismo": true
  },
  {
   "id": "rosiania-kanela-luciara-2026",
@@ -49810,7 +52028,8 @@
   ],
   "status": "aprovado",
   "origem": "manual",
-  "lideranca": null
+  "lideranca": null,
+  "racismo": true
  },
  {
   "id": "santuario-dos-pajes-demolicao-2026",
@@ -50310,7 +52529,8 @@
     "observacao": "Caminhonete comunitária queimada; incêndio na vegetação perto das aldeias.",
     "unidade": "estruturas"
    }
-  ]
+  ],
+  "racismo": true
  },
  {
   "id": "maxakali-incendio-ti-2026",

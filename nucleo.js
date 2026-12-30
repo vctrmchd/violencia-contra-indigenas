@@ -5,7 +5,7 @@
 const SVGNS = "http://www.w3.org/2000/svg";
 const TIPOS = [
   ["morte", "Assassinato / morte"],
-  ["agressao_fisica", "Agressão física"],
+  ["agressao_fisica", "Agressão e ameaça"],
   ["territorio", "Território"],
   ["indireta", "Indireta (doença, contaminação)"],
 ];
@@ -191,6 +191,7 @@ function numeroDestaque(ev) {
   const { min, max } = ev.vitimas;
   const rot = rotuloVitimas(ev, min === 1 && max === 1);
   const pre = ev.natureza_contagem === "estimada" ? "estimativa" : ev.grau_confirmacao === "denuncia" ? "segundo denúncia" : "documentado";
+  if (min == null && max == null && ev.racismo && ev.tipo === "agressao_fisica") return { num: "—", rot: "ofensa coletiva, sem contagem de vítimas", pre: null };
   if (min == null && max == null) return { num: "?", rot: "número de vítimas desconhecido", pre: null };
   if (max == null) return { num: `${nf.format(min)}+`, rot: `${rot} (no mínimo)`, pre };
   if (min == null) return { num: `≤ ${nf.format(max)}`, rot, pre };
@@ -199,7 +200,7 @@ function numeroDestaque(ev) {
 }
 function fmtVitimas(ev) {
   const d = numeroDestaque(ev);
-  return d.num === "?" ? d.rot : `${d.num} ${d.rot}`;
+  return d.num === "?" || d.num === "—" ? d.rot : `${d.num} ${d.rot}`;
 }
 const fmtLocal = (l) => [l.terra_indigena, l.municipio, l.uf, l.regiao].filter(Boolean).join(" · ");
 // nome acessível: a codificação visual (tipo, denúncia, estimativa, total, local aproximado) também em texto
@@ -214,7 +215,8 @@ function montarRotulo(ev) {
   const tipos = tiposDe(ev).map((t) => TIPO_NOME[t].toLowerCase()).join(" + ");
   const grau = GRAU_NOME[ev.grau_confirmacao];
   const extras = [ev.natureza_contagem === "estimada" ? "estimativa" : null, ev.escala === "agregado" ? "total agregado" : null,
-    ev.lideranca ? "liderança indígena" : null, ev.violencia_interna ? "violência interna" : null].filter(Boolean).join(", ");
+    ev.lideranca ? "liderança indígena" : null, ev.violencia_interna ? "violência interna" : null,
+    ev.racismo ? "racismo" : null, ev.fora_do_placar ? "não somado ao total" : null].filter(Boolean).join(", ");
   const local = window.MAPA?.localNoMapa(ev);
   return `${fmtPeriodo(ev)}: ${ev.titulo}. ${tipos}. ${fmtVitimas(ev)}. ${grau}${extras ? `, ${extras}` : ""}. ${fmtLocal(ev.local)}${local ? ` (no mapa: ${local})` : ""}.`;
 }
@@ -564,8 +566,15 @@ function placar() {
   const tis = new Set(), tisMorte = new Set();
   const lider = { mortas: { min: 0, max: 0 }, atacadas: 0 };
   let denuncia = 0;
+  const foraSoma = { n: 0, min: 0 };   // registros com `fora_do_placar`: aparecem na tela, mas só são citados nos detalhes
   for (const e0 of lista) {
     const e = comUF(e0);
+    if (e.fora_do_placar) {
+      const vs = [[e.tipo, e.vitimas], ...(e.outras_violencias || []).map((o) => [o.tipo, o])]
+        .filter(([t, v]) => (!tipoF || tipoF.has(t)) && PESSOAS.some(([k]) => k === grupoDe(t, v.unidade)));
+      if (vs.length) { foraSoma.n += 1; foraSoma.min += vs.reduce((s, [, v]) => s + (v.min ?? 0), 0); }
+      continue;
+    }
     const cats = [[e.tipo, e.vitimas], ...(e.outras_violencias || []).map((o) => [o.tipo, o])].filter(([t]) => !tipoF || tipoF.has(t));
     const ti = chaveTI(e);
     for (const [tipo, v] of cats) {
@@ -620,6 +629,7 @@ function placar() {
       lid.length ? el("p", { class: "pc-lider" }, "◆ ", lid.join(" · ")) : null,
       ...detalhes([
       denuncia ? obs(`Destas, ao menos ${fmtCurto(denuncia)} ${denuncia === 1 ? "vem só de denúncia, ainda não apurada" : "vêm só de denúncias, ainda não apuradas"}.`) : null,
+      foraSoma.n ? obs(`${foraSoma.n === 1 ? "1 registro" : `${foraSoma.n} registros`} com ${nf.format(foraSoma.min)} vítimas estimadas não ${foraSoma.n === 1 ? "foi somado" : "foram somados"} (o motivo está no card).`) : null,
       S.familias?.max ? obs(`Também ${fmtFaixa(S.familias)} famílias deslocadas à força (não somadas às pessoas).`) : null,
       ]),
     ], `${faixa ? "Entre o mínimo e o máximo das fontes. " : ""}Soma casos, totais anuais e estimativas, sem contar duas vezes.`),
@@ -634,16 +644,16 @@ function placar() {
 // ================= filtros =================
 function filtrar() {
   const q = $("f-busca").value.trim().toLowerCase();
-  const tipo = filtroTipo(), grau = $("f-grau").value, esc = $("f-escala").value, uf = $("f-uf").value, lider = $("f-lider").value, interna = $("f-interna").value;
+  const tipo = filtroTipo(), grau = $("f-grau").value, esc = $("f-escala").value, uf = $("f-uf").value, lider = $("f-lider").value, interna = $("f-interna").value, racismo = $("f-racismo").value;
   const ok = (e) => (!tipo || tiposDe(e).some((t) => tipo.has(t))) && (!grau || e.grau_confirmacao === grau) && (!lider || e.lideranca) &&
-    (!interna || (interna === "1") === !!e.violencia_interna) &&
+    (!interna || (interna === "1") === !!e.violencia_interna) && (!racismo || e.racismo) &&
     (!esc || e.escala === esc) && (!uf || e.local.uf === uf || valorUF(e, uf) > 0) && (!window.CONTROLES || CONTROLES.povoOk(e)) &&
     (!q || JSON.stringify([e.titulo, e.resumo, e.povos, e.local, e.situacao, e.lideranca]).toLowerCase().includes(q));
   const lista = EVENTOS.filter(ok);
   visiveis = new Set(lista.map((e) => e.id));
   // total da base (todos os períodos); o número do período enquadrado fica no topo do mapa
   $("contagem").textContent = lista.length === EVENTOS.length ? `${EVENTOS.length} registros na base` : `${lista.length} de ${EVENTOS.length} registros passam nos filtros`;
-  const nMais = [grau, esc, uf, lider, interna].filter(Boolean).length;
+  const nMais = [grau, esc, uf, lider, interna, racismo].filter(Boolean).length;
   $("mais-filtros-n").textContent = nMais ? ` (${nMais})` : "";
   $("limpar-filtros").hidden = !(nMais || tipo || q || window.CONTROLES?.povoNome());
   window.CONTROLES?.aoFiltrar?.();
@@ -699,6 +709,8 @@ function montarCard(ev0, ufCard = null) {
       ev.escala === "agregado" ? el("span", { class: "badge" }, "total agregado") : null,
       ev.natureza_contagem === "estimada" ? el("span", { class: "badge" }, "estimativa") : null,
       ev.violencia_interna ? el("span", { class: "badge interna" }, "violência interna") : null,
+      ev.racismo ? el("span", { class: "badge" }, "racismo") : null,
+      ev.fora_do_placar ? el("span", { class: "badge" }, "não somado ao total") : null,
       ev.status !== "aprovado" ? el("span", { class: `badge ${ev.status}` }, ev.status) : null),
     el("p", { class: "local" }, localCurto),
     linhaUF,
@@ -709,6 +721,7 @@ function montarCard(ev0, ufCard = null) {
   // camada completa: aberta pelo botão
   const mais = el("div", { id: "card-mais", class: "mais", tabindex: "-1", hidden: "" },
     ev.violencia_interna ? el("p", { class: "obs" }, el("b", {}, "Violência interna: "), "segundo as fontes, a violência foi cometida por indígena ou por parente da vítima. O registro tem o mesmo detalhamento dos demais e é centrado em quem sofreu a violência.") : null,
+    ev.fora_do_placar ? el("p", { class: "obs" }, el("b", {}, "Não somado ao total: "), ev.fora_do_placar) : null,
     ev.data_estimada && ev.nota_data ? el("p", { class: "obs" }, el("b", {}, "Data estimada: "), ev.nota_data) : null,
     povosResto > 0 ? el("p", { class: "obs" }, el("b", {}, "Povos: "), ev.povos.join(", ")) : null,
     fmtLocal(ev.local) !== localCurto ? el("p", { class: "local" }, fmtLocal(ev.local)) : null,
@@ -1088,7 +1101,7 @@ fetch("events.json")
     montarEras();
     montarLegenda();
     ligarInteracao();
-    ["f-busca", "f-grau", "f-escala", "f-uf", "f-lider", "f-interna"].forEach((id) => $(id).addEventListener("input", filtrar));
+    ["f-busca", "f-grau", "f-escala", "f-uf", "f-lider", "f-interna", "f-racismo"].forEach((id) => $(id).addEventListener("input", filtrar));
     if (window.CONTROLES) CONTROLES.iniciar();
     filtrar();
     // ?vista=1500-2027 enquadra um período específico (útil para compartilhar)

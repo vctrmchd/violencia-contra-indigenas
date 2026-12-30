@@ -172,7 +172,7 @@
     });
     $("fechar-filtros").addEventListener("click", () => { abrir(false); b.focus(); });
     $("limpar-filtros").addEventListener("click", () => {
-      ["f-busca", "f-grau", "f-escala", "f-uf", "f-lider", "f-interna", "f-povo"].forEach((id) => ($(id).value = ""));
+      ["f-busca", "f-grau", "f-escala", "f-uf", "f-lider", "f-interna", "f-racismo", "f-povo"].forEach((id) => ($(id).value = ""));
       povoAtual = "";
       TIPOS.forEach(([t]) => tiposLigados.add(t));
       sincronizarChips();
@@ -281,11 +281,11 @@
   }
   function baixarCSV() {
     const cab = ["id", "titulo", "data_inicio", "data_fim", "povos", "uf", "municipio", "terra_indigena", "regiao", "tipo", "outras_violencias",
-      "vitimas_min", "vitimas_max", "unidade", "natureza_contagem", "grau_confirmacao", "escala", "lideranca", "violencia_interna", "situacao", "fontes"];
+      "vitimas_min", "vitimas_max", "unidade", "natureza_contagem", "grau_confirmacao", "escala", "lideranca", "violencia_interna", "racismo", "fora_do_placar", "situacao", "fontes"];
     const q = (v) => { const s = v == null ? "" : String(v); return /[",;\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
     const linhas = naLista().map((e) => [e.id, e.titulo, e.data_inicio, e.data_fim, e.povos.join(" | "), e.local.uf, e.local.municipio,
       e.local.terra_indigena, e.local.regiao, e.tipo, (e.outras_violencias || []).map((o) => o.tipo).join(" | "),
-      e.vitimas.min, e.vitimas.max, e.vitimas.unidade, e.natureza_contagem, e.grau_confirmacao, e.escala, e.lideranca, e.violencia_interna ? "sim" : "", e.situacao,
+      e.vitimas.min, e.vitimas.max, e.vitimas.unidade, e.natureza_contagem, e.grau_confirmacao, e.escala, e.lideranca, e.violencia_interna ? "sim" : "", e.racismo ? "sim" : "", e.fora_do_placar || "", e.situacao,
       e.fontes.map((f) => f.url).join(" | ")].map(q).join(","));
     const blob = new Blob(["﻿" + [cab.join(","), ...linhas].join("\r\n")], { type: "text/csv;charset=utf-8" });
     const a = el("a", { href: URL.createObjectURL(blob), download: `violencia-povos-indigenas_${Math.round(vista.a0)}-${Math.round(vista.a1)}.csv` });
@@ -305,7 +305,7 @@
       por("povo", povoAtual);
       por("tipos", tiposLigados.size === TIPOS.length ? "" : [...tiposLigados].join(","));
       por("grau", $("f-grau").value); por("escala", $("f-escala").value); por("lider", $("f-lider").value);
-      por("uf", $("f-uf").value); por("interna", $("f-interna").value); por("q", $("f-busca").value.trim());
+      por("uf", $("f-uf").value); por("interna", $("f-interna").value); por("racismo", $("f-racismo").value); por("q", $("f-busca").value.trim());
       por("vista", `${Math.round(vista.a0)}-${Math.round(vista.a1)}`);
       por("lista", listaLigada ? "1" : "");
       const oc = [document.body.classList.contains("sem-painel") && "painel", document.body.classList.contains("sem-linha") && "linha"].filter(Boolean).join(",");
@@ -319,7 +319,7 @@
       const ok = tipos.split(",").filter((t) => TIPO_NOME[t]);
       if (ok.length) { tiposLigados.clear(); ok.forEach((t) => tiposLigados.add(t)); }
     }
-    for (const [k, id] of [["grau", "f-grau"], ["escala", "f-escala"], ["lider", "f-lider"], ["uf", "f-uf"], ["interna", "f-interna"], ["q", "f-busca"]]) {
+    for (const [k, id] of [["grau", "f-grau"], ["escala", "f-escala"], ["lider", "f-lider"], ["uf", "f-uf"], ["interna", "f-interna"], ["racismo", "f-racismo"], ["q", "f-busca"]]) {
       const v = params.get(k);
       if (v && (id === "f-busca" || [...$(id).options].some((o) => o.value === v))) $(id).value = v;
     }
