@@ -6064,7 +6064,7 @@
  },
  {
   "id": "guegue-urucui-1764",
-  "titulo": "Tropa de João do Rego Castelo Branco mata 400 Gueguê e tira as crianças das mães",
+  "titulo": "Tropa de João do Rego Castelo Branco massacra os Gueguê e tira as crianças das mães",
   "data_inicio": "1764-11",
   "data_fim": "1765-07",
   "precisao_data": "mes",
@@ -6082,13 +6082,13 @@
    "min": 400,
    "max": 400,
    "unidade": "pessoas",
-   "observacao": "Quatrocentos mortos, segundo Apolinário (2005) e Mott. No manuscrito citado por Mott, o governador fala em umas 400 pessoas \"entre mortos e feridos\"."
+   "observacao": "ESTIMATIVA de época. Apolinário (2005) e Mott contam 400 mortos. No manuscrito citado por Mott, o governador João Pereira Caldas fala em umas 400 pessoas \"entre mortos e feridos\"; por essa versão, os mortos seriam menos de 400, sem número próprio."
   },
-  "natureza_contagem": "documentada",
+  "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
   "situacao": "Processo histórico, sem responsabilização.",
-  "resumo": "A tropa perseguiu os Gueguê pelo rio Uruçuí e atirou em mulheres que procuravam comida: duas morreram. Depois de um acordo de paz com o principal, a campanha terminou com 400 mortos e 337 presos. O governador João Pereira Caldas repartiu as crianças entre os moradores, onde eram criadas como cativas, embora a escravização já fosse proibida. Os adultos foram levados para o aldeamento de São João do Sende, perto de Oeiras; em 1772, segundo o ouvidor, restava a metade.",
+  "resumo": "A tropa perseguiu os Gueguê pelo rio Uruçuí e atirou em mulheres que procuravam comida: duas morreram. Depois de um acordo de paz com o principal, a campanha terminou com 400 mortos e 337 presos, segundo Apolinário e Mott; o governador falou em umas 400 pessoas \"entre mortos e feridos\". O governador João Pereira Caldas repartiu as crianças entre os moradores, onde eram criadas como cativas, embora a escravização já fosse proibida. Os adultos foram levados para o aldeamento de São João do Sende, perto de Oeiras; em 1772, segundo o ouvidor, restava a metade.",
   "fontes": [
    {
     "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
@@ -10615,7 +10615,7 @@
   "grau_confirmacao": "apurado",
   "escala": "caso",
   "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
-  "resumo": "Por volta de 1900, colonizadores atacaram e aniquilaram aldeias Ka'apor, que haviam migrado do Pará para o Maranhão pelo rio Gurupi, segundo William Balée (ISA). No mesmo período, um agente do telégrafo organizou invasões às aldeias entre os lagos de Viana e o Gurupi.",
+  "resumo": "Por volta de 1900, colonizadores atacaram e aniquilaram aldeias Ka'apor, que haviam migrado do Pará para o Maranhão pelo rio Gurupi, segundo William Balée (ISA). Em anos posteriores, entre as primeiras tentativas de contato do SPI (1911) e a chamada \"pacificação\" (1928), um agente do telégrafo no Maranhão organizou invasões às aldeias Ka'apor, com mortes, segundo o mesmo texto.",
   "fontes": [
    {
     "url": "https://pib.socioambiental.org/pt/Povo:Ka'apor",
@@ -15431,7 +15431,7 @@
   "vitimas": {
    "min": 150,
    "max": 200,
-   "observacao": "ESTIMATIVA de redução populacional: de cerca de 200–250 pessoas para cerca de 50 em uma década (Loureiro Fernandes, 1959). Em 1998, pesquisadores localizaram oito sobreviventes do contato. A CNV estima 192 Xetá mortos no período 1946–1988 (nota 2, p. 254). Entre as décadas de 1950 e 1960, crianças xetá foram retiradas à força das famílias e \"distribuídas\" entre famílias não indígenas (CNV, pp. 224–226).",
+   "observacao": "ESTIMATIVA de redução populacional: de cerca de 200–250 pessoas para cerca de 50 em uma década (Loureiro Fernandes, 1959, citado por Lima, 2018). Outras estimativas da população inicial são maiores: cerca de 400 pessoas, segundo a memória dos sobreviventes (ISA), e cerca de 450 no início do século XX (Boletim Científico ESMPU). Em 1999, os sobreviventes conhecidos eram oito (ISA). A CNV estima 192 Xetá mortos no período 1946–1988 (nota 2, p. 254). Entre as décadas de 1950 e 1960, crianças xetá foram retiradas à força das famílias e \"distribuídas\" entre famílias não indígenas (CNV, pp. 224–226).",
    "unidade": "reducao_populacional"
   },
   "natureza_contagem": "estimada",
@@ -15443,10 +15443,10 @@
   "imagem": null,
   "fontes": [
    {
-    "url": "https://edisciplinas.usp.br/mod/resource/view.php?id=3743797",
-    "veiculo": "Edilene Coffaci de Lima (UFPR) — texto acadêmico",
+    "url": "https://www.scielo.br/j/sant/a/6NhqnXxnxCnJjJG7tGsdMYp/?format=html&lang=pt",
+    "veiculo": "Edilene Coffaci de Lima (UFPR), \"De documentos etnográficos a documentos históricos: a segunda vida dos registros sobre os Xetá\", Sociologia & Antropologia",
     "tipo": "artigo",
-    "data": null
+    "data": "2018"
    },
    {
     "url": "https://escola.mpu.mp.br/publicacoescientificas/index.php/boletim/article/download/583/546/1864",
@@ -15465,6 +15465,12 @@
     "veiculo": "Comissão Nacional da Verdade, Relatório, vol. II, texto 5, pp. 224–226 e 254 (2014; cópia em marxists.org)",
     "tipo": "oficial",
     "data": "2014-12"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Xet%C3%A1",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Xetá",
+    "tipo": "artigo",
+    "data": null
    }
   ],
   "status": "aprovado",
@@ -27916,7 +27922,7 @@
   "grau_confirmacao": "apurado",
   "escala": "caso",
   "situacao": "Um acusado, Milton Alves, foi preso (Cimi).",
-  "resumo": "A invasão deixou também duas pessoas feridas a bala, uma mulher vítima de violência sexual e uma casa incendiada. O Cimi liga o crime à disputa pela posse da terra Bacurizinho.",
+  "resumo": "A invasão deixou também duas pessoas feridas a bala, uma vítima de violência sexual e uma casa incendiada. O Cimi liga o crime à disputa pela posse da terra Bacurizinho.",
   "fontes": [
    {
     "url": "https://cimi.org.br/wp-content/uploads/2020/02/relatorio-violencia-contra-povos-indigenas_2003-2005-cimi-completo.pdf",
@@ -28191,7 +28197,7 @@
   "vitimas": {
    "min": 57,
    "max": 57,
-   "observacao": "Total do relatório: 58. 1 vítima(s) de 1 caso(s) de 2006 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 28 das vítimas em Mato Grosso do Sul."
+   "observacao": "Total do relatório: 58. 1 vítima(s) de 1 caso(s) de 2006 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 28 das vítimas em Mato Grosso do Sul. O número é o do relatório do Cimi sobre 2008; o relatório de 2006–2007 diz 57."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -28210,6 +28216,18 @@
    {
     "url": "https://caci.cimi.org.br/",
     "veiculo": "Caci — Cartografia de Ataques Contra Indígenas",
+    "tipo": "relatorio",
+    "data": null
+   },
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2006-2007-Cimi.pdf",
+    "veiculo": "Cimi — relatório 2006–2007 (PDF, cópia em data/fontes/)",
+    "tipo": "relatorio",
+    "data": null
+   },
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2008-Cimi.pdf",
+    "veiculo": "Cimi — relatório 2008 (PDF, cópia em data/fontes/)",
     "tipo": "relatorio",
     "data": null
    }
@@ -36671,7 +36689,7 @@
   "vitimas": {
    "min": 207,
    "max": 207,
-   "observacao": "Total do relatório: 216. 9 vítima(s) de 5 caso(s) de 2020 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Valor da série recalculada; a edição original pode trazer número diferente."
+   "observacao": "Total do relatório: 216. 9 vítima(s) de 5 caso(s) de 2020 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 216 assassinatos na série recalculada pelo Cimi em edições posteriores; a edição original do relatório trazia 182."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -36697,6 +36715,12 @@
     "veiculo": "Caci — Cartografia de Ataques Contra Indígenas",
     "tipo": "relatorio",
     "data": null
+   },
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2021/11/relatorio-violencia-povos-indigenas-2020-cimi.pdf",
+    "veiculo": "Cimi — relatório 2020 (PDF, cópia em data/fontes/)",
+    "tipo": "relatorio",
+    "data": "2021-11"
    }
   ],
   "status": "aprovado",
@@ -37215,7 +37239,7 @@
   "vitimas": {
    "min": 195,
    "max": 195,
-   "observacao": "Total do relatório: 203. 8 vítima(s) de 7 caso(s) de 2021 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Valor da série recalculada; a edição original pode trazer número diferente."
+   "observacao": "Total do relatório: 203. 8 vítima(s) de 7 caso(s) de 2021 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 203 assassinatos na série recalculada pelo Cimi em edições posteriores; a edição original do relatório trazia 176."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -37241,6 +37265,12 @@
     "veiculo": "Caci — Cartografia de Ataques Contra Indígenas",
     "tipo": "relatorio",
     "data": null
+   },
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2022/08/relatorio-violencia-povos-indigenas-2021-cimi.pdf",
+    "veiculo": "Cimi — relatório 2021 (PDF, cópia em data/fontes/)",
+    "tipo": "relatorio",
+    "data": "2022-08"
    }
   ],
   "status": "aprovado",
@@ -39223,7 +39253,7 @@
  },
  {
   "id": "turiwara-clebson-2022",
-  "titulo": "Ataque mata Clebson Barra Portilho e fere três Turiwara",
+  "titulo": "Ataque mata Clebson Barra Portilho e fere ao menos dois Turiwara",
   "data_inicio": "2022-09-24",
   "data_fim": null,
   "precisao_data": "dia",
@@ -39240,7 +39270,7 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Três indígenas feridos, entre eles Adenísio dos Santos Portilho (cinco tiros nas pernas, apontado como alvo) e Cleozo dos Santos (tiros na cabeça e no ombro, sobreviveu com sequelas)."
+   "observacao": "Feridos: Adenísio dos Santos Portilho (cinco tiros nas pernas, apontado como alvo) e Cleozo dos Santos (tiros na cabeça e no ombro, sobreviveu com sequelas). As fontes divergem: o Brasil de Fato diz que o quarto ocupante do carro saiu ileso; o Diário do Pará fala em quatro baleados."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -39276,9 +39306,9 @@
   "outras_violencias": [
    {
     "tipo": "agressao_fisica",
-    "min": 3,
+    "min": 2,
     "max": 3,
-    "observacao": "Adenísio dos Santos Portilho (cinco tiros nas pernas), Cleozo dos Santos (tiros na cabeça e no ombro) e outro indígena."
+    "observacao": "Adenísio dos Santos Portilho (cinco tiros nas pernas) e Cleozo dos Santos (tiros na cabeça e no ombro), segundo o Brasil de Fato. O máximo vem do Diário do Pará, que fala em quatro baleados, contando Clebson."
    }
   ]
  },
@@ -41500,7 +41530,7 @@
   "vitimas": {
    "min": 197,
    "max": 197,
-   "observacao": "Total do relatório: 211. 14 vítima(s) de 13 caso(s) de 2024 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Número citado em reportagem sobre o relatório (contra 70 em 2014); conferir no PDF original do Cimi. Dado complementar, de outra fonte e outra metodologia (não somado de novo no placar): o Atlas da Violência 2026 (Ipea/FBSP, com dados do SIM e do Sinan, do Ministério da Saúde) registra que, no Amazonas, \"o número de homicídios de indígenas dobrou em apenas um ano, passando de 36 casos em 2023 para 73 em 2024\", e uma taxa de homicídios de indígenas de 24,6 por 100 mil habitantes no Brasil em 2024, 22% acima da taxa nacional (20,1)."
+   "observacao": "Total do relatório: 211. 14 vítima(s) de 13 caso(s) de 2024 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Número do relatório do Cimi sobre 2024. Dado complementar, de outra fonte e outra metodologia (não somado de novo no placar): o Atlas da Violência 2026 (Ipea/FBSP, com dados do SIM e do Sinan, do Ministério da Saúde) registra que, no Amazonas, \"o número de homicídios de indígenas dobrou em apenas um ano, passando de 36 casos em 2023 para 73 em 2024\", e uma taxa de homicídios de indígenas de 24,6 por 100 mil habitantes no Brasil em 2024, 22% acima da taxa nacional (20,1)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -48077,7 +48107,7 @@
   "escala": "caso",
   "situacao": "Polícia Civil à frente das investigações.",
   "lideranca": null,
-  "resumo": "O jovem foi encontrado caído em frente a uma casa na TI Xapecó, com ferimento no tórax, depois de um desentendimento enquanto bebia com amigos.",
+  "resumo": "O jovem foi encontrado caído em frente a uma casa na TI Xapecó, com ferimento no tórax, depois de um desentendimento, segundo testemunhas.",
   "imagem": null,
   "fontes": [
    {
@@ -48211,7 +48241,7 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Tinha 28 anos e morreu no dia seguinte, no Hospital Geral de Palmas. O povo vem do sobrenome; a matéria só diz \"indígena\"."
+   "observacao": "Tinha 28 anos e morreu no dia seguinte, no Hospital Geral de Palmas. A matéria só diz \"indígena\"; o povo vem do sobrenome e do município, que fica entre as duas terras do povo Xerente, segundo o ISA."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
@@ -48226,6 +48256,12 @@
     "veiculo": "AF Notícias",
     "tipo": "midia_local",
     "data": "2025-12-10"
+   },
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Xerente",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Xerente",
+    "tipo": "artigo",
+    "data": null
    }
   ],
   "status": "aprovado",
@@ -51618,7 +51654,7 @@
   "natureza_contagem": "documentada",
   "grau_confirmacao": "denuncia",
   "escala": "caso",
-  "situacao": "Liberados após pagamento de fiança; a comunidade não soube de providências da Funai.",
+  "situacao": "Liberados após pagamento de fiança; a Funai esteve no local, mas a comunidade não soube de providências posteriores.",
   "lideranca": "Liderança Boe Bororo",
   "resumo": "Agentes da Polícia Militar Ambiental apreenderam os peixes e deram ordem de prisão aos três, que pescavam para alimentar as famílias perto da TI Tadarimana. As famílias ficaram sem notícias até encontrá-los na Polícia Federal em Rondonópolis, onde passaram grande parte do dia detidos.",
   "imagem": null,
@@ -52016,7 +52052,8 @@
   ],
   "status": "aprovado",
   "origem": "manual",
-  "lideranca": null
+  "lideranca": null,
+  "fora_do_placar": "Os 2.500 são a população inteira do povo Maxakali, não uma contagem de vítimas; as fontes não trazem o total de mortes."
  },
  {
   "id": "apyterewa-tatoa-2026",
@@ -52331,7 +52368,7 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "A matéria só diz \"indígena\"; o povo vem do sobrenome. A fonte não descreve como ele foi morto."
+   "observacao": "A matéria só diz \"indígena\"; o povo vem do sobrenome e do município, onde fica parte da Terra Indígena Kulina do Médio Juruá. A fonte não descreve como ele foi morto."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
@@ -52346,6 +52383,12 @@
     "veiculo": "Em Tempo",
     "tipo": "midia_local",
     "data": "2026-03-18"
+   },
+   {
+    "url": "https://www.meuvademecumonline.com.br/legislacao/decretosnn/3721/pagina_1/18/decreto-de-11-12-1998/",
+    "veiculo": "Decreto de 11/12/1998, que homologa a TI Kulina do Médio Juruá (texto no Vade Mecum Online)",
+    "tipo": "oficial",
+    "data": "1998-12-11"
    }
   ],
   "status": "aprovado",
