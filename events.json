@@ -226,9 +226,9 @@
   "tipo": "territorio",
   "vitimas": {
    "min": 130,
-   "max": 130,
-   "observacao": "Número informado pelo próprio governador em carta de 1558; mortes não quantificadas.",
-   "unidade": "estruturas"
+   "max": 160,
+   "observacao": "As fontes divergem: \"cento e trinta e tantas aldeias\", nas palavras do próprio governador, ou \"mais de sessenta\", segundo frei Vicente (citados por Vainfas); entre 130 e 160, segundo Oliveira (2016). Mortes não quantificadas.",
+   "unidade": "aldeias"
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -249,6 +249,18 @@
     "veiculo": "Wikipedia (en)",
     "tipo": "wikipedia",
     "data": null
+   },
+   {
+    "url": "https://people.ufpr.br/~lgeraldo/textosbrasila/vainfas.pdf",
+    "veiculo": "Ronaldo Vainfas, \"Catolicismo e rebeldia no Brasil colonial\", cap. 2, p. 47",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://etnolinguistica.wdfiles.com/local--files/biblio:oliveira-2016-nascimento/Oliveira_2016_O_nascimento_do_Brasil_etc.pdf",
+    "veiculo": "João Pacheco de Oliveira, \"O nascimento do Brasil e outros ensaios\"",
+    "tipo": "artigo",
+    "data": "2016"
    }
   ],
   "status": "aprovado",
@@ -358,48 +370,68 @@
  },
  {
   "id": "guerra-caetes",
-  "titulo": "\"Guerra justa\" contra os Caeté",
+  "titulo": "Mem de Sá declara \"guerra justa\" contra os Caeté, massacrados e escravizados pela colonização",
   "data_inicio": "1562",
   "data_fim": null,
   "precisao_data": "ano",
   "local": {
    "municipio": null,
-   "uf": "PE",
-   "regiao": "Litoral entre Pernambuco e Alagoas",
+   "uf": "BA",
+   "regiao": "Litoral do norte da Bahia até Pernambuco",
    "terra_indigena": null
   },
   "povos": [
-   "Caeté"
+   "Caeté",
+   "Indígenas dos aldeamentos jesuíticos da Bahia"
   ],
-  "tipo": "morte",
+  "tipo": "territorio",
   "vitimas": {
-   "min": 15000,
-   "max": 30000,
-   "observacao": "ESTIMATIVA de fontes de divulgação histórica, sem metodologia acadêmica explícita: cerca de 15 mil Caeté mortos ou escravizados nas expedições punitivas e outros 15 mil mortos pela epidemia de varíola de 1562–63. A população Caeté no século XVI é estimada em cerca de 75 mil pessoas. Para estimativas com método, ver John Monteiro."
+   "min": 11000,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "DESLOCAMENTO FORÇADO, por captura ou fuga. ESTIMATIVA MÍNIMA (cálculo do projeto): a população de quatro aldeamentos caiu de 12 mil para cerca de mil pessoas (Anchieta, citado por Marchant; Darcy Ribeiro dá os mesmos números). Nem todas eram Caeté, e o número não inclui os Caeté atacados fora desses aldeamentos. A população Caeté no século XVI é estimada em 75 mil pessoas (Wikipedia)."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "\"Guerra justa\" decretada pela Coroa, que legalizou a morte e a escravização; sem responsabilização.",
-  "resumo": "Após a morte do bispo Pero Fernandes Sardinha (1556), a Coroa declarou \"guerra justa\" contra os Caeté, autorizando sua morte e escravização. O povo foi praticamente exterminado.",
+  "situacao": "A sentença legalizou a escravização. Mem de Sá a revogou diante do despovoamento dos aldeamentos, mas a captura continuou por outros meios (Marchant). Sem responsabilização.",
+  "resumo": "Em 1562, o governador-geral Mem de Sá usou a morte do bispo Pero Fernandes Sardinha (1556) para declarar \"guerra justa\" contra todos os Caeté. Eles foram \"sistematicamente perseguidos até serem massacrados pela Coroa portuguesa\" (Caldas, 2007). Em 1587, o senhor de engenho Gabriel Soares de Sousa escreveu que os que não fugiram \"não escaparam de mortos ou cativos\" e que uma \"infinidade de escravos\" foi vendida aos moradores de Pernambuco e da Bahia. Alegando capturar Caeté, colonos atacaram até os aldeamentos jesuíticos: quatro deles, com doze mil moradores, ficaram com \"uns escassos mil\" (Marchant).",
   "imagem": null,
   "fontes": [
    {
-    "url": "https://pt.wikipedia.org/wiki/Caetés",
-    "veiculo": "Wikipedia",
-    "tipo": "wikipedia",
+    "url": "https://bdor.sibi.ufrj.br/bitstream/doc/310/1/225%20PDF%20-%20OCR%20-%20RED.pdf",
+    "veiculo": "Alexander Marchant, \"Do escambo à escravidão\", pp. 156–160 (UFRJ)",
+    "tipo": "artigo",
     "data": null
+   },
+   {
+    "url": "https://fundar.org.br/wp-content/uploads/2021/06/tratado-descritivo-do-brasil-em-1587.pdf",
+    "veiculo": "Gabriel Soares de Sousa, \"Tratado descritivo do Brasil em 1587\", cap. XIX",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://repositorio.ufmg.br/bitstream/1843/ECAP-6ZGG7V/1/completo_tese_2_.pdf",
+    "veiculo": "Yurgel Pantoja Caldas, tese (UFMG), p. 121, nota 96",
+    "tipo": "artigo",
+    "data": "2007"
+   },
+   {
+    "url": "https://arquivos.ufrrj.br/arquivos/20230122460c373778628a6040b374867/RIBEIRO_Darcy_-_O_Povo_Brasileiro.pdf",
+    "veiculo": "Darcy Ribeiro, \"O povo brasileiro\"",
+    "tipo": "artigo",
+    "data": "1995"
+   },
+   {
+    "url": "https://etnolinguistica.wdfiles.com/local--files/biblio:oliveira-2016-nascimento/Oliveira_2016_O_nascimento_do_Brasil_etc.pdf",
+    "veiculo": "João Pacheco de Oliveira, \"O nascimento do Brasil e outros ensaios\"",
+    "tipo": "artigo",
+    "data": "2016"
    },
    {
     "url": "https://pt.wikipedia.org/wiki/Caet%C3%A9s_(tribo)",
     "veiculo": "Wikipedia — Caetés (tribo)",
     "tipo": "wikipedia",
-    "data": null
-   },
-   {
-    "url": "http://www.genealogiahistoria.com.br/index_historia.asp?categoria=4&categoria2=4&subcategoria=50",
-    "veiculo": "Genealogia & História",
-    "tipo": "artigo",
     "data": null
    }
   ],
@@ -408,11 +440,18 @@
   "lideranca": null,
   "outras_violencias": [
    {
+    "tipo": "morte",
+    "min": null,
+    "max": null,
+    "unidade": "pessoas",
+    "observacao": "MORTES EM MASSA; nenhuma fonte consultada dá o total da guerra. Soares de Sousa atribui parte dos ataques a povos vizinhos, em guerra com os Caeté, e diz que Duarte Coelho de Albuquerque, em Pernambuco, \"acabou de desbaratar\" o povo; ele não data esses ataques. Oliveira (2016) fala em cerca de 70 mil Caeté mortos pela varíola depois de submetidos e trata o desaparecimento do povo como parte do extermínio que sustentou a colonização. Os 70 mil não entram no placar: o autor cita Marchant, mas o número não foi encontrado na edição consultada do livro, que dá 30 mil mortos para toda a epidemia de 1562 (card variola-bahia-1562)."
+   },
+   {
     "tipo": "agressao_fisica",
     "min": null,
     "max": null,
-    "observacao": "ESCRAVIZAÇÃO (captura e trabalho forçado): a \"guerra justa\" autorizou a escravização dos Caeté; o número de 15–30 mil do card inclui mortos e escravizados.",
-    "unidade": "escravizados"
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO: \"milhares de índios\" foram incorporados assim à sociedade colonial, \"servindo como bestas de carga\" (Darcy Ribeiro). Sem total; os capturados nos quatro aldeamentos já estão entre as 11 mil pessoas deslocadas."
    }
   ]
  },
@@ -436,7 +475,7 @@
    "min": 30000,
    "max": null,
    "unidade": "pessoas",
-   "observacao": "ESTIMATIVA de época: o número de mortos entre indígenas escravizados e \"forros\" (aldeados) \"beirava os 30 mil\" (Anchieta, citado por Anzolin, 2016). Só na aldeia de Nossa Senhora da Assunção, o padre Leonardo do Vale registrou, por ouvir dizer, 1.080 mortes. O card guerra-caetes cita outro número para a mesma epidemia (15 mil mortos), de fonte de divulgação."
+   "observacao": "ESTIMATIVA de época: o número de mortos entre indígenas escravizados e \"forros\" (aldeados) \"beirava os 30 mil\" (Anchieta, citado por Anzolin, 2016). Só na aldeia de Nossa Senhora da Assunção, o padre Leonardo do Vale registrou, por ouvir dizer, 1.080 mortes."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
@@ -7499,7 +7538,7 @@
    "min": 500300,
    "max": 531900,
    "unidade": "reducao_populacional",
-   "observacao": "ESTIMATIVA de redução populacional, não de mortes contadas: de cerca de 600 mil no fim da colonização (Mércio Pereira Gomes, citado pela Wikipedia) para 68.100–99.700 pessoas em 1957 (Darcy Ribeiro). Mínimo e máximo: cálculo do projeto. As fontes divergem sobre meados do século XX: a Wikipedia fala em cerca de 120 mil nos anos 1960. Não foi encontrada estimativa para 1889 que permita separar o Império da República. No placar, as mortes dos cards desse período não são somadas de novo."
+   "observacao": "ESTIMATIVA de redução populacional, não de mortes contadas: de cerca de 600 mil no fim da colonização (Mércio Pereira Gomes, citado pela Wikipedia) para 68.100–99.700 pessoas em 1957 (Darcy Ribeiro, citado por Melatti, 2004). Mínimo e máximo: cálculo do projeto. As fontes divergem sobre meados do século XX: o ISA, em inglês, atribui ao mesmo Darcy Ribeiro uma queda de 1 milhão para 200 mil pessoas na primeira metade do século, e a Wikipedia fala em cerca de 120 mil nos anos 1960. Não foi encontrada estimativa para 1889 que permita separar o Império da República. No placar, as mortes dos cards desse período não são somadas de novo."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
@@ -7531,6 +7570,12 @@
     "veiculo": "Wikipedia (en) — Genocide of Indigenous peoples in Brazil",
     "tipo": "wikipedia",
     "data": null
+   },
+   {
+    "url": "https://acervo.socioambiental.org/sites/default/files/documents/A4D00014.pdf",
+    "veiculo": "Julio Cezar Melatti, \"População Indígena\", Série Antropologia 345 (UnB)",
+    "tipo": "artigo",
+    "data": "2004"
    }
   ],
   "status": "aprovado",
@@ -9921,7 +9966,7 @@
   "vitimas": {
    "min": 244,
    "max": 1000,
-   "observacao": "ESTIMATIVA: 244 mortos num massacre de 1904, segundo o relato oral da liderança Xokleng Brasílio Pripra (BBC, 2021); o bugreiro Martinho Marcelino de Jesus afirmou ter matado \"mais de mil índios\". Não há total documentado; Silvio Coelho dos Santos registra a perda de dois terços da população contatada."
+   "observacao": "ESTIMATIVA: 244 mortos num massacre de 1904, segundo o relato oral da liderança Xokleng Brasílio Pripra (BBC, 2021); o bugreiro Martinho Marcelino de Jesus afirmou ter matado \"mais de mil índios\", segundo frase atribuída a ele pelo Mapa de Conflitos da Fiocruz. Não há total documentado; Silvio Coelho dos Santos registra a perda de dois terços da população contatada."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
@@ -9964,6 +10009,12 @@
     "url": "https://www.gcd.com.br/santa-catarina/martinho-bugreiro-e-a-chacina-indigena-durante-a-colonizacao-europeia-em-sc/",
     "veiculo": "GCD (SC)",
     "tipo": "midia_local",
+    "data": null
+   },
+   {
+    "url": "https://mapadeconflitos.ensp.fiocruz.br/conflito/povos-indigenas-laklano-xokleng-da-ti-ibirama-la-klano-lutam-por-regularizacao-de-territorio-contra-preconceito-e-contra-pandemia-mundial-da-covid-19/",
+    "veiculo": "Mapa de Conflitos (Fiocruz)",
+    "tipo": "relatorio",
     "data": null
    }
   ],
@@ -10597,7 +10648,7 @@
   "vitimas": {
    "min": 500,
    "max": 4000,
-   "observacao": "ESTIMATIVA: de cerca de 1.200 Kaingang paulistas antes de 1910, restavam ~700 em 1912 e ~200 em 1916; cerca de 500 mortes por violência antes da \"pacificação\" (card) e outras ~500 por epidemias depois dela (ver violência indireta). Outras fontes falam em quase 4 mil mortos em uma década, sobre uma população inicial maior. Alamino e Miranda (2025), citando Darcy Ribeiro (1996), situam a ação dos \"bugreiros\" contra os Kaingang paulistas \"nos anos de 1908, 1909 e 1910, financiados principalmente pela Estrada de Ferro Noroeste do Brasil\"."
+   "observacao": "ESTIMATIVA: de cerca de 1.200 Kaingang paulistas antes de 1910, restavam ~700 em 1912 e ~200 em 1916 (Silva, citado por Lanza, 2020); cerca de 500 mortes por violência antes da \"pacificação\" (card) e outras ~500 por epidemias depois dela (ver violência indireta). A Comissão Pró-Índio de São Paulo fala em \"quase quatro mil indígenas\" dizimados \"em pouco mais de uma década\" e em 173 sobreviventes em 1916. O Portal Kaingang dá um número menor de sobreviventes: 87 em 1913. Alamino e Miranda (2025), citando Darcy Ribeiro (1996), situam a ação dos \"bugreiros\" contra os Kaingang paulistas \"nos anos de 1908, 1909 e 1910, financiados principalmente pela Estrada de Ferro Noroeste do Brasil\"."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
@@ -10636,6 +10687,18 @@
     "veiculo": "Alamino e Miranda, \"Três décadas de extermínio: o massacre de Haximu e o genocídio no direito brasileiro\", Revista Direito e Práxis",
     "tipo": "artigo",
     "data": "2025"
+   },
+   {
+    "url": "https://cpisp.org.br/povos-indigenas-em-sao-paulo/povos-indigenas/kaingang/",
+    "veiculo": "Comissão Pró-Índio de São Paulo, Kaingang",
+    "tipo": "indigenista",
+    "data": null
+   },
+   {
+    "url": "https://www.ppghufgd.com/wp-content/uploads/2020/12/Dissertacao-Renato-Felix-Lanza.pdf",
+    "veiculo": "Renato Felix Lanza, \"Aldeia Icatu: da pacificação Kaingang à chegada dos Terena\", dissertação (UFGD)",
+    "tipo": "artigo",
+    "data": "2020"
    }
   ],
   "status": "aprovado",
@@ -12451,8 +12514,8 @@
   "local": {
    "municipio": null,
    "uf": "AC",
-   "regiao": null,
-   "terra_indigena": "Rio Envira — lugar Buriti"
+   "regiao": "Lugar Buriti, rio Envira",
+   "terra_indigena": null
   },
   "povos": [
    "Madija (Kulina)"
@@ -12461,14 +12524,14 @@
   "vitimas": {
    "min": null,
    "max": null,
-   "observacao": "Sem número: \"tantos índios foram mortos que o rio ficou todo coalhado de sangue\" (relato do líder Tamimpe, registrado pela Funai em 1977, via Klein). Massacre de grande escala; o mínimo lógico de 2 não é usado. Nenhuma estimativa encontrada nas fontes consultadas."
+   "observacao": "Sem número: \"tantos índios foram mortos que o rio ficou todo coalhado de sangue\" (relato do líder Tamimpe Imehi Huiniha Dsomaji, registrado pela Funai em 1977, via Klein). Massacre de grande escala; o mínimo lógico de 2 não é usado. Nenhuma estimativa encontrada nas fontes consultadas."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
   "situacao": "Sem responsabilização. Em 1934, o próprio Prado Azevedo admitiu ao jornal O Acre ter feito uma correria entre o Tarauacá e o Envira (Klein). Depois do massacre, o grupo sobrevivente desceu o Envira e se rendeu ao seringal.",
   "lideranca": null,
-  "resumo": "Depois de mais de 45 anos de correrias contra os Kulina, que tiveram seu ápice em 1926, o seringalista Raimundo Prado Azevedo, da firma Prado & Azevedo, liderou uma emboscada no lugar Buriti. Segundo Klein, ele \"havia quase que exterminado os Kulinas em 1926\".",
+  "resumo": "Depois de mais de 45 anos de correrias contra os Kulina, iniciadas com a abertura do seringal Califórnia, por volta de 1880, e que tiveram seu ápice em 1926, o seringalista Raimundo Prado Azevedo, da firma Prado & Azevedo, liderou uma emboscada no lugar Buriti. Segundo Klein, ele \"havia quase que exterminado os Kulinas em 1926\".",
   "imagem": null,
   "fontes": [
    {
@@ -12480,46 +12543,6 @@
   ],
   "status": "aprovado",
   "origem": "manual"
- },
- {
-  "id": "kulina-emboscada-buriti-1926",
-  "titulo": "Seringalista lidera emboscada que mata muitos Kulina no rio Envira",
-  "data_inicio": "1926",
-  "data_fim": null,
-  "precisao_data": "ano",
-  "local": {
-   "municipio": null,
-   "uf": "AC",
-   "regiao": "Lugar Buriti, rio Envira",
-   "terra_indigena": null
-  },
-  "povos": [
-   "Kulina (Madihá)"
-  ],
-  "tipo": "morte",
-  "vitimas": {
-   "min": 2,
-   "max": null,
-   "unidade": "pessoas",
-   "observacao": "Sem número: \"tantos índios foram mortos que o rio ficou todo coalhado de sangue\". Mínimo lógico de dois."
-  },
-  "natureza_contagem": "documentada",
-  "grau_confirmacao": "apurado",
-  "escala": "caso",
-  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
-  "resumo": "Raimundo Prado Azevedo comandou o ataque, auge de mais de 45 anos de correrias desde a abertura do seringal Califórnia, por volta de 1880. Muitos foram enterrados no Buriti. O relato, do líder Dsomaji, está em documento da Funai de 1999 citado por Klein.",
-  "fontes": [
-   {
-    "url": "https://revistas.pucsp.br/index.php/revph/article/download/61250/44728/215082",
-    "veiculo": "Klein, artigo na revista Projeto História (PUC-SP), v. 79",
-    "tipo": "artigo",
-    "data": "2024"
-   }
-  ],
-  "imagem": null,
-  "status": "aprovado",
-  "origem": "manual",
-  "lideranca": null
  },
  {
   "id": "xakriaba-rancharia-cerca-1927",
@@ -14882,9 +14905,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 6591,
+   "min": 6765,
    "max": null,
-   "observacao": "Total do relatório: 8.350. 1759 vítima(s) de 47 caso(s) de 1946–1988 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Estimativa mínima da Comissão Nacional da Verdade (2014) para apenas 10 povos analisados; o total real é considerado muito maior. Inclui eventos que aparecem como cards separados. Composição da estimativa (nota 2, p. 254): cerca de 1.180 Tapayuna, 118 Parakanã, 72 Araweté, mais de 14 Arara, 176 Panará, 2.650 Waimiri-Atroari, 3.500 Cinta Larga, 192 Xetá, no mínimo 354 Yanomami e 85 Xavante de Marãiwatsédé. A CNV diz não ousar apresentar estimativas para os Guarani e Kaiowá mortos no MS e no PR (nota 3)."
+   "observacao": "Total do relatório: 8.350. 1585 vítima(s) de 47 caso(s) de 1946–1988 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). Estimativa mínima da Comissão Nacional da Verdade (2014) para apenas 10 povos analisados; o total real é considerado muito maior. Inclui eventos que aparecem como cards separados. Composição da estimativa (nota 2, p. 254): cerca de 1.180 Tapayuna, 118 Parakanã, 72 Araweté, mais de 14 Arara, 176 Panará, 2.650 Waimiri-Atroari, 3.500 Cinta Larga, 192 Xetá, no mínimo 354 Yanomami e 85 Xavante de Marãiwatsédé. A CNV diz não ousar apresentar estimativas para os Guarani e Kaiowá mortos no MS e no PR (nota 3)."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "oficial",
@@ -19563,9 +19586,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 1300,
+   "min": 1126,
    "max": 2650,
-   "observacao": "A CNV (2014) estimou 2.650 mortos; outras estimativas falam em 1.300–1.500 e em cerca de 2.000 desaparecidos. Recenseados pela Funai em 1972 com cerca de 3 mil pessoas, os Waimiri-Atroari eram 350 em 1983 e 420 em 1987 (CNV, p. 234). Ver também o card kramna-mudi-1974 (33 mortos em 1974)."
+   "observacao": "ESTIMATIVA. Máximo: 2.650 mortos (CNV, 2014). Mínimo: cálculo do projeto a partir do relato do indigenista Porfírio Carvalho, que contou cerca de 1.500 pessoas antes de 1974 e encontrou 374 em 1986, uma queda de 1.126; é queda de população, não contagem de mortes. Outra fonte fala em pelo menos 2.000 desaparecidos até 1975 (IHU, 2011). Recenseados pela Funai em 1972 com cerca de 3 mil pessoas, os Waimiri-Atroari eram 350 em 1983 e 420 em 1987 (CNV, p. 234). Ver também o card kramna-mudi-1974 (33 mortos em 1974)."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
@@ -19591,6 +19614,18 @@
     "veiculo": "Comissão Nacional da Verdade, Relatório, vol. II, texto 5, pp. 234–235 (2014; cópia em marxists.org)",
     "tipo": "oficial",
     "data": "2014-12"
+   },
+   {
+    "url": "https://site-antigo.socioambiental.org/sites/blog.socioambiental.org/files/nsa/arquivos/porfiriocarvalhonovisoes.pdf",
+    "veiculo": "Porfírio Carvalho, depoimento em \"Visões do Rio Negro\" (ISA), p. 81",
+    "tipo": "indigenista",
+    "data": null
+   },
+   {
+    "url": "https://ihu.unisinos.br/noticias/40870-indios-waimiri-atroari-desaparecidos-na-ditadura",
+    "veiculo": "IHU Unisinos",
+    "tipo": "noticia",
+    "data": "2011-02-22"
    }
   ],
   "status": "aprovado",
@@ -23103,9 +23138,9 @@
   ],
   "tipo": "indireta",
   "vitimas": {
-   "min": 1500,
-   "max": 1800,
-   "observacao": "ESTIMATIVA: 1.500 a 1.800 mortes por doenças e violência (1987–1992). Em percentual, de 13% a mais de 15% da população Yanomami no Brasil (14% em Roraima, segundo dados do Ministério da Saúde compilados por Estevão Senra). A CNV diz que não há número oficial de mortos, \"mas se estima que chegue aos milhares\", e registra aumento de cerca de 500% da malária entre 1987 e 1989 (p. 233)."
+   "min": 1000,
+   "max": 2000,
+   "observacao": "ESTIMATIVA. As fontes divergem: \"cerca de mil\" mortos em Roraima entre 1987 e janeiro de 1990, ou 22% da população Yanomami no estado (Argumentum/UFES); \"algo em torno de 2 mil\" mortos por doenças como malária e sífilis (notícia no acervo do ISA). Em percentual, outras fontes falam em 14% da população em Roraima (dados do Ministério da Saúde compilados por Estevão Senra) e em mais de 15% da população total (Cultural Survival). A CNV diz que não há número oficial de mortos, \"mas se estima que chegue aos milhares\", e registra aumento de cerca de 500% da malária entre 1987 e 1989 (p. 233)."
   },
   "natureza_contagem": "estimada",
   "grau_confirmacao": "apurado",
@@ -23143,6 +23178,12 @@
     "veiculo": "Comissão Nacional da Verdade, Relatório, vol. II, texto 5, pp. 232–233 (2014; cópia em marxists.org)",
     "tipo": "oficial",
     "data": "2014-12"
+   },
+   {
+    "url": "https://acervo.socioambiental.org/index.php/acervo/noticias/o-massacre-de-haximu-ha-30-anos-e-origem-dos-conflitos-no-territorio-yanomami",
+    "veiculo": "\"O massacre de Haximu, há 30 anos, e a origem dos conflitos no território Yanomami\" (acervo do ISA)",
+    "tipo": "noticia",
+    "data": null
    }
   ],
   "status": "aprovado",
@@ -28786,6 +28827,13 @@
   "origem": "manual",
   "lideranca": null,
   "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": 3,
+    "unidade": "pessoas",
+    "observacao": "O relatório registra dois indígenas baleados e outro ferido a pauladas, com traumatismo craniano. O mínimo considera que um dos baleados pode ser o homem que morreu."
+   },
    {
     "tipo": "territorio",
     "min": 2,
@@ -35651,7 +35699,7 @@
   "vitimas": {
    "min": 538,
    "max": 570,
-   "observacao": "Crianças de até 5 anos mortas por causas evitáveis (desnutrição, malária, diarreia). 570 segundo a Sumaúma com dados do MS; 538 segundo o relatório \"Missão Yanomami\" do Ministério da Saúde."
+   "observacao": "Crianças de até 5 anos mortas por causas evitáveis (desnutrição, malária, diarreia). 570 segundo a Sumaúma com dados do MS; 538 segundo o relatório \"Missão Yanomami\" do Ministério da Saúde (CartaCapital)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
@@ -35677,6 +35725,12 @@
     "veiculo": "Agência Pública",
     "tipo": "noticia",
     "data": "2023-08"
+   },
+   {
+    "url": "https://www.cartacapital.com.br/?p=326464",
+    "veiculo": "CartaCapital",
+    "tipo": "noticia",
+    "data": "2023-02-09"
    }
   ],
   "status": "aprovado",
@@ -38302,9 +38356,9 @@
   ],
   "tipo": "agressao_fisica",
   "vitimas": {
-   "min": 39,
-   "max": 39,
-   "observacao": "Total do relatório: 45. 6 caso(s) de 6 caso(s) de 2022 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 17 lesões corporais dolosas (relatório) e 28 tentativas de assassinato (segundo a APIB).",
+   "min": 38,
+   "max": 38,
+   "observacao": "Total do relatório: 45. 7 caso(s) de 7 caso(s) de 2022 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 17 lesões corporais dolosas (relatório) e 28 tentativas de assassinato (segundo a APIB).",
    "unidade": "casos"
   },
   "natureza_contagem": "documentada",
@@ -38361,7 +38415,7 @@
     "AM": 3,
     "AP": 1,
     "BA": 3,
-    "MA": 3,
+    "MA": 2,
     "MS": 21,
     "MT": 1,
     "PA": 0,
@@ -38967,9 +39021,9 @@
  {
   "id": "jael-guajajara-2022",
   "titulo": "Jael Carlos Miranda Guajajara morre atropelado em Arame",
-  "data_inicio": "2022-09",
+  "data_inicio": "2022-09-03",
   "data_fim": null,
-  "precisao_data": "mes",
+  "precisao_data": "dia",
   "local": {
    "municipio": "Arame",
    "uf": "MA",
@@ -38983,14 +39037,14 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Morreu no mesmo período do assassinato de Janildo Guajajara."
+   "observacao": "Integrantes do povo suspeitam que ele foi alvo de um ataque (Latin Post)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "denuncia",
   "escala": "caso",
-  "situacao": "A Polícia Civil investigou se a morte tem relação com as tensões com madeireiros.",
+  "situacao": "A Polícia Civil tratou o caso, no início, como homicídio doloso: segundo os primeiros indícios da perícia, a morte não decorreu de acidente. Apurava ligação com o conflito com madeireiros e transferiu a investigação à Polícia Federal (O Imparcial, 05/09/2022). Sem informação sobre o desfecho nas fontes consultadas.",
   "lideranca": null,
-  "resumo": "O indígena de 34 anos morreu atropelado, dias depois do assassinato do ex-Guardião da Floresta Janildo Guajajara.",
+  "resumo": "O indígena de 34 anos foi achado por moradores perto de sua moto, depois de um atropelamento, na mesma madrugada em que o ex-Guardião da Floresta Janildo Guajajara foi assassinado.",
   "imagem": null,
   "fontes": [
    {
@@ -39012,9 +39066,9 @@
  {
   "id": "janildo-guajajara",
   "titulo": "Assassinato do guardião da floresta Janildo Guajajara",
-  "data_inicio": "2022-09",
+  "data_inicio": "2022-09-03",
   "data_fim": null,
-  "precisao_data": "mes",
+  "precisao_data": "dia",
   "local": {
    "municipio": "Amarante do Maranhão",
    "uf": "MA",
@@ -39028,13 +39082,13 @@
   "vitimas": {
    "min": 1,
    "max": 1,
-   "observacao": "Tiros pelas costas. No mesmo período, Jael Carlos Miranda Guajajara morreu atropelado em Arame (card próprio)."
+   "observacao": "Tiros pelas costas. Na mesma madrugada, Jael Carlos Miranda Guajajara morreu em Arame (card próprio)."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
   "escala": "caso",
-  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
-  "resumo": "Segundo o Cimi, o Guardião da Floresta Janildo Oliveira Guajajara foi morto com vários tiros pelas costas.",
+  "situacao": "A Polícia Civil tratou o caso, no início, como homicídio doloso, apurava ligação com o conflito com madeireiros e o transferiu à Polícia Federal (O Imparcial, 05/09/2022). Sem informação sobre o desfecho nas fontes consultadas.",
+  "resumo": "Segundo o Cimi, o Guardião da Floresta Janildo Oliveira Guajajara foi morto com vários tiros pelas costas. Ele voltava de uma festa indígena, de madrugada, na zona urbana de Amarante do Maranhão. O sobrinho, menor de idade, também foi baleado e sobreviveu (O Imparcial).",
   "imagem": null,
   "fontes": [
    {
@@ -39052,7 +39106,16 @@
   ],
   "status": "aprovado",
   "origem": "manual",
-  "lideranca": "Guardião da Floresta"
+  "lideranca": "Guardião da Floresta",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 1,
+    "max": 1,
+    "unidade": "pessoas",
+    "observacao": "O sobrinho, menor de idade, baleado no mesmo ataque."
+   }
+  ]
  },
  {
   "id": "gustavo-pataxo",
@@ -39788,9 +39851,9 @@
   ],
   "tipo": "indireta",
   "vitimas": {
-   "min": 132,
-   "max": 179,
-   "observacao": "Óbitos por causas evitáveis: 179 em 2023 e 132 em 2024 (Agência Brasil). O total de óbitos por todas as causas foi de 428–435 em 2023, 336–347 em 2024 e 356 em 2025, segundo as fontes, mas inclui mortes não evitáveis."
+   "min": 311,
+   "max": 311,
+   "observacao": "Óbitos por causas evitáveis: 179 em 2023 mais 132 em 2024 (Agência Brasil); a soma de 311 é cálculo do projeto. O total de óbitos por todas as causas foi de 428–435 em 2023, 336–347 em 2024 e 356 em 2025, segundo as fontes, mas inclui mortes não evitáveis."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "oficial",
@@ -43174,51 +43237,6 @@
   "origem": "manual"
  },
  {
-  "id": "adolescente-kaiowa-ms384",
-  "titulo": "Adolescente Guarani-Kaiowá de 15 anos encontrado morto na MS-384",
-  "data_inicio": "2024-09",
-  "data_fim": null,
-  "precisao_data": "mes",
-  "local": {
-   "municipio": "Antônio João",
-   "uf": "MS",
-   "regiao": "Rodovia MS-384",
-   "terra_indigena": null
-  },
-  "povos": [
-   "Guarani-Kaiowá"
-  ],
-  "tipo": "morte",
-  "vitimas": {
-   "min": 1,
-   "max": 1,
-   "observacao": null
-  },
-  "natureza_contagem": "documentada",
-  "grau_confirmacao": "denuncia",
-  "escala": "caso",
-  "situacao": "Polícia investiga as circunstâncias. Nenhuma fonte encontrada liga a morte à operação policial de dias antes.",
-  "resumo": "Dois dias após o enterro de Neri Ramos da Silva, um adolescente Guarani-Kaiowá foi encontrado morto à beira da rodovia, na mesma região de conflito.",
-  "imagem": null,
-  "fontes": [
-   {
-    "url": "https://correiodoestado.com.br/cidades/adolescente-indigena-e-encontrado-morto-na-ms-384-policia-apura-o/436657/",
-    "veiculo": "Correio do Estado (MS)",
-    "tipo": "midia_local",
-    "data": "2024-09"
-   },
-   {
-    "url": "https://www.campograndenews.com.br/cidades/interior/policia-investiga-morte-de-adolescente-indigena-encontrado-caido-em-rodovia",
-    "veiculo": "Campo Grande News",
-    "tipo": "midia_local",
-    "data": "2024-09"
-   }
-  ],
-  "status": "aprovado",
-  "origem": "manual",
-  "lideranca": null
- },
- {
   "id": "licia-guajajara-amarante-2024",
   "titulo": "Lícia Oliveira Guajajara morta a facadas em Amarante",
   "data_inicio": "2024-09-04",
@@ -43357,6 +43375,51 @@
     "tipo": "midia_local",
     "data": "2026-09-20",
     "verificado_navegador": "2026-12-16"
+   }
+  ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "adolescente-kaiowa-ms384",
+  "titulo": "Adolescente Guarani-Kaiowá de 16 anos encontrado morto na MS-384",
+  "data_inicio": "2024-09-23",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Antônio João",
+   "uf": "MS",
+   "regiao": "Rodovia MS-384",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Guarani-Kaiowá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "observacao": "As versões divergem: atropelamento, segundo lideranças (Correio do Estado) e apoiadores (Campo Grande News), ou queda de moto, segundo a polícia."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "denuncia",
+  "escala": "caso",
+  "situacao": "A Polícia Civil investiga e, no início, tratava o caso como possível acidente. Nenhuma fonte encontrada liga a morte à operação policial de dias antes.",
+  "resumo": "Dois dias após o enterro de Neri Ramos da Silva, um adolescente Guarani-Kaiowá foi encontrado morto à beira da rodovia, na mesma região de conflito. Lideranças acreditam que ele foi atropelado e não descartam outras possibilidades, por causa da tensão com produtores rurais. A polícia diz que ele caiu sozinho da moto que pilotava.",
+  "imagem": null,
+  "fontes": [
+   {
+    "url": "https://correiodoestado.com.br/cidades/adolescente-indigena-e-encontrado-morto-na-ms-384-policia-apura-o/436657/",
+    "veiculo": "Correio do Estado (MS)",
+    "tipo": "midia_local",
+    "data": "2024-09"
+   },
+   {
+    "url": "https://www.campograndenews.com.br/cidades/interior/policia-investiga-morte-de-adolescente-indigena-encontrado-caido-em-rodovia",
+    "veiculo": "Campo Grande News",
+    "tipo": "midia_local",
+    "data": "2024-09"
    }
   ],
   "status": "aprovado",
@@ -50438,7 +50501,7 @@
  },
  {
   "id": "guyraroka-jovem-sequestrada-2025",
-  "titulo": "Jovem Guarani-Kaiowá sequestrada e abusada por pistoleiros; resgate recebido a tiros",
+  "titulo": "Pistoleiros sequestram jovem Guarani-Kaiowá, vítima de violência sexual, e atiram contra quem tenta o resgate",
   "data_inicio": "2025-10-25",
   "data_fim": null,
   "precisao_data": "dia",
@@ -50455,7 +50518,7 @@
   "vitimas": {
    "min": 2,
    "max": null,
-   "observacao": "Uma jovem de 17 anos sequestrada e abusada; um homem alvo de quatro disparos, que não o atingiram. Relatório Cimi 2025, p. 168. Fontes citadas pelo Cimi: Lideranças; Cimi Regional Mato Grosso do Sul; Assessoria de Comunicação do Cimi, 30/10/2025.",
+   "observacao": "Uma jovem sequestrada e vítima de violência sexual; um homem alvo de quatro disparos, que não o atingiram. Relatório Cimi 2025, p. 168. Fontes citadas pelo Cimi: Lideranças; Cimi Regional Mato Grosso do Sul; Assessoria de Comunicação do Cimi, 30/10/2025.",
    "unidade": "atingidos"
   },
   "natureza_contagem": "documentada",
@@ -50463,7 +50526,7 @@
   "escala": "caso",
   "situacao": "O caso foi relatado a autoridades que fizeram um relatório de escuta a pedido da Aty Guasu; sem informação sobre investigação.",
   "lideranca": null,
-  "resumo": "A jovem caçava javali com a família na retomada da fazenda Ipuitã quando foi levada de caminhonete à sede da fazenda. O homem que a seguiu a pé foi recebido a tiros, e seguiu-se um tiroteio contra os indígenas que chegaram para resgatá-los.",
+  "resumo": "A jovem participava de uma caçada de javali perto da retomada da fazenda Ipuitã quando foi levada de caminhonete à sede da fazenda. O homem que a seguiu a pé foi recebido a tiros, e seguiu-se um tiroteio contra os indígenas que chegaram para resgatá-los.",
   "imagem": null,
   "fontes": [
    {
