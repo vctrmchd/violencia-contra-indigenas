@@ -5488,6 +5488,62 @@
   "nota_data": "A fonte não dá a data da prisão. O intervalo vai da criação do aldeamento (1751) ao ano dos últimos documentos sobre ele (1755)."
  },
  {
+  "id": "xakriaba-wenceslau-gomes-1751",
+  "titulo": "Bandeira de Wenceslau Gomes da Silva mata Xakriabá e leva os sobreviventes para o aldeamento do Duro",
+  "data_inicio": "1751-05-21",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "TO",
+   "regiao": "Fronteira de Goiás com Maranhão e Piauí; aldeamento do Duro",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Xakriabá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "A fonte diz \"vários\" mortos; 2 é o mínimo lógico. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "A bandeira, paga pelos moradores das minas do norte de Goiás, atacou os Xakriabá de surpresa na fronteira com o Maranhão e o Piauí. Vários foram mortos e 43 presos. O comandante quis repartir os prisioneiros, mas o governador proibiu e mandou levá-los a um aldeamento. Em 1753, mais de 250 Xakriabá viviam no Duro, perto de Natividade. O governador os descreveu como \"gostosos e satisfeitos\"; segundo a historiadora Juciene Apolinário, eles logo organizaram levantes, e muitos fugiram para o norte de Minas Gerais.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 95, 99–100 e 103–104",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 43,
+    "max": 43,
+    "unidade": "presos",
+    "observacao": "Prisioneiros do ataque. A tese dá também 43 presos num ataque aos Akroá, na mesma época."
+   },
+   {
+    "tipo": "territorio",
+    "min": 250,
+    "max": null,
+    "unidade": "deslocados",
+    "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). \"Passam muito de duzentos e cinquenta\", escreveu o governador em novembro de 1753."
+   }
+  ]
+ },
+ {
   "id": "akroa-rego-castelo-branco-1752",
   "titulo": "Tropa de João do Rego Castelo Branco mata Akroá e reparte 81 pessoas entre os soldados",
   "data_inicio": "1752",
@@ -5873,6 +5929,47 @@
     "observacao": "170 Paraquió e 17 mulheres e crianças Oé-Oé; houve mais presos, sem contagem consolidada."
    }
   ]
+ },
+ {
+  "id": "xakriaba-ataque-noturno-1762",
+  "titulo": "Cerca de 560 Xakriabá são mortos enquanto dormiam, em meio à guerra do governo de Goiás",
+  "data_inicio": "1762",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "TO",
+   "regiao": "Norte da capitania de Goiás, rio Tocantins",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Xakriabá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 560,
+   "max": 560,
+   "unidade": "pessoas",
+   "observacao": "ESTIMATIVA. CÁLCULO do projeto a partir da tese de Apolinário (2005), que cita ofício do governador de Goiás de 11 de dezembro de 1762: das 600 pessoas atacadas restaram 40. É número arredondado, em relato de autoridade colonial; não há versão dos próprios Xakriabá."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Em 1762, 600 Xakriabá foram atacados enquanto dormiam por um grupo Akroá, e só 40 pessoas sobreviveram. A aliança entre os dois povos tinha se rompido, por motivos que a fonte diz desconhecer. No mesmo ano, o governador de Goiás autorizou bandeiras para atacar e escravizar os dois povos, que já tinham sido tirados das suas terras e aldeados à força. Os sobreviventes fugiram pelo cerrado, encontraram uma dessas bandeiras, renderam-se e tiveram de se aliar aos colonizadores.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 134–135",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "violencia_interna": true
  },
  {
   "id": "bando-guerra-goias-1762",
