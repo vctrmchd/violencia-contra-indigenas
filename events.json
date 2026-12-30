@@ -6094,6 +6094,58 @@
   "nota_data": "Datas de Apolinário (2005), que cita ofício de julho de 1765. Mott cita um manuscrito catalogado como de 1774–1776, mas os números são os mesmos e João Pereira Caldas governava o Piauí em 1765."
  },
  {
+  "id": "amanajo-campanha-piaui-1765",
+  "titulo": "Campanha do governo do Piauí captura 55 Amanajó e separa as crianças dos adultos",
+  "data_inicio": "1765",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PI",
+   "regiao": "Sertões do Piauí e de Pastos Bons",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Amanajó"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 55,
+   "max": 55,
+   "unidade": "presos",
+   "observacao": "Número do ofício do governador João Pereira Caldas, de 5 de julho de 1765 (Roland, 2023). Ele chama o grupo de \"resto de outros\". Sem informação sobre mortos ou feridos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Na campanha comandada por João do Rego Castelo Branco, que também atingiu os Gueguê, a tropa tirou 55 Amanajó das suas terras. O governador escreveu que repartiu entre os moradores os prisioneiros de \"pouca idade\", para serem criados nas casas deles, e mandou os adultos para as povoações mais distantes do Maranhão. Muitos fugiram.",
+  "fontes": [
+   {
+    "url": "https://www.revista.ueg.br/index.php/revista_geth/pt_BR/article/view/17044",
+    "veiculo": "Samir Lola Roland, \"Guerras, aldeamentos e missões: a política pombalina e os indígenas nos sertões do Maranhão e Piauí (1750-1777)\", Expedições (UEG) v. 17, pp. 6–7",
+    "tipo": "artigo",
+    "data": "2023",
+    "verificado_navegador": "2026-12-30"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 55,
+    "max": 55,
+    "unidade": "deslocados",
+    "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). O ofício descreve o destino de todos os prisioneiros da campanha, sem separar os Amanajó dos Gueguê."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "O ofício é de 5 de julho de 1765; a captura foi antes, na campanha iniciada em 1764."
+ },
+ {
   "id": "trabalho-forcado-macapa-mato-grosso-1773",
   "titulo": "Governo do Pará força indígenas a trabalhar até a morte em Macapá e nas viagens ao Mato Grosso",
   "data_inicio": "1765",
@@ -6264,7 +6316,7 @@
   "grau_confirmacao": "apurado",
   "escala": "caso",
   "situacao": "Processo histórico, sem responsabilização.",
-  "resumo": "Por ordem do governo do Piauí, João do Rego Castelo Branco comandou 150 homens contra os Akroá. Ao romper do dia, a tropa atacou as aldeias do rio do Sono enquanto homens e mulheres dançavam e cantavam. O principal Bruenk negociou a rendição para salvar o seu grupo. O governador informou a captura de 124 Timbira e 74 Akroá e, depois, de perto de cem Akroá.",
+  "resumo": "Por ordem do governo do Piauí, João do Rego Castelo Branco comandou 150 homens contra os Akroá. Ao romper do dia, a tropa atacou as aldeias do rio do Sono enquanto homens e mulheres dançavam e cantavam. O principal Bruenk negociou a rendição para salvar o seu grupo. O governador informou a captura de 124 Timbira e 74 Akroá e, depois, de perto de cem Akroá. Uma portaria mandou batizar e repartir prisioneiros entre moradores, \"que melhor os pudessem dirigir e educar\", e enviar os adultos para o Maranhão.",
   "fontes": [
    {
     "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
@@ -6277,6 +6329,13 @@
     "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE), pp. 357–358",
     "tipo": "artigo",
     "data": null
+   },
+   {
+    "url": "https://periodicos.furg.br/reis/pt_BR/article/view/19028",
+    "veiculo": "Samir Lola Roland, \"Guerras, escravização e pecuária\", Revista Eletrônica Interações Sociais (FURG) v. 9, n. 1, pp. 186–187",
+    "tipo": "artigo",
+    "data": "2025",
+    "verificado_navegador": "2026-12-30"
    }
   ],
   "imagem": null,
@@ -6289,7 +6348,7 @@
     "min": 198,
     "max": 400,
     "unidade": "presos",
-    "observacao": "Mínimo: 124 Timbira e 74 Akroá do ofício de novembro de 1771. Máximo: os 400 prisioneiros poupados, segundo Mott."
+    "observacao": "Mínimo: 124 Timbira e 74 Akroá do ofício de novembro de 1771. Máximo: os 400 prisioneiros poupados, segundo Mott. Outra carta, de 25 de novembro de 1771, fala em 120 Timbira e 104 Akroá (Roland, 2025)."
    }
   ]
  },
@@ -6537,6 +6596,64 @@
   "data_estimada": true
  },
  {
+  "id": "mura-japura-wilckens-1781",
+  "titulo": "Tropa portuguesa de Henrique João Wilckens massacra um grupo Mura no rio Japurá",
+  "data_inicio": "1781-03-15",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Japurá, perto de Santo Antônio do Marapi",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Mura"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número: Nogueira (2020) diz que \"não sobrou nem um homem\". 2 é o mínimo lógico. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Durante a demarcação da fronteira com a Espanha, o tenente Henrique João Wilckens ouviu de moradores que os Mura preparavam um ataque a Santo Antônio do Marapi. À noite, mandou um sargento e cerca de vinte homens para \"atacar e destruir\" o grupo. A tropa os surpreendeu enquanto levavam mandioca nas canoas, matou os homens e capturou sete crianças e duas mulheres, que passariam a servir aos brancos. Quatro anos depois, Wilckens escreveu o poema Muhuraida, sobre a conversão dos Mura, e não falou do massacre.",
+  "fontes": [
+   {
+    "url": "https://riu.ufam.edu.br/items/1b1409bd-d94b-4897-966f-25e1a9784610",
+    "veiculo": "Max Deulen Baraúna Nogueira, Guerras Indígenas na Região das Tupinambaranas: Mura x Munduruku (1768-1795), dissertação, UFAM, pp. 102–103",
+    "tipo": "artigo",
+    "data": "2020",
+    "verificado_navegador": "2026-12-30"
+   },
+   {
+    "url": "https://repositorio.ufmg.br/bitstream/1843/ECAP-6ZGG7V/1/completo_tese_2_.pdf",
+    "veiculo": "Yurgel Pantoja Caldas, A construção épica da Amazônia no poema Muhuraida, tese, UFMG, pp. 116–117",
+    "tipo": "artigo",
+    "data": "2007"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 9,
+    "max": 9,
+    "unidade": "presos",
+    "observacao": "Sete crianças e duas mulheres. Segundo Caldas (2007), \"passariam a servir aos brancos\"."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "15 de março de 1781 é a data da ordem de ataque no diário de Wilckens (Nogueira, 2020); o ataque foi naquela noite ou logo depois. Caldas (2007) cita o mesmo trecho por um documento datado de 23 de fevereiro de 1781."
+ },
+ {
   "id": "munduruku-tropas-coloniais-1790",
   "titulo": "Guerra colonial contra os Munduruku no Tapajós",
   "data_inicio": "1788",
@@ -6562,13 +6679,20 @@
   "grau_confirmacao": "apurado",
   "escala": "caso",
   "situacao": "Processo histórico, sem responsabilização. Os contatos pacíficos se intensificam a partir de 1795 (Henrique e Oliveira, 2021).",
-  "resumo": "No fim do século XVIII, quando os colonizadores portugueses viam os Munduruku como \"nova ameaça para a conquista da Amazônia\", o governo do Pará mandou tropas contra eles. Segundo Spix e Martius, uma dessas tropas causou aos Munduruku a perda de cerca de mil homens (Henrique e Oliveira, 2021).",
+  "resumo": "No fim do século XVIII, quando os colonizadores portugueses viam os Munduruku como \"nova ameaça para a conquista da Amazônia\", o governo do Pará mandou tropas contra eles. Segundo Spix e Martius, uma dessas tropas causou aos Munduruku a perda de cerca de mil homens (Henrique e Oliveira, 2021). Em 1794, o comandante de Santarém, José Antônio Salgado, atacou as aldeias do alto Tapajós com 290 armas e muitos arqueiros indígenas. O governador do Pará escreveu que a tropa fez aos Munduruku \"bastante mal\".",
   "fontes": [
    {
     "url": "https://www.scielo.br/j/bgoeldi/a/xHCMDM778W8Y5LT7RnbSTnD/",
     "veiculo": "Marcio Couto Henrique e Rodrigo Magalhães de Oliveira, \"Os 'cortadores de cabeças'\", Boletim do Museu Goeldi. Ciências Humanas v. 16, 2021",
     "tipo": "artigo",
     "data": "2021"
+   },
+   {
+    "url": "https://riu.ufam.edu.br/items/1b1409bd-d94b-4897-966f-25e1a9784610",
+    "veiculo": "Max Deulen Baraúna Nogueira, Guerras Indígenas na Região das Tupinambaranas: Mura x Munduruku (1768-1795), dissertação, UFAM, pp. 109–110",
+    "tipo": "artigo",
+    "data": "2020",
+    "verificado_navegador": "2026-12-30"
    }
   ],
   "imagem": null,
