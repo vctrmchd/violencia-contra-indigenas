@@ -7263,6 +7263,57 @@
   "lideranca": null
  },
  {
+  "id": "bakairi-santana-seringalistas-1920",
+  "titulo": "Seringalistas submetem os Bakairi de Santana a trabalho compulsório na borracha",
+  "data_inicio": "1920",
+  "data_fim": "1969",
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": null,
+   "terra_indigena": "Santana"
+  },
+  "povos": [
+   "Bakairi"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "Trabalho compulsório, nos termos do ISA; número não informado. Mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Os seringalistas ocuparam as terras e proibiram os Bakairi de falar a própria língua. Parte do povo fugiu para o Paranatinga nas décadas de 1920 e 1960, mas foi expulsa de lá por funcionários do órgão tutor, que a acusavam de roubar gado.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Bakairi",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Bakairi",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O ISA não data o início do trabalho compulsório; o projeto usou a primeira migração citada, na década de 1920.",
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 2,
+    "max": null,
+    "unidade": "deslocados",
+    "observacao": "Expulsos do Paranatinga; número não informado."
+   }
+  ]
+ },
+ {
   "id": "maxakali-fagundes-bahia-1920",
   "titulo": "\"Amansador\" Fagundes leva os Maxakali para a Bahia, onde sofrem epidemias",
   "data_inicio": "1920",
@@ -7350,6 +7401,56 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "tukano-missoes-salesianas-1920",
+  "titulo": "Missionários salesianos queimam malocas e retiram crianças à força dos povos do Uaupés",
+  "data_inicio": "1920",
+  "data_fim": "1969",
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Bacia do rio Uaupés",
+   "terra_indigena": "Alto Rio Negro"
+  },
+  "povos": [
+   "Tukano",
+   "Povos do Uaupés"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Crianças levadas a escolas e internatos; número não informado. Mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Os salesianos foram denunciados por etnocídio no Tribunal Russell, em 1980 (ISA).",
+  "resumo": "A partir dos anos 1920, os salesianos montaram uma cadeia de missões. Queimaram malocas, quebraram objetos rituais e perseguiram pajés. Nos internatos, as crianças eram proibidas de falar suas línguas. A última maloca foi destruída nos anos 1960 (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Tukano",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Tukano",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 2,
+    "max": null,
+    "unidade": "estruturas",
+    "observacao": "Malocas queimadas; número não informado."
+   }
+  ]
  },
  {
   "id": "pitanga-capela-kaingang-1923",
@@ -7797,6 +7898,47 @@
   "lideranca": null
  },
  {
+  "id": "krikati-remocao-spi-1929",
+  "titulo": "SPI cede a fazendeiros e tenta remover os Krĩkati e os Pykopjê para Barra do Corda",
+  "data_inicio": "1929",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Barra do Corda",
+   "uf": "MA",
+   "regiao": null,
+   "terra_indigena": "Krikati"
+  },
+  "povos": [
+   "Krĩkati",
+   "Gavião Pykopjê"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 12,
+   "max": 12,
+   "unidade": "deslocados",
+   "observacao": "Doze Krĩkati levados: sete homens e cinco mulheres. Outros fugiram para a mata."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Fazendeiros ameaçavam os indígenas, e o governo do Maranhão disse que os retiraria se o SPI não o fizesse. A maioria se recusou a ir, e os doze levados voltaram depois. A tentativa deixou os Krĩkati quase totalmente desarticulados (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Krikat%C3%AD",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Krikatí",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "olivenca-repressao-caboclo-marcelino-1929",
   "titulo": "Polícia reprime os indígenas de Olivença e prende o Caboclo Marcelino e seus seguidores",
   "data_inicio": "1929-11",
@@ -8122,6 +8264,48 @@
   "lideranca": null,
   "data_estimada": true,
   "nota_data": "As fontes situam o caso nos anos 1930, até a extinção do posto em 1937."
+ },
+ {
+  "id": "pankara-tore-perseguicao-1930",
+  "titulo": "Fazendeiros proíbem o toré, expulsam famílias Pankará e queimam casa",
+  "data_inicio": "1930",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "PE",
+   "regiao": "Serra do Arapuá, Floresta",
+   "terra_indigena": "Pankará da Serra do Arapuá"
+  },
+  "povos": [
+   "Pankará"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "estruturas",
+   "observacao": "Uma casa queimada; expulsões de três lugares, sem número de pessoas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "\"Nós batemos aqui em três lugares e expulsaram\", contou Pedro Limeira. Ele diz que puseram fogo na casa e que as pessoas ficaram só com a roupa do corpo, mas não deixaram de dançar.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Pankar%C3%A1",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Pankará",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O relato não tem data; o ISA o situa antes da mobilização da década de 1940. A década de 1930 é estimativa do projeto."
  },
  {
   "id": "xoko-caicara-expulsao-1930",
@@ -8983,6 +9167,46 @@
   ]
  },
  {
+  "id": "xakriaba-fazendeiros-1940",
+  "titulo": "Fazendeiros e grileiros ocupam a terra Xakriabá e forçam famílias a sair de casa",
+  "data_inicio": "1940",
+  "data_fim": "1969",
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "MG",
+   "regiao": null,
+   "terra_indigena": "Xakriabá"
+  },
+  "povos": [
+   "Xakriabá"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "familias",
+   "observacao": "Número de famílias não informado. Mínimo lógico do plural."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Entre os anos 1940 e 1960, fazendeiros cercaram áreas e derrubaram a mata para o gado. Conforme avançavam, obrigavam os Xakriabá a procurar outro lugar para morar, segundo anciãos ouvidos por Werly.",
+  "fontes": [
+   {
+    "url": "https://www.biblio.fae.ufmg.br/monografias/2018/TCC_Werly-versao_final.pdf",
+    "veiculo": "Werly, trabalho de conclusão de curso (UFMG)",
+    "tipo": "artigo",
+    "data": "2018"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "kinikinau-reserva-kadiweu-1940",
   "titulo": "SPI leva os Kinikinau para a reserva Kadiwéu",
   "data_inicio": "1940-06-13",
@@ -9118,6 +9342,90 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "apinaje-arrendamento-spi-1944",
+  "titulo": "SPI institui o arrendamento da terra Apinajé a invasores",
+  "data_inicio": "1944",
+  "data_fim": "1959",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "TO",
+   "regiao": null,
+   "terra_indigena": "Apinayé"
+  },
+  "povos": [
+   "Apinajé"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Uma terra."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Instalado por volta de 1944 para mediar disputas com criadores de gado, o posto não evitou novas invasões e passou a cobrar arrendamento. No fim dos anos 1950 a cobrança acabou, e muitos posseiros venderam as posses (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Apinay%C3%A9",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Apinayé",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "O ISA diz \"por volta de 1944\" e \"no final dos anos 50\"."
+ },
+ {
+  "id": "xukuru-rituais-delegacia-1944",
+  "titulo": "Polícia proíbe o Ouricuri e intima líderes religiosos Xukuru à delegacia de Pesqueira",
+  "data_inicio": "1944",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Pesqueira",
+   "uf": "PE",
+   "regiao": null,
+   "terra_indigena": "Xukuru"
+  },
+  "povos": [
+   "Xukuru do Ororubá"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Líderes intimados, sem número. A fonte não descreve violência física nem prisão."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Fazendeiros invasores denunciavam os mais velhos à polícia como \"catimbozeiros\" por fazerem seus rituais. A perseguição está no relatório do sertanista Cícero Cavalcanti, do SPI.",
+  "fontes": [
+   {
+    "url": "https://osbrasisesuasmemorias.com.br/povo-xukuru-do-ororuba/",
+    "veiculo": "Os Brasis e suas Memórias — Povo Xukuru do Ororubá",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "1944 é o ano do relatório que descreve a perseguição."
  },
  {
   "id": "francisco-naru-barra-do-corda-1944",
@@ -9591,6 +9899,46 @@
   "lideranca": null
  },
  {
+  "id": "paresi-utiariti-missao-1946",
+  "titulo": "Missão jesuítica de Utiariti proíbe a língua e impõe casamentos aos Paresí",
+  "data_inicio": "1946",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": null,
+   "terra_indigena": "Utiariti"
+  },
+  "povos": [
+   "Paresí"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Número não informado. A fonte não descreve castigos físicos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Centro educacional desde 1946, a Missão Anchieta controlava o tempo dos internos, \"ocupado com muito trabalho\". O ISA diz que os Wáymare foram obrigados a casar com pessoas de outros povos e que o contato quase os extinguiu; em outro trecho, fala em casamentos \"encorajados\".",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Pares%C3%AD",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Paresí",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "aikewara-cajueiro-castanheiros-1947",
   "titulo": "Dono de barracão e castanheiros atiram nos Aikewara que tentavam contato no Cajueiro",
   "data_inicio": "1947",
@@ -9699,6 +10047,53 @@
     "observacao": "\"Obtive relatos de que, nesta época, os Sabanê que habitavam no Posto foram submetidos ao trabalho forçado\" (ISA, anos 1940, Posto Pyreneus de Souza, do SPI, que virou entreposto de seringa extraída com mão de obra indígena)."
    }
   ]
+ },
+ {
+  "id": "kaingang-rs-reducao-terras-1959",
+  "titulo": "Governo do RS reduz e extingue terras kaingang e guarani para assentar agricultores",
+  "data_inicio": "1949",
+  "data_fim": "1963",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "RS",
+   "regiao": "Norte do Rio Grande do Sul",
+   "terra_indigena": "Nonoai; Serrinha; Ventarra; Inhacorá; Votouro; Cacique Doble; Monte Caseiros"
+  },
+  "povos": [
+   "Kaingang",
+   "Guarani"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 8,
+   "max": 8,
+   "unidade": "terras",
+   "observacao": "Oito terras: três extintas (Monte Caseiros, Serrinha e Ventarra) e cinco reduzidas entre 1949 e 1963: Inhacorá (82%), Votouro Guarani (62%), Nonoai (57%), Votouro Kaingang (33%) e Cacique Doble (22%), segundo Carini (2005). A expulsão de pessoas em Nonoai e na Serrinha tem card próprio."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "A Serrinha só voltou aos Kaingang depois da Constituição de 1988.",
+  "resumo": "Entre 1949 e 1963, o estado reduziu cinco terras indígenas do norte gaúcho e extinguiu outras três. Terras kaingang já ocupadas por arrendatários sob o SPI foram usadas pelo governo de Leonel Brizola (1959–1963) numa reforma agrária que vendeu parte delas a agricultores, como em Nonoai e Serrinha, segundo o historiador Henrique Kujawa (UPF).",
+  "fontes": [
+   {
+    "url": "https://ihu.unisinos.br/entrevistas/531933-indigenas-e-agricultores-no-rs-o-conflito-e-da-politica-indigenista-entrevista-especial-com-henrique-kujawa",
+    "veiculo": "IHU On-Line (entrevista com Henrique Kujawa)",
+    "tipo": "artigo",
+    "data": "2014-06-03"
+   },
+   {
+    "url": "https://revistaseletronicas.pucrs.br/oficinadohistoriador/article/download/19059/12118/75760",
+    "veiculo": "Artigo na Oficina do Historiador (PUCRS), pp. 2093–2108, citando Carini (2005)",
+    "tipo": "artigo",
+    "data": "2014"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "xeta-exterminio",
@@ -9879,6 +10274,46 @@
     "veiculo": "Douglas Rodrigues, Lavínia Albertoni e Sofia Mendonça, \"Antes sós do que mal acompanhados\", Saúde e Sociedade, v. 29, n. 3",
     "tipo": "artigo",
     "data": "2020"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "kambiwa-rocas-queimadas-1950",
+  "titulo": "Fazendeiros queimam roças Kambiwá, e juiz induz a venda das terras por preço ínfimo",
+  "data_inicio": "1950",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PE",
+   "regiao": null,
+   "terra_indigena": "Kambiwá"
+  },
+  "povos": [
+   "Kambiwá"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "familias",
+   "observacao": "Número de famílias não informado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Sem as roças, os Kambiwá ficaram \"a vagar pela região até serem aldeados\". Antes, entre 1922 e 1928, haviam sido expulsos da Serra Negra pela polícia, que os acusava de proteger o bando de Lampião (ISA).",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Kambiw%C3%A1",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Kambiwá",
+    "tipo": "artigo",
+    "data": null
    }
   ],
   "imagem": null,
@@ -10827,6 +11262,47 @@
   ]
  },
  {
+  "id": "xapeco-reducao-1954",
+  "titulo": "SPI e governo de Santa Catarina reduzem a terra Xapecó a 30% da área original",
+  "data_inicio": "1954",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "SC",
+   "regiao": null,
+   "terra_indigena": "Xapecó"
+  },
+  "povos": [
+   "Kaingang",
+   "Guarani"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Uma terra, reduzida de cerca de 50 mil para 15.009,8 hectares."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "A área havia sido concedida aos Kaingang em 1902. Um acordo dos anos 1950 entre o SPI e o estado levou à medição de 1954; a titulação foi concluída em 1959 e registrada em 1965 (Almeida e Nötzold).",
+  "fontes": [
+   {
+    "url": "https://seer.ufrgs.br/index.php/anos90/article/view/24046",
+    "veiculo": "Almeida e Nötzold, artigo na revista Anos 90 (UFRGS)",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "xi-kam-araji-massacre-wari",
   "titulo": "Seringalistas do rio Ouro Preto mandam massacrar a aldeia Wari' de Xi' Kam Araji",
   "data_inicio": "1954",
@@ -11548,46 +12024,6 @@
   "lideranca": null
  },
  {
-  "id": "kaingang-rs-reducao-terras-1959",
-  "titulo": "Governo do RS reduz e extingue terras kaingang para assentar agricultores",
-  "data_inicio": "1959",
-  "data_fim": "1963",
-  "precisao_data": "ano",
-  "local": {
-   "municipio": null,
-   "uf": "RS",
-   "regiao": "Norte do Rio Grande do Sul",
-   "terra_indigena": "Nonoai; Serrinha"
-  },
-  "povos": [
-   "Kaingang"
-  ],
-  "tipo": "territorio",
-  "vitimas": {
-   "min": 2,
-   "max": null,
-   "unidade": "terras",
-   "observacao": "Ao menos 2 terras atingidas: Nonoai e Serrinha, citadas por Kujawa (IHU, 2014). Ele diz que terras foram \"reduzidas e outras extintas na década de 1960\"."
-  },
-  "natureza_contagem": "documentada",
-  "grau_confirmacao": "apurado",
-  "escala": "caso",
-  "situacao": "A Serrinha só voltou aos Kaingang depois da Constituição de 1988.",
-  "resumo": "Terras kaingang já ocupadas por arrendatários sob o SPI foram usadas pelo governo de Leonel Brizola (1959–1963) numa reforma agrária que vendeu parte delas a agricultores, como em Nonoai e Serrinha, segundo o historiador Henrique Kujawa (UPF).",
-  "fontes": [
-   {
-    "url": "https://ihu.unisinos.br/entrevistas/531933-indigenas-e-agricultores-no-rs-o-conflito-e-da-politica-indigenista-entrevista-especial-com-henrique-kujawa",
-    "veiculo": "IHU On-Line (entrevista com Henrique Kujawa)",
-    "tipo": "artigo",
-    "data": "2014-06-03"
-   }
-  ],
-  "imagem": null,
-  "status": "aprovado",
-  "origem": "manual",
-  "lideranca": null
- },
- {
   "id": "sanga-funda-guarani-1959",
   "titulo": "Liderança guarani morta por jagunço em Sanga Funda e filho preso pelo crime",
   "data_inicio": "1959",
@@ -11717,6 +12153,49 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "Mussenai, \"velho chefe\" dos Aikewara, morreu na epidemia de gripe em abril de 1960 (ISA)."
+ },
+ {
+  "id": "boqueirao-fazendas-1960",
+  "titulo": "Quinze fazendas sem título ocupam a terra Boqueirão, dos Macuxi e Wapichana",
+  "data_inicio": "1960",
+  "data_fim": "1979",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Alto Alegre",
+   "uf": "RR",
+   "regiao": null,
+   "terra_indigena": "Boqueirão"
+  },
+  "povos": [
+   "Macuxi",
+   "Wapichana"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "terras",
+   "observacao": "Uma terra. Eram seis fazendas no levantamento de 1982 e 15 no de 1998, nenhuma com título."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "As fazendas listadas pela Funai foram abertas a partir de 1960. Relato no processo de demarcação conta que um ocupante proibia caça, pesca e retirada de madeira e que o tuxaua era ameaçado. As fazendas foram depois restituídas, e a terra, homologada em 2003.",
+  "fontes": [
+   {
+    "url": "https://periodicos.uff.br/geographia/article/download/28638/29149",
+    "veiculo": "Artigo na revista GEOgraphia (UFF), v. 23, n. 50",
+    "tipo": "artigo",
+    "data": "2021"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "As datas de ocupação vão de 1960 a 1979; as intimidações foram registradas no processo aberto em 1981."
  },
  {
   "id": "bororo-couto-magalhaes-inanicao-spi",
@@ -11935,6 +12414,46 @@
   "lideranca": null,
   "data_estimada": true,
   "nota_data": "O depoimento, colhido para o Relatório Figueiredo (1967), não traz a data nos trechos consultados; o projeto situa o caso na década de 1960, como limite mais recente."
+ },
+ {
+  "id": "mehinako-epidemias-1960",
+  "titulo": "Epidemias de gripe e sarampo matam mais de 15 Mehinako",
+  "data_inicio": "1960",
+  "data_fim": null,
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "MT",
+   "regiao": null,
+   "terra_indigena": "Parque do Xingu"
+  },
+  "povos": [
+   "Mehinako"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 16,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "\"Mais de 15 pessoas\", segundo o ISA."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "As mortes levaram a comunidade a se mudar para um novo local na mesma área. A fonte não indica transmissão intencional.",
+  "fontes": [
+   {
+    "url": "https://pib.socioambiental.org/pt/Povo:Mehinako",
+    "veiculo": "ISA — Povos Indígenas no Brasil, Mehinako",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "narcisinho-kaingang-cacique-doble",
@@ -12219,7 +12738,7 @@
    "min": 276,
    "max": 276,
    "unidade": "deslocados",
-   "observacao": "276 moradores em 1962. A terra já aparece no card sobre a redução das terras kaingang (1959–1963); aqui se contam as pessoas."
+   "observacao": "276 moradores em 1962. A terra já aparece no card sobre a redução das terras kaingang (1949–1963); aqui se contam as pessoas."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -21444,9 +21963,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 84,
-   "max": 84,
-   "observacao": "Total do relatório: 92. 8 vítima(s) de 8 caso(s) de 2007 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 53 das vítimas em Mato Grosso do Sul."
+   "min": 83,
+   "max": 83,
+   "observacao": "Total do relatório: 92. 9 vítima(s) de 9 caso(s) de 2007 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 53 das vítimas em Mato Grosso do Sul."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -21793,6 +22312,46 @@
     "observacao": "Casas queimadas; número não informado."
    }
   ]
+ },
+ {
+  "id": "aurino-pereira-pataxo-2007",
+  "titulo": "Aurino Pereira dos Santos, Pataxó Hã-Hã-Hãe, é morto a tiros em área disputada com fazendeiros",
+  "data_inicio": "2007-05-19",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Pau Brasil",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "Caramuru-Catarina Paraguassu"
+  },
+  "povos": [
+   "Pataxó Hã-Hã-Hãe"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Uma vítima."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O corpo foi encontrado na região do Taquari, perto da fazenda Letícia, dentro da área reivindicada pelo povo. O Cimi liga o aumento da violência à demora no julgamento das ações sobre a terra. A autoria não é informada.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2006-2007-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2006–2007, p. 67",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "alcebiades-guajajara-2007",
@@ -22514,6 +23073,46 @@
   "lideranca": null
  },
  {
+  "id": "anibal-potiguara-2009",
+  "titulo": "Encapuzados arrombam a casa do cacique Aníbal Potiguara e atiram nele",
+  "data_inicio": "2009-03-22",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Rio Tinto",
+   "uf": "PB",
+   "regiao": null,
+   "terra_indigena": "Potiguara de Monte-Mor"
+  },
+  "povos": [
+   "Potiguara"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "Um ferido, de 43 anos, que passou por cirurgia."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Reeleito cacique da aldeia Jaraguá em fevereiro, Aníbal vinha recebendo ameaças de morte. Com outros dois caciques, também ameaçados, organizava a retomada de terras invadidas por plantações de cana.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2009-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2009, p. 71",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Cacique da aldeia Jaraguá"
+ },
+ {
   "id": "tupinamba-tortura-pf-2009",
   "titulo": "Cinco Tupinambá torturados com choques elétricos pela Polícia Federal",
   "data_inicio": "2009-06",
@@ -22563,6 +23162,62 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "lago-da-praia-expulsao-2009",
+  "titulo": "Assentados armados queimam escola, posto e casas e expulsam a comunidade Lago da Praia",
+  "data_inicio": "2009-06-27",
+  "data_fim": "2009-08-09",
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Boa Vista",
+   "uf": "RR",
+   "regiao": null,
+   "terra_indigena": "Serra da Moça"
+  },
+  "povos": [
+   "Wapichana",
+   "Macuxi"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "Toda a comunidade foi expulsa; número de pessoas não informado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Em 2010, decisão do ministro Gilmar Mendes (STF) impediu a ampliação da Terra Indígena Serra da Moça (Melo, 2020).",
+  "resumo": "Homens armados do assentamento Nova Amazônia queimaram o posto de saúde em 27 de junho. Vieram ameaças de morte, inclusive a crianças, e a queima de casas e roças. Em 9 de agosto, a última família foi detida e só liberada para ir embora. O Cimi e moradores apontam o apoio de arrozeiros.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2009-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2009, p. 56",
+    "tipo": "relatorio",
+    "data": null
+   },
+   {
+    "url": "https://tellus.ucdb.br/tellus/article/download/677/754/",
+    "veiculo": "Eriki Aleixo de Melo, artigo na revista Tellus (UCDB), n. 42, pp. 354–357",
+    "tipo": "artigo",
+    "data": "2020"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 10,
+    "max": null,
+    "unidade": "atingidos",
+    "observacao": "Dez pessoas ameaçadas de morte em dois episódios registrados pelo Cimi; sem feridos informados."
+   }
+  ]
  },
  {
   "id": "apykai-ataque-2009",
@@ -23031,6 +23686,46 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "Babau é cacique; Glicéria, liderança Tupinambá"
+ },
+ {
+  "id": "poro-borari-2010",
+  "titulo": "Grupo de 10 a 15 homens espanca Adenilson \"Poró\" Borari em Santarém",
+  "data_inicio": "2010-05-02",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Santarém",
+   "uf": "PA",
+   "regiao": null,
+   "terra_indigena": "Maró"
+  },
+  "povos": [
+   "Borari"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "Uma vítima."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Poró foi atacado com socos, pontapés e pauladas na comunidade de Curi, rio Arapiuns. Meses antes, a comunidade havia apreendido balsas de madeira em protesto. O Cimi aponta o interesse de madeireiras na área.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2010-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2010, p. 84",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "hubinet-kaapor-2010",
@@ -23653,9 +24348,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 54,
-   "max": 54,
-   "observacao": "Total do relatório: 60. 6 vítima(s) de 5 caso(s) de 2012 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 37 das vítimas registradas pelo Cimi em Mato Grosso do Sul."
+   "min": 53,
+   "max": 53,
+   "observacao": "Total do relatório: 60. 7 vítima(s) de 6 caso(s) de 2012 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). 37 das vítimas registradas pelo Cimi em Mato Grosso do Sul."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -23697,7 +24392,7 @@
     "BA": 4,
     "MA": 5,
     "MS": 37,
-    "MT": 1,
+    "MT": 0,
     "PA": 1,
     "PB": 0,
     "PR": 2,
@@ -23867,6 +24562,46 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": "Cacique (Cimi)"
+ },
+ {
+  "id": "sandoval-arara-pm-2012",
+  "titulo": "Policial militar à paisana mata a tiros Sandoval Vela da Silva Arara",
+  "data_inicio": "2012-06-10",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Aripuanã",
+   "uf": "MT",
+   "regiao": null,
+   "terra_indigena": "Arara do Rio Branco"
+  },
+  "povos": [
+   "Arara do Rio Branco"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Uma vítima. Segundo testemunhas citadas pela imprensa, houve antes uma discussão entre os dois num clube e o policial se disse ameaçado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O policial atirou várias vezes do lado de fora do clube, e Sandoval morreu no local.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2012-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2012, p. 57",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "tapeba-sobradinho-demolicao-2012",
@@ -24169,9 +24904,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 47,
-   "max": 91,
-   "observacao": "Total do relatório: 53–97. 6 vítima(s) de 4 caso(s) de 2013 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). As fontes divergem: 53 vítimas no levantamento do próprio Cimi; 97 é o número da Secretaria Especial de Saúde Indígena (Sesai) para 2013, citado no relatório do ano seguinte. 33 das vítimas registradas pelo Cimi em Mato Grosso do Sul."
+   "min": 45,
+   "max": 89,
+   "observacao": "Total do relatório: 53–97. 8 vítima(s) de 6 caso(s) de 2013 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). As fontes divergem: 53 vítimas no levantamento do próprio Cimi; 97 é o número da Secretaria Especial de Saúde Indígena (Sesai) para 2013, citado no relatório do ano seguinte. 33 das vítimas registradas pelo Cimi em Mato Grosso do Sul."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -24214,9 +24949,9 @@
    },
    "descontados": {
     "AM": 1,
-    "BA": 1,
+    "BA": 0,
     "MS": 30,
-    "PA": 2,
+    "PA": 1,
     "PE": 1,
     "PR": 2,
     "RR": 6,
@@ -24380,6 +25115,46 @@
   "lideranca": null
  },
  {
+  "id": "wilson-ambrosio-atikum-2013",
+  "titulo": "Wilson Ambrósio da Silva Atikum é morto a tiros em área disputada com invasores",
+  "data_inicio": "2013-07-09",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Itupiranga",
+   "uf": "PA",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Atikum"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Uma vítima. A autoria por invasores é suspeita dos indígenas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Wilson saiu para olhar o gado da comunidade na serra e não voltou. O corpo tinha duas perfurações de bala. A área reivindicada está sobreposta por um assentamento do Incra.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2013-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2013, p. 54",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "kaapor-gurupiuna-2013",
   "titulo": "Cerca de 50 madeireiros invadem aldeia Ka'apor, amarram e espancam moradores",
   "data_inicio": "2013-08",
@@ -24429,6 +25204,46 @@
   ]
  },
  {
+  "id": "caminhao-escolar-tupinamba-2013",
+  "titulo": "Emboscada a tiros atinge caminhão com estudantes Tupinambá e fere dois jovens",
+  "data_inicio": "2013-08-14",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "Tupinambá de Olivença"
+  },
+  "povos": [
+   "Tupinambá"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Dois feridos no rosto e no peito por estilhaços de vidro: Lucas Araújo dos Santos (18 anos) e Rangel Silva Calazans (25). Ninguém foi baleado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O caminhão levava, à noite, estudantes da Escola Estadual Indígena Tupinambá Serra do Padeiro. Nos dias seguintes, não indígenas queimaram um ônibus escolar e veículos públicos, e vieram ameaças diárias, roubo de cacau e farinha e ataques a apoiadores.",
+  "fontes": [
+   {
+    "url": "https://ihu.unisinos.br/noticias/525527-tres-tupinamba-sao-assassinados-na-bahia-uma-longa-historia-de-violencia",
+    "veiculo": "IHU On-Line",
+    "tipo": "noticia",
+    "data": "2013-11"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "buerarema-casas-tupinamba-2013",
   "titulo": "Moradores de Buerarema depredam e queimam casas de indígenas Tupinambá",
   "data_inicio": "2013-08-24",
@@ -24475,6 +25290,46 @@
   "lideranca": null
  },
  {
+  "id": "dilson-cipo-pataxo-2013",
+  "titulo": "Dilson Cipó Pataxó é morto por tiros contra fazenda retomada na Serra do Padeiro",
+  "data_inicio": "2013-09-03",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Ilhéus",
+   "uf": "BA",
+   "regiao": null,
+   "terra_indigena": "Tupinambá de Olivença"
+  },
+  "povos": [
+   "Pataxó"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Uma vítima."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Dilson estava numa fazenda ocupada dias antes, quando houve rajadas de tiros à noite. Os indígenas não conseguiram ver de onde partiam. O Cimi o descreve como mais uma vítima da disputa pela terra na região.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2013-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2013, p. 50",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "edson-kayapo-buerarema-2013",
   "titulo": "Capangas queimam carro, espancam e tentam matar o professor Edson Kayapó",
   "data_inicio": "2013-09-05",
@@ -24505,6 +25360,46 @@
    {
     "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2013-Cimi.pdf",
     "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2013, p. 57",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "yvy-katu-ataque-2013",
+  "titulo": "Pistoleiros atiram contra a retomada Yvy Katu",
+  "data_inicio": "2013-11-02",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Iguatemi",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "Yvy Katu"
+  },
+  "povos": [
+   "Guarani Ñandeva"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "atingidos",
+   "observacao": "Comunidade atacada; número não informado e sem feridos registrados."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Homens armados invadiram o acampamento na fazenda São Jorge, dentro da terra declarada indígena em 2005. Dias depois, a comunidade foi cercada outra vez, pouco antes de um delegado da Polícia Federal tentar a reintegração de posse. Em março, a Justiça havia anulado os títulos de propriedade na área.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2013-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2013, p. 60",
     "tipo": "relatorio",
     "data": null
    }
@@ -24976,6 +25871,46 @@
   "lideranca": "Cacique Tupinambá"
  },
  {
+  "id": "carmem-marcelino-kaingang-2014",
+  "titulo": "Ocupantes de um carro atiram contra Carmem Marcelino Kaingang",
+  "data_inicio": "2014-05-06",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Benjamin Constant do Sul",
+   "uf": "RS",
+   "regiao": null,
+   "terra_indigena": "Votouro"
+  },
+  "povos": [
+   "Kaingang"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "Uma vítima, que não foi ferida."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Autoria não identificada (Cimi).",
+  "resumo": "Carmem caminhava para o roçado perto de casa quando os tiros passaram muito próximos dela. O local é área de disputa entre indígenas e agricultores.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2014-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2014, p. 88",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "kandoia-prisoes-2014",
   "titulo": "Polícia Federal prende cinco Kaingang de Kandóia, dois deles em reunião de diálogo sobre a terra",
   "data_inicio": "2014-05-09",
@@ -25427,6 +26362,46 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "jolinel-terena-2015",
+  "titulo": "Homens numa caminhonete atiram em grupo Terena que trabalhava na roça e ferem Jolinel Leôncio",
+  "data_inicio": "2015-05-29",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Miranda",
+   "uf": "MS",
+   "regiao": null,
+   "terra_indigena": "Cachoeirinha"
+  },
+  "povos": [
+   "Terena"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "Um ferido, atingido na lateral do corpo."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Nenhuma providência tomada pelas autoridades, segundo o Cimi.",
+  "resumo": "O ataque ocorreu dentro da terra indígena. Os sobreviventes identificaram o carro como de um fazendeiro já denunciado por ameaças de morte a Lindomar Terena. Cerca de 120 indígenas foram à delegacia exigir o registro, que o delegado relutava em fazer.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/pub/relatorio/Relatorio-violencia-contra-povos-indigenas_2015-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2015, p. 95",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "kurusu-amba-2015",
@@ -26590,9 +27565,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 61,
-   "max": 103,
-   "observacao": "Total do relatório: 68–110. 7 vítima(s) de 5 caso(s) de 2017 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). As fontes divergem: 68 vítimas no levantamento do próprio Cimi; 110 é o número de óbitos por agressão informado pela Secretaria Especial de Saúde Indígena (Sesai) no mesmo relatório. 23 das vítimas registradas pelo Cimi em Mato Grosso do Sul."
+   "min": 57,
+   "max": 99,
+   "observacao": "Total do relatório: 68–110. 11 vítima(s) de 6 caso(s) de 2017 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). As fontes divergem: 68 vítimas no levantamento do próprio Cimi; 110 é o número de óbitos por agressão informado pela Secretaria Especial de Saúde Indígena (Sesai) no mesmo relatório. 23 das vítimas registradas pelo Cimi em Mato Grosso do Sul."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -26638,7 +27613,7 @@
    "descontados": {
     "AC": 3,
     "AL": 2,
-    "AM": 9,
+    "AM": 5,
     "BA": 2,
     "CE": 1,
     "MA": 2,
@@ -26655,6 +27630,46 @@
     "TO": 1
    }
   }
+ },
+ {
+  "id": "compaj-bare-2017",
+  "titulo": "Presos indígenas são assassinados em rebelião no Complexo Anísio Jobim, em Manaus",
+  "data_inicio": "2017-01",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Manaus",
+   "uf": "AM",
+   "regiao": null,
+   "terra_indigena": null
+  },
+  "povos": [
+   "Baré"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 4,
+   "max": 5,
+   "unidade": "pessoas",
+   "observacao": "O relatório do Cimi traz dois números: quatro mortos no texto de abertura e cinco na apuração do MPF."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "Os indígenas ficavam no \"seguro externo\", espaço destinado a presos sob risco de morte. O Ministério Público Federal constatou forte discriminação étnica por parte dos demais presos e do próprio sistema prisional.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2018/09/Relatorio-violencia-contra-povos-indigenas_2017-Cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2017",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "damiao-lima-xukuru-kariri-2017",
@@ -27064,9 +28079,9 @@
   ],
   "tipo": "morte",
   "vitimas": {
-   "min": 47,
-   "max": 132,
-   "observacao": "Total do relatório: 50–135. 3 vítima(s) de 3 caso(s) de 2018 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). As fontes divergem: 50 vítimas no levantamento do próprio Cimi; 135 é a soma dos dados da Sesai e das secretarias de saúde de cinco estados (BA, MS, PE, PR e RR). 13 das vítimas registradas pelo Cimi em Mato Grosso do Sul."
+   "min": 46,
+   "max": 131,
+   "observacao": "Total do relatório: 50–135. 4 vítima(s) de 4 caso(s) de 2018 com card próprio neste projeto foram descontadas (aproximação: nem todo caso individual está necessariamente na contagem do relatório). As fontes divergem: 50 vítimas no levantamento do próprio Cimi; 135 é a soma dos dados da Sesai e das secretarias de saúde de cinco estados (BA, MS, PE, PR e RR). 13 das vítimas registradas pelo Cimi em Mato Grosso do Sul."
   },
   "natureza_contagem": "documentada",
   "grau_confirmacao": "apurado",
@@ -27120,7 +28135,7 @@
     "RR": 5,
     "RS": 1,
     "SC": 5,
-    "TO": 4
+    "TO": 3
    }
   }
  },
@@ -27223,6 +28238,52 @@
   "origem": "manual"
  },
  {
+  "id": "joao-grossar-krikati-2018",
+  "titulo": "Carro derruba a moto do cacique João Grossar Krikati numa emboscada",
+  "data_inicio": "2018-01-06",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Montes Altos",
+   "uf": "MA",
+   "regiao": null,
+   "terra_indigena": "Krikati"
+  },
+  "povos": [
+   "Krikati"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "atingidos",
+   "observacao": "Uma vítima."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Autoria não identificada.",
+  "resumo": "Temendo pela vida, o cacique se escondeu na mata e foi encontrado horas depois pelos Guardiões da Floresta. A terra é alvo de madeireiros e garimpeiros. O presidente do conselho de saúde indígena ligou o atentado ao sucateamento da Funai.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2019/09/relatorio-violencia-contra-os-povos-indigenas-brasil-2018.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2018, p. 96",
+    "tipo": "relatorio",
+    "data": null
+   },
+   {
+    "url": "https://ihu.unisinos.br/575244-atentado-contra-cacique-krikati-e-resultado-do-sucateamento-da-funai-diz-presidente-de-condisi",
+    "veiculo": "IHU On-Line (Cimi)",
+    "tipo": "noticia",
+    "data": "2018-01"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "Cacique Krikati"
+ },
+ {
   "id": "kaingang-passo-fundo-2018",
   "titulo": "Kaingang denunciam agressões da Brigada Militar em acampamento",
   "data_inicio": "2018-02",
@@ -27257,6 +28318,46 @@
     "data": "2018-02"
    }
   ],
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "dodo-javae-pm-2018",
+  "titulo": "Policial militar mata a tiros Dodô Tyhanté Javaé, e cacique pede apuração",
+  "data_inicio": "2018-04-29",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Formoso do Araguaia",
+   "uf": "TO",
+   "regiao": null,
+   "terra_indigena": "Parque do Araguaia"
+  },
+  "povos": [
+   "Javaé"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "pessoas",
+   "observacao": "Uma vítima. Os policiais dizem que ele ameaçava a esposa com uma faca e feriu um deles; para o cacique, poderia ter sido imobilizado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O cacique Darci Javaé, da aldeia São João, cobrou a apuração: segundo ele, os policiais podiam ter contido Dodô em vez de matá-lo.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2019/09/relatorio-violencia-contra-os-povos-indigenas-brasil-2018.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2018",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
@@ -27945,6 +29046,46 @@
   ],
   "status": "aprovado",
   "origem": "manual"
+ },
+ {
+  "id": "caieiras-velha-tiros-2019",
+  "titulo": "Posseiros recebem a tiros 50 Tupinikim dentro da terra homologada",
+  "data_inicio": "2019-01-22",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": "Aracruz",
+   "uf": "ES",
+   "regiao": null,
+   "terra_indigena": "Tupiniquim"
+  },
+  "povos": [
+   "Tupinikim"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 50,
+   "max": 50,
+   "unidade": "atingidos",
+   "observacao": "50 pessoas atacadas; ninguém ficou ferido."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Sem informação sobre investigação ou responsabilização nas fontes consultadas.",
+  "resumo": "O grupo reivindicava a saída de duas fazendas que ocupam mais de 120 hectares da terra indígena, homologada em 2010.",
+  "fontes": [
+   {
+    "url": "https://cimi.org.br/wp-content/uploads/2020/10/relatorio-violencia-contra-os-povos-indigenas-brasil-2019-cimi.pdf",
+    "veiculo": "Cimi — Relatório Violência contra os Povos Indígenas no Brasil, dados de 2019, p. 143",
+    "tipo": "relatorio",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "francisco-pereira-tukano-2019",
