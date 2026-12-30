@@ -314,6 +314,49 @@
   "origem": "manual"
  },
  {
+  "id": "aldeamentos-jesuitas-sao-paulo-1560",
+  "titulo": "Jesuítas e colonos confinam povos de São Paulo em aldeamentos e ocupam as terras deles",
+  "data_inicio": "1560",
+  "data_fim": "1583",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "SP",
+   "regiao": "Planalto de São Paulo e Itanhaém",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tupinikim",
+   "Guaianá",
+   "Guarulhos",
+   "Carijó"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 500,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). ESTIMATIVA de época: em 1583, o padre Gouveia contou mais de 500 pessoas em São Miguel e Pinheiros juntas. Não há número para Itaquaquecetuba, Conceição e São João."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Nos anos 1560, os jesuítas criaram os aldeamentos de São Miguel, Pinheiros e Itaquaquecetuba, perto da vila de São Paulo, e o de São João, em Itanhaém; por volta de 1580, reuniram os Guarulhos no de Conceição. Em 1580, o governo da capitania de São Vicente deu a São Miguel e a Pinheiros seis léguas em quadra para cada um. Segundo o historiador John Monteiro, a doação restringia os indígenas a áreas delimitadas e abria aos colonos o resto das terras, e os antigos ocupantes passaram a ter de pedir direito a uma parte do que era deles.",
+  "fontes": [
+   {
+    "url": "https://www.cambridge.org/core/books/blacks-of-the-land/transformation-of-indigenous-sao-paulo-in-the-sixteenth-century/82FD65E00BE21FE1DB47244BF742530F",
+    "veiculo": "John M. Monteiro, Blacks of the Land (edição em inglês de Negros da Terra), cap. 1, Cambridge University Press, pp. 28–30",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "guerra-caetes",
   "titulo": "\"Guerra justa\" contra os Caeté",
   "data_inicio": "1562",
@@ -671,6 +714,49 @@
     "observacao": "ESCRAVIZAÇÃO. Parte da população foi escravizada, sem número na fonte."
    }
   ]
+ },
+ {
+  "id": "jacoca-pindauna-fortificacoes-holandesas",
+  "titulo": "Holandeses levam indígenas de Jacoca e Pindaúna para trabalhar nas fortificações da Paraíba",
+  "data_inicio": "1601",
+  "data_fim": "1700",
+  "precisao_data": "seculo",
+  "local": {
+   "municipio": null,
+   "uf": "PB",
+   "regiao": "Atual Conde e João Pessoa",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tabajara",
+   "Potiguara"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO a retirada das aldeias para o trabalho nas obras coloniais (ver METODOLOGIA). Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Durante a ocupação holandesa, os indígenas das aldeias de Jacoca e Pindaúna foram transferidos para a capital, Frederica (hoje João Pessoa), \"a fim de trabalhar nas fortificações da cidade\". Depois pediram às autoridades holandesas para voltar às suas terras e encontraram as antigas aldeias arruinadas. Fundaram então outro povoado, Maurícia, entre as duas, que ficou sob o controle de um capitão inglês a serviço da Holanda.",
+  "fontes": [
+   {
+    "url": "https://bdtd.ufcg.edu.br/jspui/bitstream/riufcg/438/3/JEAN%20PAUL%20GOUVEIA%20MEIRA%20-%20DISSERTA%c3%87%c3%83O%20PPGH%20CH%202014.pdf",
+    "veiculo": "Jean Paul Gouveia Meira, Cultura política indígena e lideranças Tupi nas capitanias do Norte, dissertação, UFCG, pp. 77–78",
+    "tipo": "artigo",
+    "data": "2014"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A fonte diz apenas que foi no século XVII, durante a ocupação holandesa; o intervalo cobre o século."
  },
  {
   "id": "repressao-tupinamba-maranhao-1617",
@@ -1307,6 +1393,48 @@
    }
   ],
   "fora_do_placar": "os números deste card são a soma de episódios da guerra que têm card próprio e já entram no placar."
+ },
+ {
+  "id": "paiaia-jacobina-orobo-1650",
+  "titulo": "Governo transfere os Paiaiá de Jacobina para servirem de barreira na serra do Orobó",
+  "data_inicio": "1650",
+  "data_fim": "1679",
+  "precisao_data": "decada",
+  "local": {
+   "municipio": null,
+   "uf": "BA",
+   "regiao": "Serra da Jacobina e serra do Orobó",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Paiaiá"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Os Paiaiá que viviam aldeados na serra da Jacobina foram transferidos para a serra do Orobó \"para servirem de muralha contra os ataques ao Recôncavo\", nas palavras do historiador Ricardo Pinto de Medeiros. Também foram usados nos combates da colônia contra os Maracá.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE), p. 333",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A fonte situa a transferência entre as expedições das décadas de 1650, 1660 e 1670, sem dar o ano."
  },
  {
   "id": "jari-bitencourt-moniz-1654",
@@ -2062,6 +2190,47 @@
   "nota_data": "Bettendorff não dá o ano. Conta o episódio logo depois da guerra do rio Urubu (1664-1665), no governo de Rui Vaz de Siqueira."
  },
  {
+  "id": "paiacu-jandui-panaty-1666",
+  "titulo": "Capitão-mor do Ceará ataca os Janduí e os Paiacu e mata o chefe Panaty e o filho dele",
+  "data_inicio": "1666",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "CE",
+   "regiao": "Ribeira do Ceará; Precabura",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Paiacu",
+   "Janduí"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "O chefe Panaty e um filho. Não há número de outras vítimas nem do segundo ataque."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O capitão-mor João Tavares de Almeida, com 40 soldados e oficiais e 170 flecheiros indígenas, atacou os Janduí e os Paiacu, \"matando-lhes o chefe Panaty e um filho\". No mesmo ano, João de Melo Gusmão saiu com 30 soldados para \"dar guerra e desbaratar os Paiacu\" que estavam em Precabura. Segundo cronistas do Instituto do Ceará, eles impediam a passagem dos colonos do Ceará para Pernambuco.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufrn.br/espacialidades/article/download/38831/21006/147787",
+    "veiculo": "Almir Leal de Oliveira e Reinaldo Forte Carvalho, \"Deslocamentos e conflitos\", Revista Espacialidades (UFRN) 21(1), pp. 53 e 58–59",
+    "tipo": "artigo",
+    "data": "2025"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "chefe"
+ },
+ {
   "id": "poquiz-tocantins-1668",
   "titulo": "Tropa portuguesa tortura e mata indígenas Poquiz na região do Tocantins",
   "data_inicio": "1668",
@@ -2160,6 +2329,55 @@
     "max": 500,
     "unidade": "deslocados",
     "observacao": "DESLOCAMENTO FORÇADO de Aruaqui e Coatinga, pelo critério do projeto (ver METODOLOGIA). \"Mais de quatrocentos para quinhentas almas\", que o cronista jesuíta chama de livres e diz terem ido por vontade própria."
+   }
+  ]
+ },
+ {
+  "id": "paiacu-guerra-ceara-1671",
+  "titulo": "Governo do Ceará declara guerra aos Paiacu, massacra e escraviza",
+  "data_inicio": "1671",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "CE",
+   "regiao": "Ribeira do Ceará",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Paiacu"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número: os historiadores falam em \"grande massacre\". Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Em novembro de 1671, o capitão-mor Jorge Correia da Silva obteve a autorização de guerra contra os Paiacu e mandou soldados com uma peça de artilharia para \"combate e destruir os Paiacu\". Em dezembro, autorizou a compra de prisioneiros para serem escravizados. As fontes coloniais dizem que chefes de aldeias aliadas pediram a guerra; quem a decidiu foi uma junta convocada pelo capitão-mor. Um acordo de paz foi feito em 1672.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufrn.br/espacialidades/article/download/38831/21006/147787",
+    "veiculo": "Almir Leal de Oliveira e Reinaldo Forte Carvalho, \"Deslocamentos e conflitos\", Revista Espacialidades (UFRN) 21(1), pp. 53 e 59",
+    "tipo": "artigo",
+    "data": "2025"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO: a fonte registra prisioneiros escravizados, sem número."
    }
   ]
  },
@@ -2478,6 +2696,62 @@
     "observacao": "ESCRAVIZAÇÃO, com divergência. Bettendorff diz que os sobreviventes foram presos \"por escravos para se venderem em Maranhão\". Berredo diz que não houve cativos, porque a lei os proibia. Sem número."
    }
   ]
+ },
+ {
+  "id": "recrutamento-forcado-amazonia-1680-1750",
+  "titulo": "Colonizadores tiram de 100 mil a 264 mil indígenas das suas terras na Amazônia",
+  "data_inicio": "1680",
+  "data_fim": "1750",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": null,
+   "regiao": "Estado do Maranhão e Grão-Pará",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Vários povos"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 41162,
+   "max": 205810,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO. ESTIMATIVA de Dias, Bombardi e Costa (2020). Mínimo: 22.100 em resgates oficiais, 13.252 em resgates privados e 5.810 em guerras (soma do projeto). Máximo: inclui 164.648 escravizados fora da lei. Parte dos números vem de autorizações, não de capturas comprovadas."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "agregado",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Entre 1680 e 1750, a colonização portuguesa tirou do interior da Amazônia de 100.120 a 264.768 indígenas, por guerras, compra de prisioneiros, captura fora da lei e mudança para aldeamentos. Em 1738–1739, o frei Manoel de Marvão denunciou que \"todos os anos se amarram injustamente nos sertões milhares e milhares\" de pessoas para vender em Belém e que os brancos matavam muitos nessas capturas.",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/rh/a/KKY5mJbx9VZ9Ynq7Wm6VYwN/?format=html&lang=pt",
+    "veiculo": "Dias, Bombardi e Costa, Revista de História (USP) 179, 2020 (SciELO)",
+    "tipo": "artigo",
+    "data": "2020"
+   },
+   {
+    "url": "https://repositorio.ufmg.br/bitstream/1843/ECAP-6ZGG7V/1/completo_tese_2_.pdf",
+    "veiculo": "Yurgel Pantoja Caldas, A construção épica da Amazônia no poema Muhuraida, tese, UFMG, p. 203",
+    "tipo": "artigo",
+    "data": "2007"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 58958,
+    "max": 58958,
+    "unidade": "deslocados",
+    "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). ESTIMATIVA: 48.538 pessoas em mudanças oficiais e 10.420 em mudanças privadas autorizadas."
+   }
+  ],
+  "fora_do_placar": "é uma estimativa geral do período e inclui guerras, resgates e aldeamentos que têm card próprio e já entram no placar."
  },
  {
   "id": "anaio-matias-cardoso-1684",
@@ -3066,6 +3340,53 @@
   "nota_data": "Dezembro de 1696 é a data da carta do governador-geral que relata o ataque."
  },
  {
+  "id": "jaguaribara-anace-parnamirim-1697",
+  "titulo": "Padre aldeia Jaguaribara e Anacé em Parnamirim, perto de Fortaleza",
+  "data_inicio": "1697",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "CE",
+   "regiao": "Parnamirim, a sete léguas de Fortaleza",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Jaguaribara",
+   "Anacé"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Os Jaguaribara e os Anacé foram aldeados em Parnamirim, a sete léguas de Fortaleza, pelo padre João Leite de Aguiar. Em carta de 1696, o padre contou que tinha acompanhado o Terço dos Paulistas na conquista das ribeiras do Açu e do Jaguaribe e que o bispo o mandou ao Ceará \"à redução\" dos Jaguaribara, que viviam nas serras.",
+  "fontes": [
+   {
+    "url": "https://journals.ufrpe.br/index.php/cadernosdecienciassociais/article/download/7199/482485418/482520125",
+    "veiculo": "Max Maranhão Piorsky Aires, \"A presença indígena dos Anacés no território cearense\", Cadernos de Ciências Sociais (UFRPE) 23, p. 108",
+    "tipo": "artigo",
+    "data": "2024"
+   },
+   {
+    "url": "https://periodicos.ufrn.br/espacialidades/article/download/38831/21006/147787",
+    "veiculo": "Almir Leal de Oliveira e Reinaldo Forte Carvalho, \"Deslocamentos e conflitos\", Revista Espacialidades (UFRN) 21(1), pp. 53–54",
+    "tipo": "artigo",
+    "data": "2025"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "paiacu-massacre-jaguaribe-1699",
   "titulo": "Terço dos paulistas mata mais de 400 Paiacu no massacre do Jaguaribe",
   "data_inicio": "1699-08-04",
@@ -3200,6 +3521,152 @@
   "status": "aprovado",
   "origem": "manual",
   "lideranca": null
+ },
+ {
+  "id": "paiacu-deslocamentos-1700",
+  "titulo": "Colonizadores deslocam os Paiacu entre o Ceará, o Rio Grande e a Paraíba e vendem as terras deles",
+  "data_inicio": "1700",
+  "data_fim": "1788",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "CE",
+   "regiao": "Ribeiras do Jaguaribe, Apodi, Choró e rio do Peixe",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Paiacu"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "Os historiadores Oliveira e Carvalho (2025) classificam as transferências como deslocamentos forçados pelos colonizadores e dizem que houve também movimentos voluntários. Sem número total; em 1758, o grupo do Choró \"contava agora apenas 200 indígenas\"."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Depois do massacre de 1699, os Paiacu foram levados para as ribeiras do Açu e do Apodi (1700) e para a do Choró (1703). Em 1762, houve \"outro deslocamento forçado pelos colonizadores\", para as margens do rio do Peixe, na divisa com a Paraíba. Voltaram a se reunir em Monte-mor, no Ceará, em 1766, mas as terras de lá foram vendidas a um coronel em 1768. Em 1788, foram transferidos de novo, para Monte-mor o Novo, perto da serra de Baturité. Até 1908 os Paiacu reivindicavam as terras de Monte-mor.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufrn.br/espacialidades/article/download/38831/21006/147787",
+    "veiculo": "Almir Leal de Oliveira e Reinaldo Forte Carvalho, \"Deslocamentos e conflitos\", Revista Espacialidades (UFRN) 21(1), pp. 48–49 e 54–55",
+    "tipo": "artigo",
+    "data": "2025"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "paiacu-apodi-navarro-1700",
+  "titulo": "Morais Navarro arma ataque que mata cerca de 73 Paiacu na missão do Apodi",
+  "data_inicio": "1700-03",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": "Apodi",
+   "uf": "RN",
+   "regiao": "Missão de São João Batista do Apodi",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Paiacu"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 73,
+   "max": 73,
+   "unidade": "pessoas",
+   "observacao": "\"Cerca de 73\" mortos, segundo Patrícia Dias (2015), com base em Fátima Martins Lopes."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Meses depois do massacre do Jaguaribe, o mestre de campo Manuel Álvares de Morais Navarro deu pólvora e bala a um grupo Janduí e o instruiu a atacar os Paiacu recém-aldeados na missão do Apodi, onde viviam cerca de 600 pessoas. Segundo a historiadora Fátima Martins Lopes, Navarro jogava povos aldeados uns contra os outros para obter motivo para escravizar todos. Em 1701, um bando do governador de Pernambuco declarou os Paiacu inocentes; as autoridades culparam os Janduí, e não Navarro.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufrn.br/server/api/core/bitstreams/41206ab3-d5ca-4873-8cfb-f03cd64ce1aa/content",
+    "veiculo": "Patrícia de Oliveira Dias, Onde fica o sertão rompem-se as águas, dissertação, UFRN, pp. 120–122",
+    "tipo": "artigo",
+    "data": "2015"
+   },
+   {
+    "url": "https://repositorio.ufrn.br/server/api/core/bitstreams/af1dcb7b-1e9c-4ed6-b459-757dc48c1723/content",
+    "veiculo": "Tyego Franklim da Silva, A ribeira da discórdia, dissertação, UFRN, p. 87",
+    "tipo": "artigo",
+    "data": "2015"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 80,
+    "max": 80,
+    "unidade": "presos",
+    "observacao": "\"Aproximadamente 80\" pessoas aprisionadas."
+   }
+  ]
+ },
+ {
+  "id": "mura-comerciante-escravizacao",
+  "titulo": "Comerciante português engana um grupo Mura, mata alguns e vende os outros como escravizados",
+  "data_inicio": "1701",
+  "data_fim": "1785",
+  "precisao_data": "seculo",
+  "local": {
+   "municipio": null,
+   "uf": "AM",
+   "regiao": "Rio Madeira e arredores de Belém",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Mura"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Um militar português escreveu em 1785 que o comerciante \"matou outros mais\"; 2 é o mínimo lógico. O padre João Daniel fala só da venda."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Os Mura tinham combinado com um missionário que se mudariam para a missão no ano seguinte. Um português soube do acordo, foi até eles com uma grande canoa e fingiu ter sido mandado pelo padre. Levou os que couberam para perto da cidade e os vendeu \"fingindo serem seus escravos\", conta o padre João Daniel. Para o padre, essa traição deu origem à guerra dos Mura contra os colonos.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufmg.br/bitstream/1843/ECAP-6ZGG7V/1/completo_tese_2_.pdf",
+    "veiculo": "Yurgel Pantoja Caldas, A construção épica da Amazônia no poema Muhuraida, tese, UFMG, pp. 119–121",
+    "tipo": "artigo",
+    "data": "2007"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO por fraude. Sem número; 2 é o mínimo lógico."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "Nenhuma das duas fontes dá a data. O intervalo vai do começo do século XVIII ao ano do poema Muhuraida (1785), que cita o episódio."
  },
  {
   "id": "paiacu-jaguaribe-moradores-1704",
@@ -3472,6 +3939,55 @@
   "lideranca": null,
   "data_estimada": true,
   "nota_data": "A carta do capitão-mor foi discutida em 3 de abril de 1713; a guerra é anterior, depois do fim de 1712."
+ },
+ {
+  "id": "paiacu-barros-braga-1713",
+  "titulo": "Tropa de João de Barros Braga mata Paiacu no rio Choró e executa 95 prisioneiros",
+  "data_inicio": "1713",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "CE",
+   "regiao": "Margens do rio Choró",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Paiacu"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 95,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "95 prisioneiros executados. O número não inclui os mortos no combate: \"matou grande número deles\"."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Depois do ataque à vila de Aquiraz, que as fontes coloniais atribuem aos Paiacu, Anacé, Jaguaribara e outros povos explorados nos aldeamentos, o capitão-mor isentou de imposto as pessoas capturadas em guerra. João de Barros Braga, dono de terras vizinhas à missão dos Paiacu, atacou-os no rio Choró e prendeu mais de 400, dos quais 95 foram mortos \"a ferro frio\". Os sobreviventes foram repartidos entre os colonos como escravizados e usados nas tropas do próprio Barros Braga. Entre os motivos da revolta, os historiadores citam o trabalho imposto, castigos físicos e o sequestro de mulheres e crianças.",
+  "fontes": [
+   {
+    "url": "https://periodicos.ufrn.br/espacialidades/article/download/38831/21006/147787",
+    "veiculo": "Almir Leal de Oliveira e Reinaldo Forte Carvalho, \"Deslocamentos e conflitos\", Revista Espacialidades (UFRN) 21(1), pp. 55–57",
+    "tipo": "artigo",
+    "data": "2025"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 305,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO. CÁLCULO do projeto: mais de 400 presos menos os 95 executados. A fonte diz que os aprisionados foram repartidos entre colonos e tropas."
+   }
+  ]
  },
  {
   "id": "jaguaribara-guerra-ceara-1714",
@@ -3826,6 +4342,97 @@
   "data_estimada": true
  },
  {
+  "id": "arua-arari-araguari-1725",
+  "titulo": "Portugueses transferem Aruã e Arari do Marajó para o rio Araguari",
+  "data_inicio": "1720",
+  "data_fim": "1728",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AP",
+   "regiao": "Da Ilha de Joanes (Marajó) ao rio Araguari",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Aruã",
+   "Arari"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Os Aruã e os Arari foram transferidos pelos portugueses da Ilha de Joanes (Marajó) para o rio Araguari, no Cabo Norte, \"ação justificada por uma epidemia de bexigas\". A região era disputada com os franceses de Caiena. Desde 1705 o rei mandava investigar abusos contra os Aruã aldeados, retirados do aldeamento contra o que tinha sido combinado.",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/rbh/a/TX9bv6y6KJkC9nqKf3FgBBf/?format=pdf&lang=pt",
+    "veiculo": "Rafael Ale Rocha, \"Colonos, índios e negros na fronteira do Cabo Norte (1700-1750)\", Revista Brasileira de História 39(82), p. 147",
+    "tipo": "artigo",
+    "data": "2019"
+   },
+   {
+    "url": "https://www.redalyc.org/pdf/3844/384434839011.pdf",
+    "veiculo": "Rafael Chambouleyron e Fernanda Aires Bombardi, \"Descimentos privados de índios na Amazônia colonial\", Varia Historia 27(46), p. 620",
+    "tipo": "artigo",
+    "data": "2011"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A transferência é citada em ordens de 1727 e 1728, sem data própria; a epidemia de varíola da época foi a de 1724–1726."
+ },
+ {
+  "id": "guajajara-pindare-aldeamento-1729",
+  "titulo": "Jesuítas aldeiam os Guajajara no Pindaré para servirem só aos padres",
+  "data_inicio": "1720",
+  "data_fim": "1729",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "Aldeamento de São Francisco Xavier do Pindaré",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Guajajara"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Em 1730, o rei confirmou que os Guajajara do aldeamento de São Francisco Xavier do Pindaré tinham sido levados para lá \"com a finalidade de servirem apenas aos padres\" da Companhia de Jesus. Segundo o rei, a condição foi imposta pelos próprios indígenas; para os historiadores Chambouleyron e Bombardi, foi uma estratégia deles diante da exploração.",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/pdf/3844/384434839011.pdf",
+    "veiculo": "Rafael Chambouleyron e Fernanda Aires Bombardi, \"Descimentos privados de índios na Amazônia colonial\", Varia Historia 27(46), p. 619",
+    "tipo": "artigo",
+    "data": "2011"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A fonte só mostra que o aldeamento já existia em outubro de 1729; o ano da mudança não é informado."
+ },
+ {
   "id": "jenipapoacu-igreja-jaguaribe-1721",
   "titulo": "Tropa escraviza os Jenipapoaçu refugiados numa igreja no Jaguaribe",
   "data_inicio": "1721",
@@ -3866,6 +4473,52 @@
   "lideranca": null,
   "data_estimada": true,
   "nota_data": "A carta do rei, de 1722, situa a guerra \"no ano anterior\"."
+ },
+ {
+  "id": "tremembe-aldeamento-1723",
+  "titulo": "Escravização leva os Tremembé a aceitar o aldeamento com os jesuítas",
+  "data_inicio": "1722",
+  "data_fim": "1723",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PI",
+   "regiao": "Litoral entre o Maranhão e o Piauí",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Tremembé"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Os Tremembé forneciam peixe e tartaruga a São Luís e adiaram por décadas a mudança para um aldeamento. Em 1723, o rei escreveu que eles pediam para ser aldeados longe das escravizações injustas feitas pelos portugueses, \"o que eles conhecem muito bem\". O governador Maia da Gama contou o caso como um pedido espontâneo, com o padre João Tavares. Nos anos seguintes, várias cartas do rei mandaram expulsar invasores das terras do aldeamento.",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/pdf/3844/384434839011.pdf",
+    "veiculo": "Rafael Chambouleyron e Fernanda Aires Bombardi, \"Descimentos privados de índios na Amazônia colonial\", Varia Historia 27(46), p. 619",
+    "tipo": "artigo",
+    "data": "2011"
+   },
+   {
+    "url": "https://www.redalyc.org/pdf/2850/285027996007.pdf",
+    "veiculo": "Chambouleyron e Melo, \"Governadores e índios, guerras e terras entre o Maranhão e o Piauí\", Revista de História (USP) 168, p. 186",
+    "tipo": "artigo",
+    "data": "2013"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "guerra-manaus-ajuricaba",
@@ -3926,6 +4579,58 @@
     "unidade": "escravizados"
    }
   ]
+ },
+ {
+  "id": "variola-para-maranhao-1724",
+  "titulo": "Varíola mata pelo menos 3 mil indígenas no Pará e no Maranhão",
+  "data_inicio": "1724",
+  "data_fim": "1726",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": null,
+   "regiao": "Belém, São Luís e aldeias do Pará",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Vários povos (aldeados e escravizados)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 3000,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "ESTIMATIVA de época, adotada pelos historiadores Dias, Bombardi e Costa (2025): \"pelo menos 3.000 indígenas\". O governador falou em cerca de duas mil mortes em Belém e arredores e mil em São Luís, contando também africanos e colonos. Não há indício de contágio intencional nas fontes."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "A doença se espalhou a partir das canoas que levavam o bispo ao Pará, com remeiros indígenas doentes. Os que ficaram na aldeia de Maracanã passaram o contágio a \"oitenta e tantas pessoas\", que morreram. Dez ou doze aldeias vizinhas ficaram despovoadas. Em Belém, indígenas livres eram postos a trabalhar na construção da Sé \"em meio ao contágio\".",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/vh/a/tsR3T6RH45LWb4QQtPtzLMh/?lang=pt",
+    "veiculo": "Dias, Bombardi e Costa, \"Dinâmicas populacionais indígenas na Amazônia colonial\", Varia Historia 41",
+    "tipo": "artigo",
+    "data": "2025"
+   },
+   {
+    "url": "https://repositorio.ufpa.br/bitstream/2011/6901/1/Artigo_FormidavelContagioEpidemias.pdf",
+    "veiculo": "Chambouleyron, Barbosa, Bombardi e Sousa, \"'Formidável contágio'\", História, Ciências, Saúde – Manguinhos 18(4), p. 991",
+    "tipo": "artigo",
+    "data": "2011"
+   },
+   {
+    "url": "https://pphist.propesp.ufpa.br/ARQUIVOS/dissertacoes/Disserta%C3%A7%C3%A3o%20Claudia%20Corre%C3%A7%C3%B5es%20-%20corrigido%2018-01-2016%201.pdf",
+    "veiculo": "Claudia Rocha de Sousa, A \"enfermidade era dilatada e os enfermos infinitos\", dissertação, UFPA, pp. 33 e 70",
+    "tipo": "artigo",
+    "data": "2017"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
  },
  {
   "id": "cuiaba-ataque-1727",
@@ -4009,6 +4714,46 @@
     "veiculo": "Dias, Bombardi e Costa, Revista de História (USP) 179, 2020 (SciELO)",
     "tipo": "artigo",
     "data": "2020"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "gamela-sete-aldeias-1740",
+  "titulo": "Bandeira de Francisco Duarte de Souza invade sete aldeias Gamela",
+  "data_inicio": "1740",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "Região dos rios Mearim e Grajaú",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Gamela"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 7,
+   "max": 7,
+   "unidade": "aldeias",
+   "observacao": "Aldeias invadidas de surpresa e dominadas. Sem número de mortos ou presos."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Uma bandeira de 150 homens armados, organizada por ordem do governador de São Paulo para procurar ouro, saiu do Tocantins e chegou aos rios Mearim e Grajaú. Akroá, Timbira e Gamela resistiram juntos. Um grupo comandado pelo ajudante João Pereira Brandão invadiu aldeias Gamela de surpresa e dominou sete delas.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 61–62",
+    "tipo": "artigo",
+    "data": "2005"
    }
   ],
   "imagem": null,
@@ -4135,6 +4880,58 @@
     "veiculo": "Robert Mori, Revista de História (USP) 182, 2023 (Redalyc)",
     "tipo": "artigo",
     "data": "2023"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "variola-para-1743",
+  "titulo": "Varíola se espalha com indígenas capturados no rio Negro e mata nas aldeias do Pará",
+  "data_inicio": "1743",
+  "data_fim": "1746",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PA",
+   "regiao": "Capitania do Pará",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Vários povos (aldeados e escravizados)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número: \"grande mortandade\". Os historiadores supõem um surto menor que os anteriores. Não há indício de contágio intencional nas fontes."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Segundo o governador Francisco Gurjão, a epidemia começou com indígenas tirados dos sertões do rio Negro, onde atuavam as tropas que escravizavam. Durou cerca de três anos e fez um número elevado de vítimas nas aldeias, de onde muita gente fugiu.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpa.br/bitstream/2011/6901/1/Artigo_FormidavelContagioEpidemias.pdf",
+    "veiculo": "Chambouleyron, Barbosa, Bombardi e Sousa, \"'Formidável contágio'\", História, Ciências, Saúde – Manguinhos 18(4), pp. 991–992",
+    "tipo": "artigo",
+    "data": "2011"
+   },
+   {
+    "url": "https://pphist.propesp.ufpa.br/ARQUIVOS/dissertacoes/Disserta%C3%A7%C3%A3o%20Claudia%20Corre%C3%A7%C3%B5es%20-%20corrigido%2018-01-2016%201.pdf",
+    "veiculo": "Claudia Rocha de Sousa, A \"enfermidade era dilatada e os enfermos infinitos\", dissertação, UFPA, p. 70",
+    "tipo": "artigo",
+    "data": "2017"
+   },
+   {
+    "url": "https://www.scielo.br/j/vh/a/tsR3T6RH45LWb4QQtPtzLMh/?lang=pt",
+    "veiculo": "Dias, Bombardi e Costa, \"Dinâmicas populacionais indígenas na Amazônia colonial\", Varia Historia 41",
+    "tipo": "artigo",
+    "data": "2025"
    }
   ],
   "imagem": null,
@@ -4334,6 +5131,55 @@
   ]
  },
  {
+  "id": "akroa-tropas-sao-paulo-1747",
+  "titulo": "Tropas da capitania de São Paulo matam e escravizam Akroá no sertão do Piauí",
+  "data_inicio": "1747",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PI",
+   "regiao": "Sertão do sul do Piauí",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "A fonte diz \"muitos\"; 2 é o mínimo lógico. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Tropas enviadas pela administração da capitania de São Paulo entraram no sertão do Piauí para capturar e escravizar os Akroá. Muitos foram mortos e outros tantos feitos cativos. Dois anos antes, o governador D. Luís de Mascarenhas tinha se recusado a apoiar o acordo de paz com esse povo e avisado que formaria uma bandeira \"para lhe fazer guerra\".",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, p. 57",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO: \"outros tantos feitos cativos\"; 2 é o mínimo lógico."
+   }
+  ]
+ },
+ {
   "id": "guegue-abreu-bacelar-1747",
   "titulo": "Ataque contra os Gueguê no Parnaguá: mortos e prisioneiros vendidos em praça",
   "data_inicio": "1747",
@@ -4434,6 +5280,58 @@
   ]
  },
  {
+  "id": "sarampo-amazonia-1748",
+  "titulo": "Sarampo mata mais de 10 mil indígenas nos aldeamentos da Amazônia",
+  "data_inicio": "1748",
+  "data_fim": "1750",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": null,
+   "regiao": "Pará, rio Negro e rio Solimões",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Vários povos (aldeados e escravizados)"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": 10435,
+   "max": 40000,
+   "unidade": "pessoas",
+   "observacao": "ESTIMATIVA. Mínimo: 10.435 mortes registradas em aldeamentos e conventos (Dias, Bombardi e Costa, 2025). A Câmara de Belém somou 18.377, com 7.600 do serviço dos moradores. Máximo: os \"quarenta mil\" estimados pelo governador Gurjão para toda a capitania; os números maiores podem incluir pessoas não indígenas. Não há indício de contágio intencional nas fontes."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "A doença chegou com moradores que voltavam da coleta de produtos da floresta e se espalhou pelos aldeamentos do Amazonas até Belém. Um frei carmelita contou 1.153 mortos nas aldeias do rio Negro e 1.091 nas do Solimões. Depois de cada epidemia, os colonos buscavam mais indígenas no interior para repor os trabalhadores mortos.",
+  "fontes": [
+   {
+    "url": "https://www.scielo.br/j/vh/a/tsR3T6RH45LWb4QQtPtzLMh/?lang=pt",
+    "veiculo": "Dias, Bombardi e Costa, \"Dinâmicas populacionais indígenas na Amazônia colonial\", Varia Historia 41",
+    "tipo": "artigo",
+    "data": "2025"
+   },
+   {
+    "url": "https://pphist.propesp.ufpa.br/ARQUIVOS/dissertacoes/Disserta%C3%A7%C3%A3o%20Claudia%20Corre%C3%A7%C3%B5es%20-%20corrigido%2018-01-2016%201.pdf",
+    "veiculo": "Claudia Rocha de Sousa, A \"enfermidade era dilatada e os enfermos infinitos\", dissertação, UFPA, pp. 70–74",
+    "tipo": "artigo",
+    "data": "2017"
+   },
+   {
+    "url": "https://repositorio.ufpa.br/bitstream/2011/6901/1/Artigo_FormidavelContagioEpidemias.pdf",
+    "veiculo": "Chambouleyron, Barbosa, Bombardi e Sousa, \"'Formidável contágio'\", História, Ciências, Saúde – Manguinhos 18(4), p. 992",
+    "tipo": "artigo",
+    "data": "2011"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
   "id": "pires-de-campos-bananal-1750",
   "titulo": "Bandeira de Antônio Pires de Campos ataca aldeias da Ilha do Bananal",
   "data_inicio": "1750",
@@ -4490,6 +5388,290 @@
   ],
   "nota_data": "O ISA não data os ataques lembrados pelos Javaé; em 1775 os indígenas ainda temiam a bandeira de Pires de Campos de \"mais de 20 anos\" antes. A data vem de Mori (2023).",
   "data_estimada": true
+ },
+ {
+  "id": "akroa-wenceslau-gomes-1751",
+  "titulo": "Bandeiras de Wenceslau Gomes da Silva matam e prendem Akroá no norte de Goiás",
+  "data_inicio": "1751",
+  "data_fim": "1754",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "TO",
+   "regiao": "Sertão de Natividade e aldeamento da Formiga",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 10,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "ESTIMATIVA do projeto: a lista dos missionários registra \"mortandade\" em cinco ataques, sem número; 10 é o mínimo lógico (dois por ataque)."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Contratado pelos moradores das minas de Goiás, Wenceslau Gomes da Silva atacou aldeias Akroá em 23 de agosto e 13 de setembro de 1751, 25 de maio de 1752, 20 de março e 26 de outubro de 1754. Num dos choques, de mais de seis horas, muitos foram mortos e 43 presos. Os sobreviventes foram levados para o aldeamento da Formiga, perto de Natividade. Os moradores alegavam fazer guerra defensiva; em 1753, o próprio rei mandou evitar que o sertanista fizesse \"hostilidades injustas\" e cativeiros.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 91, 103–104 e 109",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 330,
+    "max": 331,
+    "unidade": "presos",
+    "observacao": "Soma dos cinco ataques na lista dos missionários: 46, 92, 152, 27 e 13. A autora dá 45 e 93 para os dois primeiros no texto. Os 43 presos do choque de seis horas podem ser do mesmo ataque e não foram somados."
+   },
+   {
+    "tipo": "territorio",
+    "min": 398,
+    "max": 398,
+    "unidade": "deslocados",
+    "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). Total de Akroá levados ao aldeamento entre 1751 e 1754; inclui os presos."
+   }
+  ]
+ },
+ {
+  "id": "joao-ferreira-cosme-prisao-1752",
+  "titulo": "Administradores de Natividade mantêm o principal Akroá João Ferreira Cosme preso num tronco por mais de dois anos",
+  "data_inicio": "1751",
+  "data_fim": "1755",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Natividade",
+   "uf": "TO",
+   "regiao": "Arraial de Natividade",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 1,
+   "max": 1,
+   "unidade": "presos",
+   "observacao": "Preso por mais de dois anos e meio."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Escolhido pelos Akroá como seu principal no aldeamento da Formiga, João Ferreira Cosme foi acusado de preparar um levante. Levado ao arraial de Natividade, ficou preso por mais de dois anos e meio num tronco, com grilhões e correntes ao pescoço. Continuou dizendo que voltaria a se levantar.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, p. 104",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "principal dos Akroá",
+  "data_estimada": true,
+  "nota_data": "A fonte não dá a data da prisão. O intervalo vai da criação do aldeamento (1751) ao ano dos últimos documentos sobre ele (1755)."
+ },
+ {
+  "id": "akroa-rego-castelo-branco-1752",
+  "titulo": "Tropa de João do Rego Castelo Branco mata Akroá e reparte 81 pessoas entre os soldados",
+  "data_inicio": "1752",
+  "data_fim": "1752-08-17",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PI",
+   "regiao": "Sertão entre o Piauí e o Maranhão",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "A fonte diz \"vários\"; 2 é o mínimo lógico."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Na campanha contra os Akroá, vários foram mortos e 81 levados às povoações, \"entre grandes, pequenos e crianças de peito\". O escrivão da tropa registrou a partilha em 17 de agosto de 1752: sete pessoas para a Fazenda Real, outras para o escrivão, o cabo, o padre capelão e os soldados. No fim, ninguém quis ficar com uma mulher idosa nem com uma criança baleada nas duas pernas.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 62–63",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 81,
+    "max": 81,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO: 81 pessoas avaliadas e repartidas."
+   }
+  ]
+ },
+ {
+  "id": "gamela-aldeamento-1752",
+  "titulo": "Guerra aos povos vizinhos força os Gamela a se aldear com um missionário",
+  "data_inicio": "1752",
+  "data_fim": "1754",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "Rio Mearim",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Gamela"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O governo do Maranhão esperava que os Gamela aceitassem o aldeamento por medo, ao ver a guerra feita aos Akroá e aos Timbira. Em 1753, o cabo Jacinto de Sampaio informou que tinha expulsado esses povos das suas terras, o que \"obrigou os Gamela a se sujeitarem a fazer aldeia\" com o padre Antônio Machado, em terras tiradas dos Akroá. Trezentos Gamela foram destinados à tropa. Em 1754, o padre contou que eles tinham fugido e pediu um forte.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 60–61",
+    "tipo": "artigo",
+    "data": "2005"
+   },
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE), pp. 355–356",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null
+ },
+ {
+  "id": "timbira-mearim-sampaio-1752",
+  "titulo": "Tropa de Jacinto de Sampaio invade aldeia Timbira no Mearim e escraviza os moradores",
+  "data_inicio": "1752-08",
+  "data_fim": null,
+  "precisao_data": "mes",
+  "local": {
+   "municipio": null,
+   "uf": "MA",
+   "regiao": "Rio Mearim",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Timbira"
+  ],
+  "tipo": "agressao_fisica",
+  "vitimas": {
+   "min": 40,
+   "max": null,
+   "unidade": "escravizados",
+   "observacao": "ESCRAVIZAÇÃO: só para si, o cabo ficou com mais de quarenta pessoas. O total de aprisionados não é informado."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "O cabo Jacinto de Sampaio entrou com sua tropa numa aldeia Timbira e aprisionou homens, mulheres e crianças. A tropa saqueou as roças, e as terras foram tomadas e doadas em sesmarias para fazendas de gado.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 59–60",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "territorio",
+    "min": 1,
+    "max": 1,
+    "unidade": "aldeias",
+    "observacao": "Aldeia saqueada; terras tomadas e doadas em sesmarias."
+   }
+  ]
+ },
+ {
+  "id": "sarampo-akroa-formiga-1754",
+  "titulo": "Sarampo mata a maioria dos Akroá confinados no aldeamento da Formiga",
+  "data_inicio": "1753",
+  "data_fim": "1755",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Dianópolis",
+   "uf": "TO",
+   "regiao": "Aldeamento da Formiga, atual Dianópolis",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá"
+  ],
+  "tipo": "indireta",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número: a historiadora diz que a maioria da população foi dizimada. Entre 1751 e 1754, 398 pessoas tinham sido levadas ao aldeamento. Não há indício de contágio intencional nas fontes."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Presos em ataques e levados para o aldeamento da Formiga, os Akroá foram atingidos por um surto de sarampo que matou a maioria. O padre José de Matos encontrou os sobreviventes \"feitos cadáveres vivos\" e cobertos de feridas. Cinquenta doentes fugiram, e corpos foram vistos pelos caminhos. Moradores das minas não aceitaram ceder terras para um lugar mais saudável.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 107–109",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A fonte situa o surto no curto período depois do aldeamento; os documentos citados são de setembro e outubro de 1755, e o missionário chegou a partir de 1753."
  },
  {
   "id": "sepe-tiaraju-sanga-da-bica-1756",
@@ -4693,6 +5875,179 @@
   ]
  },
  {
+  "id": "bando-guerra-goias-1762",
+  "titulo": "Governador de Goiás autoriza bandeiras para atacar e escravizar Akroá, Xakriabá, Kayapó e Xavante",
+  "data_inicio": "1762-10-05",
+  "data_fim": null,
+  "precisao_data": "dia",
+  "local": {
+   "municipio": null,
+   "uf": "GO",
+   "regiao": "Capitania de Goiás; margens do rio Tocantins",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá",
+   "Xakriabá",
+   "Kayapó",
+   "Xavante"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": null,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Com autorização do rei, o governador João Manuel de Melo publicou um bando que permitia a todos os moradores \"armarem bandeiras\" contra os quatro povos. Os vencedores ficavam com os despojos e com os prisioneiros \"por seus cativos\"; mulheres e crianças seriam distribuídas aos moradores. A lei de 1755 proibia escravizar indígenas. Segundo a historiadora Juciene Apolinário, as bandeiras não poupavam homens, mulheres nem crianças.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 132–134",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": null,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO autorizada pelo bando. Sem número."
+   }
+  ]
+ },
+ {
+  "id": "guegue-urucui-1764",
+  "titulo": "Tropa de João do Rego Castelo Branco mata 400 Gueguê e tira as crianças das mães",
+  "data_inicio": "1764-11",
+  "data_fim": "1765-07",
+  "precisao_data": "mes",
+  "local": {
+   "municipio": null,
+   "uf": "PI",
+   "regiao": "Rio Uruçuí",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Gueguê"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 400,
+   "max": 400,
+   "unidade": "pessoas",
+   "observacao": "Quatrocentos mortos, segundo Apolinário (2005) e Mott. No manuscrito citado por Mott, o governador fala em umas 400 pessoas \"entre mortos e feridos\"."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "A tropa perseguiu os Gueguê pelo rio Uruçuí e atirou em mulheres que procuravam comida: duas morreram. Depois de um acordo de paz com o principal, a campanha terminou com 400 mortos e 337 presos. O governador João Pereira Caldas repartiu as crianças entre os moradores, onde eram criadas como cativas, embora a escravização já fosse proibida. Os adultos foram levados para o aldeamento de São João do Sende, perto de Oeiras; em 1772, segundo o ouvidor, restava a metade.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 68–69",
+    "tipo": "artigo",
+    "data": "2005"
+   },
+   {
+    "url": "https://periodicos.usp.br/ra/article/download/110804/109212/199307",
+    "veiculo": "Luiz Mott, \"Os índios e a pecuária nas fazendas de gado do Piauí colonial\", Revista de Antropologia (USP), pp. 63–64",
+    "tipo": "artigo",
+    "data": null
+   },
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE), pp. 356–357",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 337,
+    "max": 337,
+    "unidade": "presos",
+    "observacao": "Inclui as crianças tiradas das mães e repartidas entre moradores, criadas como cativas e exploradas no trabalho."
+   },
+   {
+    "tipo": "territorio",
+    "min": 337,
+    "max": 337,
+    "unidade": "deslocados",
+    "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). São João do Sende começou com 337 Gueguê, as mesmas pessoas presas na campanha."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "Datas de Apolinário (2005), que cita ofício de julho de 1765. Mott cita um manuscrito catalogado como de 1774–1776, mas os números são os mesmos e João Pereira Caldas governava o Piauí em 1765."
+ },
+ {
+  "id": "trabalho-forcado-macapa-mato-grosso-1773",
+  "titulo": "Governo do Pará força indígenas a trabalhar até a morte em Macapá e nas viagens ao Mato Grosso",
+  "data_inicio": "1765",
+  "data_fim": "1773",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "AP",
+   "regiao": "Fortaleza de Macapá e rota do rio Madeira",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Vários povos (aldeados do Pará)"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 200,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "\"Mais de duzentos\" numa só expedição ao Mato Grosso. As mortes em Macapá não têm número: o governador escreveu \"infinitos\"."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Em carta de 1773, o governador João Pereira Caldas contou que mais de duzentos indígenas morreram só na expedição que levou João Pedro da Câmara ao Mato Grosso, e que \"tem morrido também infinitos\" na construção da fortaleza de Macapá, para onde se tiravam até meninos das escolas. Havia notícia de gente que trabalhava \"em ferros, e separados das mulheres\". O historiador José Alves de Souza Junior atribui as mortes à exaustão e à comida estragada dada como ração.",
+  "fontes": [
+   {
+    "url": "https://www.redalyc.org/pdf/770/77028754005.pdf",
+    "veiculo": "José Alves de Souza Junior, \"Negros da terra e/ou negros da Guiné\", Afro-Ásia 48, pp. 187–189",
+    "tipo": "artigo",
+    "data": "2013"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 169,
+    "max": null,
+    "unidade": "escravizados",
+    "observacao": "ESCRAVIZAÇÃO (trabalho forçado): 169 indígenas nas obras de Macapá em setembro de 1765. Em 1774, 1.302 estavam nos serviços públicos da capitania."
+   }
+  ],
+  "data_estimada": true,
+  "nota_data": "A fonte não data a expedição; o intervalo vai do mapa de trabalhadores de Macapá (3 de setembro de 1765) às cartas do governador (abril e junho de 1773)."
+ },
+ {
   "id": "kayapo-do-sul-bandeira-santa-luzia-1767",
   "titulo": "Bandeira de mineradores de Santa Luzia ataca aldeia Kayapó do Sul e escraviza jovens",
   "data_inicio": "1767",
@@ -4784,6 +6139,222 @@
   "lideranca": null,
   "data_estimada": true,
   "nota_data": "O período vai da bandeira de 1770, a primeira que Medeiros cita depois das de Jerônimo da Paz (1760), à carta de 1802."
+ },
+ {
+  "id": "akroa-rio-do-sono-1771",
+  "titulo": "Tropa ataca os Akroá durante uma festa no rio do Sono",
+  "data_inicio": "1771",
+  "data_fim": "1772",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "TO",
+   "regiao": "Rio do Sono",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá",
+   "Timbira"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": 837,
+   "unidade": "pessoas",
+   "observacao": "ESTIMATIVA. Mott, citado por Apolinário (2005), diz que \"de 1237 prisioneiros\" foram poupados apenas 400, o que daria 837 mortos (cálculo do projeto). O ofício do governador, de novembro de 1771, só informa presos; 2 é o mínimo lógico."
+  },
+  "natureza_contagem": "estimada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Por ordem do governo do Piauí, João do Rego Castelo Branco comandou 150 homens contra os Akroá. Ao romper do dia, a tropa atacou as aldeias do rio do Sono enquanto homens e mulheres dançavam e cantavam. O principal Bruenk negociou a rendição para salvar o seu grupo. O governador informou a captura de 124 Timbira e 74 Akroá e, depois, de perto de cem Akroá.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 70–72",
+    "tipo": "artigo",
+    "data": "2005"
+   },
+   {
+    "url": "https://periodicos.ufpe.br/revistas/revistaclio/article/download/24166/19608/48149",
+    "veiculo": "Ricardo Pinto de Medeiros, \"Povos indígenas nas guerras e conquista do sertão nordestino no período colonial\", Clio – Revista de Pesquisa Histórica (UFPE), pp. 357–358",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 198,
+    "max": 400,
+    "unidade": "presos",
+    "observacao": "Mínimo: 124 Timbira e 74 Akroá do ofício de novembro de 1771. Máximo: os 400 prisioneiros poupados, segundo Mott."
+   }
+  ]
+ },
+ {
+  "id": "akroa-sao-goncalo-1772",
+  "titulo": "Governo do Piauí tira 876 Akroá das suas terras e reparte as crianças entre moradores",
+  "data_inicio": "1772",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PI",
+   "regiao": "Do rio do Sono a São Gonçalo do Amarante",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 876,
+   "max": 876,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). Número do ofício do governador de julho de 1772. O ouvidor Durão contou 424 recém-chegados no mesmo ano (citado por Mott)."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Depois do ataque do ano anterior, o principal Bruenk cumpriu o acordo e conduziu seu povo até o Piauí. Muitos morreram de doenças no caminho, e outros foram assassinados quando caçavam gado das fazendas para comer. As crianças foram separadas dos pais e entregues aos moradores; os adultos foram postos no aldeamento de São Gonçalo do Amarante.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, p. 72",
+    "tipo": "artigo",
+    "data": "2005"
+   },
+   {
+    "url": "https://periodicos.usp.br/ra/article/download/110804/109212/199307",
+    "veiculo": "Luiz Mott, \"Os índios e a pecuária nas fazendas de gado do Piauí colonial\", Revista de Antropologia (USP), p. 64",
+    "tipo": "artigo",
+    "data": null
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "outras_violencias": [
+   {
+    "tipo": "morte",
+    "min": 2,
+    "max": null,
+    "unidade": "pessoas",
+    "observacao": "Assassinados no caminho; a fonte não dá número e 2 é o mínimo lógico."
+   },
+   {
+    "tipo": "indireta",
+    "min": 2,
+    "max": null,
+    "unidade": "pessoas",
+    "observacao": "\"Muitos morreram a caminho\", de doenças; 2 é o mínimo lógico."
+   },
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "atingidos",
+    "observacao": "Crianças separadas dos pais e distribuídas; sem número, 2 é o mínimo lógico."
+   }
+  ]
+ },
+ {
+  "id": "akroa-sao-goncalo-massacre-1773",
+  "titulo": "Forças do Piauí massacram Akroá que fugiam da violência no aldeamento de São Gonçalo",
+  "data_inicio": "1773",
+  "data_fim": null,
+  "precisao_data": "ano",
+  "local": {
+   "municipio": null,
+   "uf": "PI",
+   "regiao": "São Gonçalo do Amarante e caminho das minas de Goiás",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá"
+  ],
+  "tipo": "morte",
+  "vitimas": {
+   "min": 2,
+   "max": null,
+   "unidade": "pessoas",
+   "observacao": "Sem número: \"seriam raros os que escaparam\". 2 é o mínimo lógico. Nenhuma estimativa encontrada nas fontes consultadas."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "No aldeamento dirigido por João do Rego Castelo Branco, os Akroá sofreram fome, maus-tratos e violência contra as mulheres. O principal Bruenk foi a Oeiras cobrar do governador o acordo de paz e não foi atendido. Ele e os parentes fugiram e foram massacrados a caminho das minas de Goiás; fugitivos mortos tiveram partes do corpo expostas na aldeia para aterrorizar os demais. Até pelo menos o fim de 1773, Bruenk e outros continuavam presos em Oeiras, alguns em troncos e ferros. O governador culpou os próprios Akroá.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 73–74",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": "principal dos Akroá (Bruenk, preso)",
+  "outras_violencias": [
+   {
+    "tipo": "agressao_fisica",
+    "min": 2,
+    "max": null,
+    "unidade": "presos",
+    "observacao": "Bruenk e outros Akroá, em troncos e ferros. Houve também mulheres violentadas, sem número."
+   }
+  ]
+ },
+ {
+  "id": "akroa-mossamedes-1774",
+  "titulo": "Governo de Goiás transfere quarenta Akroá para São José de Mossâmedes",
+  "data_inicio": "1774",
+  "data_fim": "1777",
+  "precisao_data": "ano",
+  "local": {
+   "municipio": "Mossâmedes",
+   "uf": "GO",
+   "regiao": "Do aldeamento do Duro a São José de Mossâmedes",
+   "terra_indigena": null
+  },
+  "povos": [
+   "Akroá"
+  ],
+  "tipo": "territorio",
+  "vitimas": {
+   "min": 40,
+   "max": 40,
+   "unidade": "deslocados",
+   "observacao": "O projeto classifica como DESLOCAMENTO FORÇADO as mudanças para aldeias coloniais (ver METODOLOGIA). Quarenta homens e mulheres, segundo carta de 1777."
+  },
+  "natureza_contagem": "documentada",
+  "grau_confirmacao": "apurado",
+  "escala": "caso",
+  "situacao": "Processo histórico, sem responsabilização.",
+  "resumo": "Duzentos Akroá que fugiam das perseguições de João do Rego Castelo Branco no Piauí pediram abrigo no aldeamento do Duro, em Goiás. Depois, quarenta deles foram transferidos para São José de Mossâmedes, perto da capital da capitania.",
+  "fontes": [
+   {
+    "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/7522/1/arquivo7826_1.pdf",
+    "veiculo": "Juciene Ricarte Apolinário, Os Akroá e outros povos indígenas nas fronteiras do sertão, tese, UFPE, pp. 74 e 135",
+    "tipo": "artigo",
+    "data": "2005"
+   }
+  ],
+  "imagem": null,
+  "status": "aprovado",
+  "origem": "manual",
+  "lideranca": null,
+  "data_estimada": true,
+  "nota_data": "A fuga é de 1774; a transferência é posterior e foi relatada em carta de junho de 1777."
  },
  {
   "id": "nova-beira-mossamedes-1780",
